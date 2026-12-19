@@ -1,0 +1,59 @@
+\sloppy
+\section{Prompts (Appendix A)}\label{app:prompts}
+All prompt files are in \path{prompts/}; the first 12 characters of the SHA-256 hash of each text file identify it in the call log. \texttt{\{record\}} is replaced by ``Title: \ldots'' and, for input TS, ``Summary: \ldots''.
+\subsection*{A.1 Extraction prompt v1}
+{\scriptsize\VerbatimInput[breaklines=true]{../prompts/v1.txt}}
+\subsection*{A.2 Extraction prompt v2 (v3 adds three worked examples; v4 adds the evidence key)}
+{\scriptsize\VerbatimInput[breaklines=true]{../prompts/v2.txt}}
+\subsection*{A.3 Vision prompts p1 and p2}
+{\scriptsize\VerbatimInput[breaklines=true]{../prompts/vision/p1.txt}}
+{\scriptsize\VerbatimInput[breaklines=true]{../prompts/vision/p2.txt}}
+
+\section{Run log (Appendix B)}
+Every call is in \path{logs/llm_log.jsonl} (model identifier as returned by the API, UTC date, temperature, reasoning setting, prompt hash, token counts, cost, raw reply). In total \NCallsTotal{} calls cost \$\TotalSpend{} at the list prices of 18 December 2026 (Haiku~5.5 \$0.10/\$0.50, Haiku~4.5 \$1/\$5, Sonnet~5.5 \$2/\$10 per million input/output tokens).
+
+\begin{table*}[t]
+\caption{Development grid without human labels: parse rate, share coded visible at sub-metre resolution, share with a site more specific than a locality, mean input tokens and cost (\NDev{} projects per row).}
+\scriptsize
+\begin{tabular}{@{}lllrrrrrr@{}}
+\toprule
+Model & Prompt & Input & $n$ & Parse & Visible & Specific & Tokens & \$ \\
+\midrule
+\csname @@input\endcsname tab_devgrid_rows 
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\caption{Calls and cost by run.}
+\scriptsize
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Run & Model & Calls & In tokens & Out tokens & \$ \\
+\midrule
+\csname @@input\endcsname tab_cost_rows 
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Gold standard (Appendix C)}
+Coding manual: \path{coding/CODING_MANUAL.md}; blank sheets: \path{coding/coder_A.csv}, \path{coding/coder_B.csv} (60 projects, title and summary only). Human--human agreement: \path{src/05_agreement.py}. Agreement tables, confusion matrices and adjudication notes: \hc.
+
+\section{Flagged projects (Appendix D)}
+\begin{table*}[h]
+\caption{Projects in the main sample with no visible change (Sonnet~5.5, p1), and the reason after inspection of the image pair.}
+\scriptsize
+\begin{tabular}{@{}lp{0.36\linewidth}lp{0.38\linewidth}@{}}
+\toprule
+ID & Project (English title, shortened) & Review & Reason \\
+\midrule
+\csname @@input\endcsname tab_flags_rows 
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\section{Imagery and control set (Appendix E)}
+Wayback capture dates come from each release's metadata layer at the site (scale layer 5); we sample one release per half-year from 2014 and the latest release (17 December 2026). Crops are 160~m wide at zoom 18 (about 0.4~m per pixel at Romanian latitudes), resized to 320 pixels. For the 2021--2027 programmes, the newest sub-metre capture at the 42 county-centre points lies between April 2018 and October 2025 (median mid-2024), while 468 of 502 construction projects in that frame end in 2025 or 2026; only 31 had a sub-metre image after their planned end, which is why we use 2014--2020. Sentinel-2: Planetary Computer \texttt{sentinel-2-l2a}, May--September, cloud cover below 20\%, up to three scenes per year, scene classification classes 0, 1, 3, 8, 9, 10, 11 masked. Control-set files: \path{control/points_used.json}, \path{control/labels_claude.csv}, \path{data/derived/control_eval.json}.
+
+\section{Replication (Appendix F)}
+Repository: \url{https://github.com/nkf-university/promised-vs-built-public}. Python 3.13; scripts \path{src/00}--\path{src/15} run in order; \path{src/llm.py} returns cached replies from the log, so every table rebuilds without an API key. Kohesio data were pulled on 18 December 2026 through the Kohesio web API (theme $\times$ region queries, then one detail call per project). We used Python instead of the R tooling of the course because the imagery libraries are Python-only and one language avoids two implementations of the same step. Seeds: 20261218 (samples), 20261219 (control set and calibration split).

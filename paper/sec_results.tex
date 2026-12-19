@@ -1,0 +1,12 @@
+\paragraph{Sample.} Of the \NCountyMatch{} visible projects placed at object level in the right county, \NProjAllPairs{} have a Wayback capture after their planned end and an earlier one. For \NProjChecked{} of them the earlier capture also predates the planned start, so the pair brackets the works; this is the main sample. Wayback's irregular revisits, not the text or the geocoder, cut the sample at this step: in the other pairs the earlier capture falls during construction.
+
+\paragraph{Share with no visible change.} With Sonnet~5.5 and prompt p1, \NProjNoChangePOne{} of the \NProjChecked{} projects (\PctProjNoChange, 95\% CI \PctProjNoChangeLo--\PctProjNoChangeHi) show no new building, extension or paved surface inside the circle; corrected for the detector's control-set error rates \cite{rogan1978}, the share is \PctProjNoChangeRG. With prompt p2, which misses more construction on the control set, it is \PctProjNoChangePTwo. Across all \NProjAllPairs{} pairs it is \PctProjNoChangeAll.
+
+\paragraph{What the flags are.} A flag is a reason to look, not a finding. We inspected all \NProjNoChangePOne{} flagged pairs (Appendix~D). In \NFlagOffSite{} cases the point is not where the works are: the centroid of an airport, a long street, a citadel or a hill with the same name as the district where a square was built (Figure~\ref{fig:example}b). In \NFlagAmbiguous{} cases the point is right but the works, such as an extension inside a hospital or university courtyard or the widening of a port road, are hard to see at this scale. In none of them does the image show an untouched site where the works should be. Treating the \NEffAtSite{} correctly placed projects as a sample with zero confirmed non-delivery, the one-sided 95\% upper bound on the rate of non-delivery at correctly located sites is $1 - 0.05^{1/n} =$ \UpperBoundNotBuilt{} \cite{hanley1983}, or \UpperBoundNotBuiltAdj{} after dividing by the detector's sensitivity. A detection is not proof either: in Figure~\ref{fig:example}a the circle shows new buildings, but the image alone cannot tell whether one of them is the kindergarten.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{../figures/example_pairs.jpg}
+\caption{Two projects, before the planned start and after the planned end (Esri Wayback). The circle has a radius of 60~m around the geocoded site.}
+\label{fig:example}
+\end{figure}

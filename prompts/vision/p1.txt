@@ -1,0 +1,5 @@
+Image 1 was taken on {date0}. Image 2 shows the same place on {date1}. Both are centred on the same point; the yellow circle has a radius of 60 m.
+
+Inside the yellow circle, did a new building, a building extension, a new road or a newly paved surface appear between the two dates?
+
+Return only JSON: {"change": "yes" | "no" | "unclear"}

@@ -1,0 +1,12 @@
+id,review,reason,reviewer
+Q2741218,off_site,point on a suburban road segment; recreational area not identifiable in the crop,claude (to confirm by a team member)
+Q2741246,ambiguous_at_site,oncology institute; extension may sit inside the existing outline or courtyard,claude (to confirm by a team member)
+Q2741345,off_site,geocoded to Pietricica hill (TV tower) instead of the Pietricica district square,claude (to confirm by a team member)
+Q2741588,off_site,point is the centroid of a long street (Strada Stefan cel Mare); kindergarten site not in crop,claude (to confirm by a team member)
+Q2745232,off_site,point on a road loop near Strada Polona; building not in crop,claude (to confirm by a team member)
+Q2745288,ambiguous_at_site,university building; extension may be in the courtyard or a re-roofed wing,claude (to confirm by a team member)
+Q2747072,off_site,point in a residential street; the citadel ditch is not in the crop,claude (to confirm by a team member)
+Q3095683,ambiguous_at_site,port gate area; lane widening hard to see under traffic and parked vehicles,claude (to confirm by a team member)
+Q3099403,off_site,point on the runway edge; apron works elsewhere at the airport,claude (to confirm by a team member)
+Q4608690,off_site,point inside the airport; security works not visible or elsewhere,claude (to confirm by a team member)
+Q4611322,off_site,point on the runway edge; terminal and car parks elsewhere,claude (to confirm by a team member)

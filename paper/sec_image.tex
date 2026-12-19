@@ -1,0 +1,26 @@
+\paragraph{Imagery.} We compare two sources. Esri World Imagery Wayback archives each release of Esri's basemap since 2014 \cite{wayback}; at most Romanian locations it holds a new 0.3--0.6~m capture every one to three years, and its metadata give the capture date and resolution for any point. Sentinel-2 Level-2A provides 10--20~m multispectral imagery every few days \cite{drusch2012}; we read it through Microsoft Planetary Computer.
+
+\paragraph{Two detectors.} The \emph{vision LLM} receives a 160~m crop of the site from the capture before and the capture after, with the dates and a 60~m circle, and answers whether a new building, extension, road or paved surface appeared inside the circle. Prompt p1 asks only this question; p2 adds definitions of what counts and what does not (colour, season, shadows, cars, a re-roofed building on the same outline) and asks the model to describe each image before deciding (Appendix~A). The \emph{Sentinel-2 index} takes, for each year, the median over up to three least-cloudy summer scenes of $s = (\mathrm{NDBI} - \mathrm{NDVI})/2$, with NDBI $= (B_{11} - B_8)/(B_{11} + B_8)$ \cite{zha2003} and NDVI $= (B_8 - B_4)/(B_8 + B_4)$, and measures
+\begin{equation}
+\Delta = \left[\tilde s^{\,\mathrm{disc}}_{t_1} - \tilde s^{\,\mathrm{disc}}_{t_0}\right] - \left[\tilde s^{\,\mathrm{ring}}_{t_1} - \tilde s^{\,\mathrm{ring}}_{t_0}\right],
+\end{equation}
+the change of the median score in a 40~m disc around the site net of the change in a 60--200~m ring, so that differences between scenes cancel. A site is flagged as changed if $\Delta$ exceeds a threshold.
+
+\paragraph{Control set.} Following the condition set by Prof.\ Matter, we test both detectors on ordinary Romanian sites unrelated to the funded projects, where construction is known to have happened or known not to have happened. A first draw of random points around county centres produced mostly fields, forest and sea; we replaced it before running any detector with a draw that matches the setting of the projects: for random geocoded frame projects we move 250--700~m in a random direction and keep the point if Wayback has a capture up to mid-2020 and one from 2022 on, at least two years apart (at most two points per project). Of \NControlDrawn{} points, \NControlUsable{} qualify and \NControlKept{} are kept. Each site is labelled from the two crops as \emph{built} (a new building, extension, paved surface or construction site appears in the circle), \emph{unchanged} or \emph{unusable} (water, no data). The labels were written and committed to the repository before either detector ran. The labels come from visual inspection by Claude; a team member re-labels a random 30 of them (Claude--human $\kappa$: \hc). \NControlBuilt{} sites are built, \NControlUnchanged{} unchanged and \NControlUnusable{} unusable. We split the usable sites at random into a calibration half, used to choose the Sentinel-2 threshold and the vision prompt, and a held-out half.
+
+\paragraph{Results on the control set.} Table~\ref{tab:control} gives the 2$\times$2 rates. The Sentinel-2 index barely separates the classes (area under the ROC curve \AUCSTwo{}); at 10~m, a new house or school wing covers a handful of pixels, and seasonal and soil changes move the index as much. Claude Haiku~5.5 almost never reports a change (sensitivity below 0.2 with either prompt), in line with the weak change detection of general vision-language models in recent benchmarks \cite{zhang2024,danish2025}. Claude Sonnet~5.5 with the minimal prompt p1 reaches a balanced accuracy of \BalSonnetPOneHold{} on the held-out half; the stricter prompt p2 wins on the calibration half (\BalSonnetPTwoCal{} vs.\ \BalSonnetPOneCal{}) but falls to \BalSonnetPTwoHold{} on the held-out half, because it calls too many built sites unchanged. With \NControlBuilt{} built sites in total, the calibration half holds \NCalBuilt{} of them, too few to choose reliably between prompts. H3 holds for Sonnet~5.5 and fails for Haiku~5.5.
+
+\begin{table*}[t]
+\caption{Control set: sensitivity (built sites flagged as changed), specificity (unchanged sites not flagged) and balanced accuracy on the held-out half, with 95\% Wilson intervals \cite{wilson1927}; balanced accuracy on all usable sites in the last column.}
+\label{tab:control}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Method & Sensitivity & Specificity & Bal.\ acc.\ (all) \\
+\midrule
+\csname @@input\endcsname tab_control_rows 
+\bottomrule
+\end{tabular}
+\end{table*}
+
+The vision LLM is the step in this pipeline where using an LLM is a choice rather than a necessity. On this evidence it is worth it at sub-metre resolution with the larger model, and not with the smaller one or at 10~m.

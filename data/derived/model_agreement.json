@@ -1,0 +1,309 @@
+{
+ "configs": [
+  {
+   "model": "claude-haiku-4-5-20251001",
+   "prompt": "v1",
+   "input": "T",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.029724,
+   "mean_in_tok": 244.5,
+   "share_visible_submetre_yes": 0.53125,
+   "share_site_specific": 0.53125
+  },
+  {
+   "model": "claude-haiku-4-5-20251001",
+   "prompt": "v1",
+   "input": "TS",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.042468,
+   "mean_in_tok": 578.53125,
+   "share_visible_submetre_yes": 0.5625,
+   "share_site_specific": 0.65625
+  },
+  {
+   "model": "claude-haiku-4-5-20251001",
+   "prompt": "v2",
+   "input": "T",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.048182,
+   "mean_in_tok": 853.5,
+   "share_visible_submetre_yes": 0.28125,
+   "share_site_specific": 0.5
+  },
+  {
+   "model": "claude-haiku-4-5-20251001",
+   "prompt": "v2",
+   "input": "TS",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.061061,
+   "mean_in_tok": 1187.53125,
+   "share_visible_submetre_yes": 0.375,
+   "share_site_specific": 0.65625
+  },
+  {
+   "model": "claude-haiku-4-5-20251001",
+   "prompt": "v3",
+   "input": "T",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.068783,
+   "mean_in_tok": 1486.5,
+   "share_visible_submetre_yes": 0.21875,
+   "share_site_specific": 0.5
+  },
+  {
+   "model": "claude-haiku-4-5-20251001",
+   "prompt": "v3",
+   "input": "TS",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.081687,
+   "mean_in_tok": 1820.53125,
+   "share_visible_submetre_yes": 0.3125,
+   "share_site_specific": 0.65625
+  },
+  {
+   "model": "claude-haiku-4-5-20251001",
+   "prompt": "v4",
+   "input": "T",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.056125,
+   "mean_in_tok": 882.5,
+   "share_visible_submetre_yes": 0.1875,
+   "share_site_specific": 0.46875
+  },
+  {
+   "model": "claude-haiku-4-5-20251001",
+   "prompt": "v4",
+   "input": "TS",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.069629,
+   "mean_in_tok": 1216.53125,
+   "share_visible_submetre_yes": 0.3125,
+   "share_site_specific": 0.625
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "prompt": "v1",
+   "input": "T",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.003288,
+   "mean_in_tok": 320.5,
+   "share_visible_submetre_yes": 0.1875,
+   "share_site_specific": 0.53125
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "prompt": "v1",
+   "input": "TS",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.005218,
+   "mean_in_tok": 822.71875,
+   "share_visible_submetre_yes": 0.3125,
+   "share_site_specific": 0.625
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "prompt": "v2",
+   "input": "T",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.005831,
+   "mean_in_tok": 1128.5,
+   "share_visible_submetre_yes": 0.0625,
+   "share_site_specific": 0.46875
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "prompt": "v2",
+   "input": "TS",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.007385,
+   "mean_in_tok": 1630.71875,
+   "share_visible_submetre_yes": 0.21875,
+   "share_site_specific": 0.5
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "prompt": "v3",
+   "input": "T",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.008357,
+   "mean_in_tok": 1969.5,
+   "share_visible_submetre_yes": 0.15625,
+   "share_site_specific": 0.5
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "prompt": "v3",
+   "input": "TS",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.010254,
+   "mean_in_tok": 2471.71875,
+   "share_visible_submetre_yes": 0.25,
+   "share_site_specific": 0.625
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "prompt": "v4",
+   "input": "T",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.007059,
+   "mean_in_tok": 1166.5,
+   "share_visible_submetre_yes": 0.09375,
+   "share_site_specific": 0.5
+  },
+  {
+   "model": "claude-haiku-5-5",
+   "prompt": "v4",
+   "input": "TS",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.009074,
+   "mean_in_tok": 1668.71875,
+   "share_visible_submetre_yes": 0.21875,
+   "share_site_specific": 0.5625
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "prompt": "v1",
+   "input": "T",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.084442,
+   "mean_in_tok": 320.5,
+   "share_visible_submetre_yes": 0.15625,
+   "share_site_specific": 0.5625
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "prompt": "v1",
+   "input": "TS",
+   "n": 32,
+   "parse_rate": 0.96875,
+   "cost_usd": 0.115594,
+   "mean_in_tok": 822.71875,
+   "share_visible_submetre_yes": 0.375,
+   "share_site_specific": 0.625
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "prompt": "v2",
+   "input": "T",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.113444,
+   "mean_in_tok": 1128.5,
+   "share_visible_submetre_yes": 0.1875,
+   "share_site_specific": 0.40625
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "prompt": "v2",
+   "input": "TS",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.152016,
+   "mean_in_tok": 1630.71875,
+   "share_visible_submetre_yes": 0.28125,
+   "share_site_specific": 0.5625
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "prompt": "v3",
+   "input": "T",
+   "n": 32,
+   "parse_rate": 0.96875,
+   "cost_usd": 0.167918,
+   "mean_in_tok": 1969.5,
+   "share_visible_submetre_yes": 0.1875,
+   "share_site_specific": 0.5
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "prompt": "v3",
+   "input": "TS",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.20237,
+   "mean_in_tok": 2471.71875,
+   "share_visible_submetre_yes": 0.25,
+   "share_site_specific": 0.5625
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "prompt": "v4",
+   "input": "T",
+   "n": 32,
+   "parse_rate": 0.96875,
+   "cost_usd": 0.151986,
+   "mean_in_tok": 1166.5,
+   "share_visible_submetre_yes": 0.125,
+   "share_site_specific": 0.4375
+  },
+  {
+   "model": "claude-sonnet-5-5",
+   "prompt": "v4",
+   "input": "TS",
+   "n": 32,
+   "parse_rate": 1.0,
+   "cost_usd": 0.189688,
+   "mean_in_tok": 1668.71875,
+   "share_visible_submetre_yes": 0.25,
+   "share_site_specific": 0.53125
+  }
+ ],
+ "stability_v3_TS_same_as_first_run": {
+  "claude-haiku-4-5-20251001": {
+   "intervention_type": 1.0,
+   "new_footprint": 1.0,
+   "visible_submetre": 1.0,
+   "visible_10m": 1.0,
+   "site_specificity": 1.0
+  },
+  "claude-haiku-5-5": {
+   "intervention_type": 0.96875,
+   "new_footprint": 0.9375,
+   "visible_submetre": 0.921875,
+   "visible_10m": 0.9375,
+   "site_specificity": 0.984375
+  },
+  "claude-sonnet-5-5": {
+   "intervention_type": 0.96875,
+   "new_footprint": 0.953125,
+   "visible_submetre": 0.953125,
+   "visible_10m": 0.9375,
+   "site_specificity": 0.96875
+  }
+ },
+ "model_model_kappa_intervention_v3_TS": {
+  "claude-haiku-4-5-20251001 vs claude-haiku-5-5": 0.9263521288837745,
+  "claude-haiku-4-5-20251001 vs claude-sonnet-5-5": 0.7810718358038768,
+  "claude-haiku-5-5 vs claude-sonnet-5-5": 0.8537142857142858
+ },
+ "prompt_prompt_kappa_intervention_sonnet_TS": {
+  "v1 vs v2": 0.8863080684596577,
+  "v1 vs v3": 0.8482252141982864,
+  "v1 vs v4": 0.8820445609436437,
+  "v2 vs v3": 0.9633447880870561,
+  "v2 vs v4": 1.0,
+  "v3 vs v4": 0.9620563035495716
+ },
+ "title_vs_titlesummary_kappa_site_specificity_v3": {
+  "claude-haiku-4-5-20251001": 0.521594684385382,
+  "claude-haiku-5-5": 0.5328467153284672,
+  "claude-sonnet-5-5": 0.7933333333333332
+ }
+}

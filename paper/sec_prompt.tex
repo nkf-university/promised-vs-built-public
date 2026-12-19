@@ -1,0 +1,27 @@
+\paragraph{Task.} For each project the model returns one JSON object with ten fields: intervention type (ten classes, from new building to non-physical), whether a new ground footprint is created, whether the change would be visible at 0.3--0.5~m and at 10~m, whether the works span several sites, the most precise location phrase copied from the text, its specificity (address, named facility, road segment, locality, county or none), locality, county and a geocoding query (full schema in Appendix~A). The coders fill the same fields.
+
+\paragraph{Prompt versions.} Table~\ref{tab:prompts} lists the four versions, written before any scoring. Each differs from its parent in one respect, with a stated expectation, as in the hypothesis-based cycle of the course.
+
+\begin{table}[t]
+\caption{Prompt versions (full texts and hashes in Appendix~A).}
+\label{tab:prompts}
+\small
+\begin{tabular}{@{}p{0.06\linewidth}p{0.44\linewidth}p{0.40\linewidth}@{}}
+\toprule
+& Change & Expected effect \\
+\midrule
+v1 & Keys and allowed values only & Baseline \\
+v2 & v1 + role, purpose, a definition and cue words per class, ``do not guess a location'' & Fewer renovations coded as new construction; fewer invented sites \\
+v3 & v2 + three worked examples from outside the gold sample & Stable output format; better location fields \\
+v4 & v2 + an ``evidence'' key, quoting what will physically exist, written before the answer & Better footprint and visibility fields \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Models and inputs.} We run Claude Haiku~4.5 (\path{claude-haiku-4-5-20251001}, temperature~0), Claude Haiku~5.5 and Claude Sonnet~5.5. The API rejects the temperature parameter for the two 5.5 models, so they run at default sampling with their built-in reasoning switched off; otherwise they reason before every answer, which would blur the contrast between v2 and v4. Each prompt runs with the title and summary (TS) and with the title only (T). On the \NDev{} development projects this gives 24 configurations and \NDevCalls{} calls. We repeat v3/TS twice per model to measure run-to-run stability. All calls are logged with the model identifier the API returns, the prompt hash, token counts, cost and the raw reply, so every table can be rebuilt from the log without new calls.
+
+\paragraph{What can be said before the human labels.} All 24 configurations return parseable JSON in at least \MinParseRate{} of calls. Haiku~4.5 at temperature~0 returns identical answers on rerun; Haiku~5.5 and Sonnet~5.5 change the intervention type in \StabFlipHaiku{} of reruns each and the visibility field in up to \StabFlipVisMax{}, a reminder that runs without a temperature setting need repeats \cite{barrie2026}. The models agree with each other on intervention type with $\kappa$ between \MMKappaMin{} and \MMKappaMax{}. Agreement between models is not accuracy: correlated errors raise it \cite{ludwig2025}. The input format matters more than the prompt for location: with the title only, the site specificity agrees with the title-and-summary answer at $\kappa$ = \TitleOnlyKappaHaiku{} (Haiku~5.5) to \TitleOnlyKappaSonnet{} (Sonnet~5.5). The full development grid cost \$\CostDevGrid{}.
+
+\paragraph{Accuracy against the coders.} We score every configuration on the development split against the adjudicated human labels (accuracy, macro-F1 and Cohen's $\kappa$ per field) and report the human--human $\kappa$ next to it. We read every development error of the two best configurations, sort the errors into categories, allow at most two further prompt versions (v5, v6), each aimed at one category, and then run the frozen prompt once on the \NTest{} test projects. H1 and H2 are decided on these results: \hc.
+
+\paragraph{Production run.} To feed the later steps, the default configuration chosen before scoring (v3, Haiku~5.5, title and summary) runs on all \NFrame{} frame projects for \$\CostProduction{} (\CostPerProjectCents{} US cents per project). It codes \NEquipment{} projects as equipment only, \NEnergy{} as energy renovation and \NRehab{} as rehabilitation without new footprint, and marks \NVisibleNew{} (\PctVisibleNew) as creating a new footprint visible at sub-metre resolution. If the frozen prompt differs, this run is repeated (cost below \$2).

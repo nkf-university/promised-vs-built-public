@@ -1,0 +1,19 @@
+{
+ "NProjChecked": "31",
+ "NProjNoChangePOne": "11",
+ "PctProjNoChange": "35\\%",
+ "PctProjNoChangeLo": "21\\%",
+ "PctProjNoChangeHi": "53\\%",
+ "PctProjNoChangeRG": "28\\%",
+ "PctProjNoChangePTwo": "65\\%",
+ "NProjAllPairs": "86",
+ "PctProjNoChangeAll": "41\\%",
+ "NPairsTotal": "141",
+ "NPairsBeforeStart": "52",
+ "NFlagOffSite": "8",
+ "NFlagAmbiguous": "3",
+ "NFlagConfirmed": "0",
+ "NEffAtSite": "23",
+ "UpperBoundNotBuilt": "12\\%",
+ "UpperBoundNotBuiltAdj": "15\\%"
+}

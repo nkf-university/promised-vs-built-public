@@ -1,0 +1,145 @@
+site_id,label,confidence,note
+S0009,U,high,forest
+S0010,X,high,sea
+S0037,U,low,industrial hall; road at edge
+S0038,U,high,scrap yard piles change
+S0073,U,high,park theatre
+S0074,U,high,park
+S0177,B,low,new houses at lower right inside circle
+S0178,U,low,dense houses
+S0201,U,low,dense houses
+S0202,U,high,dense town
+S0205,U,low,supermarket; vacant lot turned to bare earth
+S0206,U,low,houses; misregistered
+S0333,X,high,sea
+S0334,X,high,sea
+S0425,U,high,forest
+S0426,U,high,runway
+S0465,B,high,new houses and street on vacant land
+S0466,U,low,dense houses; misregistered
+S0521,X,high,sea
+S0522,X,high,sea
+S0617,B,high,vacant lot to hotel with pool
+S0618,U,high,dense town
+S0673,U,low,vacant lot overgrown
+S0674,U,high,sports pitch
+S0693,B,medium,new houses on vacant plots
+S0694,B,medium,new houses on top row
+S0709,B,high,new hall where lumber yard was
+S0710,U,low,dense city centre
+S0717,U,high,field
+S0718,U,high,field
+S0729,U,low,high-rise; strong parallax
+S0730,U,low,high-rise; strong parallax
+S0773,B,high,new houses on vacant plots
+S0774,B,high,new housing estate on field
+S0785,B,high,new houses on field
+S0786,U,high,same buildings; vegetation grew
+S0861,U,low,industrial yard; small changes
+S0862,U,high,port quay; stored goods and ship
+S0893,U,low,dense houses
+S0894,U,low,dense houses
+S0909,B,low,new white buildings at two plots
+S0910,B,high,new block on vacant lot
+S0921,U,low,industrial installation reworked
+S0922,U,high,coal yard
+S0925,U,high,forest
+S0926,U,low,new dirt track only
+S1017,B,medium,new large hall at right edge
+S1018,U,low,shipyard; ships change
+S1057,U,high,town centre
+S1058,U,high,town centre
+S1061,U,low,city block; parallax
+S1062,U,low,park relandscaped
+S1081,U,low,town street
+S1082,U,low,town street
+S1101,B,medium,new houses on garden plots
+S1102,B,medium,new houses on garden plots
+S1153,B,medium,new houses at lower right
+S1154,B,high,new houses on field
+S1173,B,medium,new blocks at left and lower right
+S1174,B,low,new white building at right
+S1181,U,low,houses; vegetation
+S1182,U,low,new building just outside circle
+S1193,B,low,new hall replaces market hall
+S1194,U,low,school and court; possible new hall at edge
+S1213,U,low,houses
+S1214,U,high,cemetery
+S1253,U,low,houses; lot overgrown
+S1254,U,low,houses
+S1281,U,high,park
+S1282,U,high,city blocks
+S1333,U,low,court resurfaced as pitch
+S1334,U,high,houses and school
+S1365,B,high,new house with pool and solar roof
+S1366,B,medium,new houses
+S1369,B,low,new houses and paved path at lake
+S1370,U,low,town centre
+S1385,X,high,water
+S1386,U,low,houses
+S1405,U,low,houses
+S1406,B,low,new sheds at right
+S1409,U,high,river and buildings
+S1410,U,low,houses; parallax
+S1425,U,high,riverbank
+S1426,X,high,water
+S1453,B,low,new white building at right
+S1454,B,low,new white building at top
+S1481,B,medium,old hall replaced by new building
+S1482,U,low,yard; image shifted
+S1541,U,low,houses; vegetation
+S1542,B,medium,new paved road
+S1545,U,low,houses
+S1546,U,low,industrial roofs
+S1561,B,high,new roundabout and construction site
+S1562,B,low,new small buildings at left
+S1573,B,medium,field paved as car park
+S1574,U,high,city block
+S1689,U,high,same house in field
+S1690,B,low,new houses at right
+S1729,U,low,houses and gardens
+S1730,B,medium,many new houses
+S1741,B,low,new white building lower centre
+S1742,U,low,dense houses
+S1749,U,low,dense centre; parallax
+S1750,U,low,dense centre; parallax
+S1781,U,low,blocks
+S1782,U,low,houses; parallax
+S1813,U,low,houses
+S1814,B,high,new sports dome next to school
+S1833,U,high,park theatre
+S1834,U,low,houses and court
+S1861,U,low,town buildings
+S1862,U,low,riverside; parallax
+S1921,X,high,water body turned green
+S1922,X,high,water body turned green
+S1965,U,low,dense houses
+S1966,U,low,city centre
+S1985,U,low,roofs replaced on same outline
+S1986,U,low,town centre
+S2133,U,low,houses; lot overgrown
+S2134,U,high,park and pitch
+S2221,X,high,sea
+S2222,X,high,sea
+S2237,U,low,houses
+S2238,U,high,historic centre
+S2241,U,low,port; small structures
+S2242,X,high,water
+S2269,U,low,town; parallax
+S2270,U,low,high-rise; parallax
+S2301,B,medium,new houses on vacant plots
+S2302,U,low,new houses just outside circle
+S2325,U,low,houses; vegetation
+S2326,U,low,houses; vegetation
+S2349,U,high,river bank
+S2350,U,high,scrubland
+S2377,U,low,houses
+S2378,B,medium,new houses on garden plots
+S2405,B,low,new house at left centre
+S2406,U,high,hall and trees
+S2445,U,low,church site; building already present
+S2446,B,low,new houses with pool
+S2449,U,low,city centre
+S2450,U,high,bridge and rail
+S2453,U,low,road and yard
+S2454,U,high,motorway bridge

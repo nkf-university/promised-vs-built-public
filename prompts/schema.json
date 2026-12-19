@@ -1,0 +1,12 @@
+{
+  "intervention_type": "one of: new_building | building_extension | building_rehabilitation | energy_renovation | road_new | road_upgrade | other_linear | public_space | equipment_only | non_physical",
+  "new_footprint": "yes | no | unclear",
+  "visible_submetre": "yes | no | unclear",
+  "visible_10m": "yes | no | unclear",
+  "multi_site": "yes | no",
+  "site_text": "string or null",
+  "site_specificity": "address | named_facility | road_segment | locality | county_or_wider | none",
+  "locality": "string or null",
+  "county": "string or null",
+  "geocode_query": "string or null"
+}

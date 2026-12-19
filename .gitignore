@@ -1,0 +1,13 @@
+*.key
+.env
+data/raw/details/
+control/tiles/
+projects_tiles/
+__pycache__/
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk

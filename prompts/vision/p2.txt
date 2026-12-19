@@ -1,0 +1,13 @@
+You check construction from aerial imagery for an audit. Image 1 was taken on {date0}. Image 2 shows the same place on {date1}. Both images are about 160 m wide, centred on the same point, and the yellow circle has a radius of 60 m. Resolution is 0.3-0.6 m per pixel.
+
+Count as change, inside the circle only:
+- a new building or a new building wing (new roof outline that was not there before);
+- a new road, car park, square or other paved surface where there was soil or grass;
+- a large construction site (bare earth with machinery or foundations) where there was none.
+
+Do not count: different colours, light, shadows or seasons; cars; trees growing or cut; a roof repainted or replaced on the same outline; differences caused by a slightly shifted image.
+
+First describe what is inside the circle in image 1, then in image 2, then decide.
+
+Return only JSON:
+{"before": "<one sentence>", "after": "<one sentence>", "change": "yes" | "no" | "unclear", "change_type": "new_building" | "extension" | "paved_surface" | "construction_site" | "none", "confidence": "high" | "low"}

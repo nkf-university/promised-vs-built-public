@@ -1,0 +1,128 @@
+\PassOptionsToPackage{expansion=false}{microtype}
+\documentclass[sigconf,nonacm]{acmart}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{fvextra}
+\newcommand{\hc}{\textcolor{red}{[introduced after human coding]}}
+\def\UrlBreaks{\do\/\do-\do\_\do.}
+\input{numbers}
+\settopmatter{printacmref=false}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\pagestyle{plain}
+
+\setlength{\emergencystretch}{1.5em}
+\begin{document}
+\title{Promised vs.\ Built}
+\subtitle{Turning EU Cohesion Project Records into Claims That Aerial Imagery Can Check}
+
+\author{Seraphin Barth}\affiliation{\institution{University of St.\ Gallen}\city{St.\ Gallen}\country{Switzerland}}
+\author{Niklas Klement Fellner}\affiliation{\institution{University of St.\ Gallen}\city{St.\ Gallen}\country{Switzerland}}
+\author{Mario Frei}\affiliation{\institution{University of St.\ Gallen}\city{St.\ Gallen}\country{Switzerland}}
+\author{Leo Marti}\affiliation{\institution{University of St.\ Gallen}\city{St.\ Gallen}\country{Switzerland}}
+\author{Antoine Reill}\affiliation{\institution{University of St.\ Gallen}\city{St.\ Gallen}\country{Switzerland}}
+\renewcommand{\shortauthors}{Barth, Fellner, Frei, Marti and Reill}
+
+\begin{abstract}
+The European Union pays for schools, hospitals and roads through cohesion policy, but its public project records state what was promised, not what stands on the ground. We test whether a large language model (LLM) can turn these records into claims that independent imagery can check, and whether imagery can then confirm them. The case is Romania, 2014--2020 programmes, \NFrame{} projects with physical works and a planned end on or before 2023. A prompted LLM reads each title and summary and returns the intervention type, whether a new footprint should appear, whether it would be visible from above, and where. We compare four prompt designs, three Claude models and two input formats, against two human coders who work blind to model output. The LLM marks \NVisibleNew{} projects (\PctVisibleNew) as creating a new visible footprint; \NCountyMatch{} of them can be placed at object level in the county the text names, and for \PctKohesioFar{} of these the official Kohesio point lies more than 1~km from the site. On a control set of \NControl{} ordinary Romanian sites with known outcomes, \ControlBestMethod{} reaches \ControlBestBalAcc{} balanced accuracy. Applied to \NProjChecked{} projects with imagery before their planned start and after their planned end, \PctProjNoChange{} show no visible new structure in the checked circle; on inspection, every one of these flags traces back to a misplaced site or works too small to see, not to an untouched site, which bounds non-delivery at correctly located sites at \UpperBoundNotBuiltAdj{}. Agreement with the human coders and test-set accuracy: \hc.
+\end{abstract}
+
+\keywords{prompt engineering, text annotation, EU cohesion policy, aerial imagery, verification, public investment}
+\maketitle
+
+%=====================================================================
+\section{Introduction}
+Governments spend large sums on physical public works, and most of what outsiders know about delivery comes from what the spending authority reports. The European Union (EU) is a clear case: its cohesion policy pays for schools, hospitals, roads and utilities in poorer regions across all member states. The European Court of Auditors audits whether this money was spent according to the rules. Its error rate measures eligibility and procurement, not whether the funded object exists. The public record of what was funded is Kohesio, the Commission's database of operations \cite{kohesio}. Each entry has a title, a short summary, dates, amounts and a point on a map. It has no field that says whether the school or road was built.
+
+Physical delivery matters for two reasons. First, the economic effect of cohesion spending, which a large literature estimates \cite{becker2010,bachtrogler2023}, rests on the assumption that funded projects exist. Second, monitoring is costly. Olken \cite{olken2007} shows for village roads in Indonesia that reported and physically measured spending can differ by a large margin, and that the threat of an audit changes behaviour. An audit, however, needs a site visit. A check that costs cents per project instead of a day per site changes how many projects can be checked at all.
+
+The obstacle is text. Kohesio describes projects in free-text summaries written by managing authorities; for Romania 2014--2020 they are published in English. Whether a project should produce something visible, and where, is stated in the text if anywhere. Its map points are often wrong: for Romania 2014--2020 we find that the official point lies more than 1~km from the site named in the text for \PctKohesioFar{} of the projects we can locate (Section~\ref{sec:locate}). Reading thousands of summaries by hand is possible but slow. This is the step where an LLM is needed, and where prompt design can be tested against human coders.
+
+We ask four questions.
+\textbf{RQ1 (extraction).} How accurately does a prompted LLM extract a checkable physical claim from a Kohesio record, compared with two human coders, and which prompt design, model and input format works best?
+\textbf{RQ2 (location).} For how many projects can the site be found from the text, and how far is the official Kohesio point from it?
+\textbf{RQ3 (detection).} On ordinary Romanian sites with known outcomes, which image method separates new construction from no change: a vision LLM on 0.3--0.6~m aerial imagery or a built-up index from 10~m Sentinel-2 data?
+\textbf{RQ4 (application).} What share of projects whose planned end lies in the past show no visible new structure at their site?
+
+We fixed four hypotheses before scoring. H1: the prompt with definitions and three worked examples (v3) beats the minimal prompt (v1) by at least 0.10 in Cohen's $\kappa$ on intervention type. H2: adding the summary to the title improves the location fields. H3: on the control set, the vision LLM on sub-metre imagery reaches a higher balanced accuracy than the 10~m index. H4: the Kohesio point lies more than 1~km from the text-based site for at least a quarter of locatable projects.
+
+The paper contributes an extraction prompt with its full evaluation record, a measurement of how far Kohesio's coordinates can be trusted, a detector tested on both quadrants of the built/not-built matrix, and a first estimate of physical delivery for one country and period.
+
+\paragraph{Response to proposal feedback.} We presented a different project on 6 November: classifying the policy stance of European Central Bank speeches. The feedback was that the method had been done many times and that the need for an LLM was weakly argued. We changed topic. In this project the LLM step is necessary, because the information sits only in unstructured text, and the result can be checked against an independent data source. Prof.\ Matter approved the new topic on 1 December 2026 on two conditions that this paper follows: a control set that tests whether the image step can detect non-construction, and an explicit statement of LLM use and cost per step.
+
+%=====================================================================
+\section{Related Work}
+\paragraph{Cohesion policy and its measurement.} Regression discontinuity estimates find positive growth effects of EU structural funds \cite{becker2010}. Bachtr\"ogler et al.\ \cite{bachtrogler2023} link project-level funding to night-light emissions in the border region of Czechia, Germany and Poland and find more light where more funds went. Night lights measure economic activity around a project \cite{henderson2012}. They cannot show whether the funded object itself was built. Quality of government varies strongly across EU regions \cite{charron2014}, and procurement studies document delays and risk in public works \cite{decarolis2020,fazekas2016}. All of these rely on reported project data at some point. We add a measurement of the funded object.
+
+\paragraph{LLMs on policy text.} Asatryan et al.\ \cite{asatryan2024} use an LLM to code about 2,300 cohesion-policy evaluations and find them more positive than the academic literature. Korinek \cite{korinek2023} surveys LLM uses in economic research. Our use differs: the model does not classify what a document is about, but derives a claim about the physical world that imagery can contradict.
+
+\paragraph{LLMs as annotators.} Gilardi et al.\ \cite{gilardi2023} report that zero-shot ChatGPT matched or beat crowd workers on several annotation tasks at a fraction of the cost. Ludwig et al.\ \cite{ludwig2025} show that LLM labels used for measurement need a validation sample, because the choice of model and prompt can move downstream estimates. Calderon et al.\ \cite{calderon2025} propose a test for when an LLM can replace a human annotator, based on agreement with other annotators. Barrie et al.\ \cite{barrie2026} find, over about 3.1 million annotations, that outputs shift under small, meaning-preserving changes of the prompt, and treat stability as necessary but not sufficient for accuracy. T\"ornberg \cite{tornberg2024} turns these lessons into practice: validate on data not used for prompt tuning, compare with human inter-coder reliability, report all parameters and check stability across runs. We follow these points: a hand-coded gold standard, a held-out test split, human--human agreement next to every human--LLM figure \cite{cohen1960,landis1977}, repeated runs, and no use of model--model agreement as evidence of accuracy.
+
+\paragraph{Remote sensing of construction.} Sentinel-2 provides free 10--20~m multispectral imagery every few days since 2015 \cite{drusch2012}. Built-up indices such as NDBI separate built surfaces from vegetation \cite{zha2003}. At 10~m, a single-storey school extension covers a few pixels. Sub-metre aerial imagery shows individual buildings but arrives once every one to three years and is not open data in raw form. General vision-language models have been benchmarked on such imagery only recently: Zhang and Wang \cite{zhang2024} find that GPT-4V describes Earth-observation scenes well but that weak spatial reasoning limits object localisation and counting, and GEOBench-VLM \cite{danish2025} reports low accuracy on change detection for current models. Neither benchmark tests the narrow, binary question we ask (did a structure appear at this point?), so we compare a vision LLM and a classical index on the same sites.
+
+\paragraph{Locating places from text.} LLM-based toponym resolution now places named places correctly in about nine of ten cases within 161~km on standard benchmarks \cite{hu2024}. Our task needs the site within tens of metres, from a facility name, which is where off-the-shelf geocoders fail (Section~\ref{sec:locate}).
+
+%=====================================================================
+\section{Data and Design}\label{sec:design}
+\paragraph{Source and frame.} We download all Kohesio operations for Romania, programming period 2014--2020, through the Kohesio interface on 18 December 2026: \NAllProjects{} projects, with category, dates, summary and map point for each. Romanian 2014--2020 summaries are published in English only. We chose this period because its programmes are closed and its end dates are final; for the 2021--2027 programmes most planned end dates fall in 2025--26, after the most recent sub-metre imagery (Appendix~E). The frame keeps projects with at least one physical intervention category (education, health, social infrastructure, roads, urban transport, culture and tourism, energy renovation, water and environment), a single location, and a planned end on or before 31 December 2023: \NFrame{} projects.
+
+Table~\ref{tab:funnel} shows how the frame narrows to the projects we can check with imagery. Each row is a condition the next step needs; none of the cuts depends on the image outcome.
+
+\begin{table}[t]
+\caption{From all Kohesio records to checked projects. Each row keeps the projects of the row above that meet one more condition.}
+\label{tab:funnel}
+\small
+\begin{tabular}{@{}p{0.70\linewidth}r@{}}
+\toprule
+Condition & Projects \\
+\midrule
+All Romanian 2014--2020 operations in Kohesio & \NAllProjects \\
+Physical category, single location, planned end by 2023 (frame) & \NFrame \\
+LLM: new structure that should be visible from above & \NVisibleNew \\
+Geocoder places the named facility (object-level hit) & \NSiteHits \\
+Hit lies in the county Kohesio reports & \NCountyMatch \\
+Sub-metre image after planned end and an earlier image & \NProjAllPairs \\
+Earlier image taken before planned start (main sample) & \NProjChecked \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Sample sizes.} Three numbers are choices rather than outcomes. The gold sample has 60 projects because two coders label every item blind, and the course guidance asks for own labels on 50 to 100 items; 60 is what the team could code twice before the deadline. It falls short of the 20--30 items per category that T\"ornberg \cite{tornberg2024} recommends for validation: in the gold sample only health (18) comes close. We therefore report agreement on the binary labels (new visible structure, site named) with bootstrap intervals and give category agreement for the gold sample as a whole, not per category. The control set has \NControl{} usable sites (\NControlBuilt{} with new construction) because each site needs a human label from two image dates; half serve to tune the vision prompt, half are held out. With \NHoldBuilt{} built sites in the held-out half, a sensitivity of \SensSonHold{} has a 95\% Wilson interval of \SensSonHoldLo--\SensSonHoldHi{} \cite{wilson1927}, so differences between detectors smaller than about 20 points are not resolved. The main sample of \NProjChecked{} projects is not chosen; it is what remains after the conditions in Table~\ref{tab:funnel}. With 0 confirmed cases among the sites inspected, the 95\% upper bound on the share not built follows the rule of three \cite{hanley1983} and shrinks only with more checked projects.
+
+\paragraph{Gold sample.} We draw 60 projects, stratified by category group in proportion to the frame, using the SHA-256 hash of a fixed seed and the project identifier as the draw order. Within each group, projects alternate between a development split (\NDev) and a test split (\NTest). Three projects used as worked examples in prompt v3 are excluded. Two team members code all 60 from the same title and summary that the model sees, following a written manual (Appendix~C), independently and without access to model output.
+
+\paragraph{Pipeline.} Figure~\ref{fig:pipeline} shows the steps. The LLM turns each record into a claim (Section~\ref{sec:prompt}). A geocoder places the site named in the claim (Section~\ref{sec:locate}). Two image methods compare the site before the planned start and after the planned end (Section~\ref{sec:image}). Prompts and thresholds are tuned on development data and on half of the control set only. Code, prompts, the full call log and all derived data are available at \url{https://github.com/nkf-university/promised-vs-built-public}.
+
+\paragraph{Fit with the course method.} This is a research-track project. The six steps of the human-centred prompting cycle map onto it as follows: problem understanding (Section~1: the gap between reported and physical delivery); solution understanding and gold standard (two blind coders, the control set); prompt engineering (Table~\ref{tab:prompts}, one change per version, with an expectation); prompt evaluation (against the coders and, for images, the control set); iteration (at most two further versions, each aimed at one error category); and prototype (the function \path{check_project(id)} in the repository, which returns the claim, the site, both images and the flag for one Kohesio identifier).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{../figures/pipeline.pdf}
+\caption{Pipeline. Dashed: validation data. The LLM is used where the information exists only as text (step 1) and is tested as one of two options for the image step (step 3).}
+\label{fig:pipeline}
+\end{figure}
+
+%=====================================================================
+\section{Step 1: From Text to a Checkable Claim}\label{sec:prompt}
+\input{sec_prompt}
+
+\section{Step 2: Locating the Site}\label{sec:locate}
+\input{sec_locate}
+
+\section{Step 3: Detecting Construction}\label{sec:image}
+\input{sec_image}
+
+\section{Results: Promised vs.\ Built}\label{sec:results}
+\input{sec_results}
+
+\section{Discussion and Limitations}\label{sec:discussion}
+\input{sec_discussion}
+
+\section{Conclusion}
+\input{sec_conclusion}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs}
+
+\appendix
+\input{appendix}
+\end{document}

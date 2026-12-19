@@ -1,0 +1,1219 @@
+{
+ "olken2007": [
+  {
+   "title": "Monitoring Corruption: Evidence from a Field Experiment in Indonesia",
+   "authors": [
+    "Olken"
+   ],
+   "year": 2005,
+   "journal": "",
+   "doi": "10.3386/w11753",
+   "type": "report",
+   "volume": null,
+   "issue": null,
+   "page": null
+  },
+  {
+   "title": "Monitoring Corruption: Evidence from a Field Experiment in Indonesia",
+   "authors": [
+    "Olken"
+   ],
+   "year": 2007,
+   "journal": "Journal of Political Economy",
+   "doi": "10.1086/517935",
+   "type": "journal-article",
+   "volume": "115",
+   "issue": "2",
+   "page": "200-249"
+  },
+  {
+   "title": "Direct Democracy and Local Public Goods: Evidence from a Field Experiment in Indonesia",
+   "authors": [
+    "Olken"
+   ],
+   "year": 2008,
+   "journal": "",
+   "doi": "10.3386/w14123",
+   "type": "report",
+   "volume": null,
+   "issue": null,
+   "page": null
+  }
+ ],
+ "gilardi2023": "Expecting value: line 1 column 1 (char 0)",
+ "ludwig2025": [
+  {
+   "title": "Large Language Models: An Applied Econometric Framework",
+   "authors": [
+    "Ludwig",
+    "Mullainathan",
+    "Rambachan"
+   ],
+   "year": 2025,
+   "journal": "",
+   "doi": "10.3386/w33344",
+   "type": "report",
+   "volume": null,
+   "issue": null,
+   "page": null
+  },
+  {
+   "title": "Large Language Models: An Applied Econometric Framework",
+   "authors": [
+    "Ludwig",
+    "Mullainathan",
+    "Rambachan"
+   ],
+   "year": 2025,
+   "journal": "",
+   "doi": "10.2139/ssrn.5094968",
+   "type": "posted-content",
+   "volume": null,
+   "issue": null,
+   "page": null
+  },
+  {
+   "title": "Large Language Models: An Applied Econometric Framework",
+   "authors": [
+    "Ludwig",
+    "Mullainathan",
+    "Rambachan"
+   ],
+   "year": 2026,
+   "journal": "Annual Review of Economics",
+   "doi": "10.1146/annurev-economics-120925-105620",
+   "type": "journal-article",
+   "volume": "18",
+   "issue": "1",
+   "page": "283-316"
+  }
+ ],
+ "calderon2025": "Expecting value: line 1 column 1 (char 0)",
+ "bachtrogler2023": "Expecting value: line 1 column 1 (char 0)",
+ "asatryan2025": [
+  {
+   "title": "Evidence-Based Policy or Beauty Contest? An LLM-Based Meta-Analysis of EU Cohesion Policy Evaluations",
+   "authors": [
+    "Asatryan",
+    "Birkholz",
+    "Heinemann"
+   ],
+   "year": 2024,
+   "journal": "",
+   "doi": "10.2139/ssrn.4871648",
+   "type": "posted-content",
+   "volume": null,
+   "issue": null,
+   "page": null
+  },
+  {
+   "title": "The Future of Cohesion Policy",
+   "authors": [],
+   "year": 2025,
+   "journal": "",
+   "doi": "10.1628/978-3-16-164241-8",
+   "type": "edited-book",
+   "volume": null,
+   "issue": null,
+   "page": null
+  },
+  {
+   "title": "Evidence-based policy or beauty contest? An LLM-based meta-analysis of EU cohesion policy evaluations",
+   "authors": [
+    "Asatryan",
+    "Birkholz",
+    "Heinemann"
+   ],
+   "year": 2024,
+   "journal": "International Tax and Public Finance",
+   "doi": "10.1007/s10797-024-09875-4",
+   "type": "journal-article",
+   "volume": "32",
+   "issue": "2",
+   "page": "625-655"
+  }
+ ],
+ "benyishay2017": "Expecting value: line 1 column 1 (char 0)",
+ "decarolis2020": "Expecting value: line 1 column 1 (char 0)",
+ "fazekas2016": "Expecting value: line 1 column 1 (char 0)",
+ "cohen1960": "Expecting value: line 1 column 1 (char 0)",
+ "landis1977": "Expecting value: line 1 column 1 (char 0)",
+ "wilson1927": "Expecting value: line 1 column 1 (char 0)",
+ "hanley1983": "Expecting value: line 1 column 1 (char 0)",
+ "rogan1978": [
+  {
+   "title": "ESTIMATING PREVALENCE FROM THE RESULTS OF A SCREENING TEST",
+   "authors": [
+    "ROGAN",
+    "GLADEN"
+   ],
+   "year": 1978,
+   "journal": "American Journal of Epidemiology",
+   "doi": "10.1093/oxfordjournals.aje.a112510",
+   "type": "journal-article",
+   "volume": "107",
+   "issue": "1",
+   "page": "71-76"
+  },
+  {
+   "title": "RE: “ESTIMATING PREVALENCE FROM THE RESULTS OF A SCREENING TEST”",
+   "authors": [
+    "Marchevsky"
+   ],
+   "year": 1979,
+   "journal": "American Journal of Epidemiology",
+   "doi": "10.1093/oxfordjournals.aje.a112736",
+   "type": "journal-article",
+   "volume": "109",
+   "issue": "6",
+   "page": "720-721"
+  },
+  {
+   "title": "A FURTHER COMMENT ON “ESTIMATING PREVALENCE FROM THE RESULTS OF A SCREENING TEST”",
+   "authors": [
+    "Hilden"
+   ],
+   "year": 1979,
+   "journal": "American Journal of Epidemiology",
+   "doi": "10.1093/oxfordjournals.aje.a112737",
+   "type": "journal-article",
+   "volume": "109",
+   "issue": "6",
+   "page": "721-722"
+  }
+ ],
+ "korinek2023": "Expecting value: line 1 column 1 (char 0)",
+ "gentzkow2019": "Expecting value: line 1 column 1 (char 0)",
+ "zhu2017": [
+  {
+   "title": "Preface: Advancing deep learning for remote sensing time series data analysis",
+   "authors": [
+    "Zhang",
+    "Camps-Valls",
+    "Liang",
+    "Tuia",
+    "Pelletier",
+    "Zhu"
+   ],
+   "year": 2025,
+   "journal": "Remote Sensing of Environment",
+   "doi": "10.1016/j.rse.2025.114711",
+   "type": "journal-article",
+   "volume": "322",
+   "issue": null,
+   "page": "114711"
+  },
+  {
+   "title": "Deep Learning for the Earth Sciences",
+   "authors": [],
+   "year": 2021,
+   "journal": "",
+   "doi": "10.1002/9781119646181",
+   "type": "edited-book",
+   "volume": null,
+   "issue": null,
+   "page": null
+  },
+  {
+   "title": "Deep Learning in Remote Sensing: A Comprehensive Review and List of Resources",
+   "authors": [
+    "Zhu",
+    "Tuia",
+    "Mou",
+    "Xia",
+    "Zhang",
+    "Xu"
+   ],
+   "year": 2017,
+   "journal": "IEEE Geoscience and Remote Sensing Magazine",
+   "doi": "10.1109/mgrs.2017.2762307",
+   "type": "journal-article",
+   "volume": "5",
+   "issue": "4",
+   "page": "8-36"
+  }
+ ],
+ "henderson2012": [
+  {
+   "title": "Measuring Economic Growth from Outer Space",
+   "authors": [
+    "Henderson",
+    "Storeygard",
+    "Weil"
+   ],
+   "year": 2009,
+   "journal": "",
+   "doi": "10.3386/w15199",
+   "type": "report",
+   "volume": null,
+   "issue": null,
+   "page": null
+  },
+  {
+   "title": "Measuring Economic Growth from Outer Space",
+   "authors": [
+    "Henderson",
+    "Storeygard",
+    "Weil"
+   ],
+   "year": 2012,
+   "journal": "American Economic Review",
+   "doi": "10.1257/aer.102.2.994",
+   "type": "journal-article",
+   "volume": "102",
+   "issue": "2",
+   "page": "994-1028"
+  },
+  {
+   "title": "A Bright Idea for Measuring Economic Growth",
+   "authors": [
+    "Henderson",
+    "Storeygard",
+    "Weil"
+   ],
+   "year": 2011,
+   "journal": "American Economic Review",
+   "doi": "10.1257/aer.101.3.194",
+   "type": "journal-article",
+   "volume": "101",
+   "issue": "3",
+   "page": "194-199"
+  }
+ ],
+ "brown2022": [
+  {
+   "title": "Dynamic World, Near real-time global 10 m land use land cover mapping",
+   "authors": [
+    "Brown",
+    "Brumby",
+    "Guzder-Williams",
+    "Birch",
+    "Hyde",
+    "Mazzariello"
+   ],
+   "year": 2022,
+   "journal": "Scientific Data",
+   "doi": "10.1038/s41597-022-01307-4",
+   "type": "journal-article",
+   "volume": "9",
+   "issue": "1",
+   "page": null
+  },
+  {
+   "title": "Global 10 m Land Use Land Cover Datasets: A Comparison of Dynamic World, World Cover and Esri Land Cover",
+   "authors": [
+    "Venter",
+    "Barton",
+    "Chakraborty",
+    "Simensen",
+    "Singh"
+   ],
+   "year": 2022,
+   "journal": "Remote Sensing",
+   "doi": "10.3390/rs14164101",
+   "type": "journal-article",
+   "volume": "14",
+   "issue": "16",
+   "page": "4101"
+  },
+  {
+   "title": "Landscape Approach for Land-Use/Land-Cover Classification and Mapping at Different Scales",
+   "authors": [],
+   "year": 2005,
+   "journal": "Understanding Land-Use and Land-cover Change in Global and Regional Context",
+   "doi": "10.1201/9781482294477-24",
+   "type": "book-chapter",
+   "volume": null,
+   "issue": null,
+   "page": "247-262"
+  }
+ ],
+ "becker2010": "Expecting value: line 1 column 1 (char 0)",
+ "charron2014": "Expecting value: line 1 column 1 (char 0)",
+ "gilardi2023_oa": [
+  {
+   "title": "ChatGPT outperforms crowd workers for text-annotation tasks",
+   "authors": [
+    "Fabrizio Gilardi",
+    "Meysam Alizadeh",
+    "Maël Kubli"
+   ],
+   "year": 2023,
+   "journal": "Proceedings of the National Academy of Sciences",
+   "doi": "https://doi.org/10.1073/pnas.2305016120",
+   "volume": "120",
+   "issue": "30",
+   "first_page": "e2305016120",
+   "last_page": "e2305016120",
+   "cited": 2961
+  },
+  {
+   "title": "Replication Data for: ChatGPT outperforms crowd-workers for text-annotation tasks",
+   "authors": [
+    "Fabrizio Gilardi",
+    "Meysam Alizadeh",
+    "Maël Kubli"
+   ],
+   "year": 2023,
+   "journal": "Harvard Dataverse",
+   "doi": "https://doi.org/10.7910/dvn/pqyf6m",
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 1
+  },
+  {
+   "title": "ChatGPT-4 Outperforms Experts and Crowd Workers in Annotating Political Twitter Messages with Zero-Shot Learning",
+   "authors": [
+    "Petter Törnberg"
+   ],
+   "year": 2023,
+   "journal": "arXiv",
+   "doi": "https://doi.org/10.48550/arxiv.2304.06588",
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 581
+  }
+ ],
+ "calderon2025_oa": [
+  {
+   "title": "The Alternative Annotator Test for LLM-as-a-Judge: How to Statistically Justify Replacing Human Annotators with LLMs",
+   "authors": [
+    "Nitay Calderon",
+    "Roi Reichart",
+    "Rotem Dror"
+   ],
+   "year": 2025,
+   "journal": "Proceedings of the conference - Association for Computational Linguistics. Meeting",
+   "doi": "https://doi.org/10.18653/v1/2025.acl-long.782",
+   "volume": null,
+   "issue": null,
+   "first_page": "16051",
+   "last_page": "16081",
+   "cited": 197
+  },
+  {
+   "title": "AltRA-Test: An Alternative Annotator Test for LLM Judges Without Shared Annotators",
+   "authors": [
+    "Nagham Omar",
+    "Rotem Dror",
+    "Almog Gueta",
+    "Avigdor Gal",
+    "Roi Reichart",
+    "Nitay Calderon"
+   ],
+   "year": 2026,
+   "journal": "arXiv",
+   "doi": "https://doi.org/10.48550/arxiv.2611.26073",
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 0
+  },
+  {
+   "title": "A survey on LLM-as-a-judge",
+   "authors": [
+    "Jiawei Gu",
+    "Xuhui Jiang",
+    "Zhichao Shi",
+    "Hexiang Tan",
+    "Xuehao Zhai",
+    "Chengjin Xu"
+   ],
+   "year": 2026,
+   "journal": "The Innovation",
+   "doi": "https://doi.org/10.1016/j.xinn.2025.101253",
+   "volume": "7",
+   "issue": "6",
+   "first_page": "101253",
+   "last_page": "101253",
+   "cited": 2434
+  }
+ ],
+ "bachtrogler2023_oa": [
+  {
+   "title": "EU cohesion policy on the ground: Analyzing small-scale effects using satellite data",
+   "authors": [
+    "Julia Bachtrögler",
+    "Mathias Dolls",
+    "Carla Krolage",
+    "Paul Schüle",
+    "Hannes Taubenböck",
+    "Matthias Weigand"
+   ],
+   "year": 2023,
+   "journal": "Regional Science and Urban Economics",
+   "doi": "https://doi.org/10.1016/j.regsciurbeco.2023.103954",
+   "volume": "103",
+   "issue": null,
+   "first_page": "103954",
+   "last_page": "103954",
+   "cited": 26
+  },
+  {
+   "title": "Evaluating EU cohesion policy using satellite data",
+   "authors": [
+    "Julia Bachtrögler",
+    "Mathias Dolls",
+    "Schüle, Paul",
+    "Hannes Taubenböck",
+    "Matthias Weigand"
+   ],
+   "year": 2021,
+   "journal": "elib (German Aerospace Center)",
+   "doi": "https://doi.org/10.11586/2021047",
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 3
+  },
+  {
+   "title": "The Distributional Effects of Place-Based Policies in the EU The distributional effects of place-based policies in the EU",
+   "authors": [
+    "Valentin F. Lang"
+   ],
+   "year": 2024,
+   "journal": "SSRN Electronic Journal",
+   "doi": "https://doi.org/10.2139/ssrn.4871698",
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 2
+  }
+ ],
+ "benyishay2017_oa": [
+  {
+   "title": "Aid Projects and Firm Performance",
+   "authors": [
+    "Silvia Marchesi",
+    "Tania Masi",
+    "Saumik Paul"
+   ],
+   "year": 2024,
+   "journal": "Economic Development and Cultural Change",
+   "doi": "https://doi.org/10.1086/730829",
+   "volume": "73",
+   "issue": "3",
+   "first_page": "1251",
+   "last_page": "1295",
+   "cited": 12
+  },
+  {
+   "title": "Is Favoritism a Threat to Chinese Aid Effectiveness? A Subnational Analysis of Chinese Development Projects",
+   "authors": [
+    "Axel Dreher",
+    "Andreas Fuchs",
+    "Roland Hodler",
+    "Bradley C. Parks",
+    "Paul A. Raschky",
+    "Michael J. Tierney"
+   ],
+   "year": 2021,
+   "journal": "World Development",
+   "doi": "https://doi.org/10.1016/j.worlddev.2020.105291",
+   "volume": "139",
+   "issue": null,
+   "first_page": "105291",
+   "last_page": "105291",
+   "cited": 117
+  },
+  {
+   "title": "The economic efficiency of aid targeting",
+   "authors": [
+    "Ariel BenYishay",
+    "Matthew D. DiLorenzo",
+    "Carrie B. Dolan"
+   ],
+   "year": 2022,
+   "journal": "World Development",
+   "doi": "https://doi.org/10.1016/j.worlddev.2022.106062",
+   "volume": "160",
+   "issue": null,
+   "first_page": "106062",
+   "last_page": "106062",
+   "cited": 16
+  }
+ ],
+ "decarolis2020_oa": [
+  {
+   "title": "Bureaucratic Competence and Procurement Outcomes",
+   "authors": [
+    "Francesco Decarolis",
+    "Leonardo Maria Giuffrida",
+    "Elisabetta Iossa",
+    "Vincenzo Mollisi",
+    "Giancarlo Spagnolo"
+   ],
+   "year": 2020,
+   "journal": "The Journal of Law Economics and Organization",
+   "doi": "https://doi.org/10.1093/jleo/ewaa004",
+   "volume": "36",
+   "issue": "3",
+   "first_page": "537",
+   "last_page": "597",
+   "cited": 115
+  },
+  {
+   "title": "Bureaucratic Competence and Procurement Outcomes",
+   "authors": [
+    "Francesco Decarolis",
+    "Leonardo Maria Giuffrida",
+    "Elisabetta Iossa",
+    "Vincenzo Mollisi",
+    "Giancarlo Spagnolo"
+   ],
+   "year": 2018,
+   "journal": "National Bureau of Economic Research",
+   "doi": "https://doi.org/10.3386/w24201",
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 52
+  },
+  {
+   "title": "Public Procurement in Law and Practice",
+   "authors": [
+    "Erica Bosio",
+    "Simeon Djankov",
+    "Edward L. Glaeser",
+    "Andrei Shleifer"
+   ],
+   "year": 2022,
+   "journal": "American Economic Review",
+   "doi": "https://doi.org/10.1257/aer.20200738",
+   "volume": "112",
+   "issue": "4",
+   "first_page": "1091",
+   "last_page": "1117",
+   "cited": 349
+  }
+ ],
+ "fazekas2016_oa": [
+  {
+   "title": "From Corruption to State Capture: A New Analytical Framework with Empirical Applications from Hungary",
+   "authors": [
+    "Mihály Fazekas",
+    "István János Tóth"
+   ],
+   "year": 2016,
+   "journal": "Political Research Quarterly",
+   "doi": "https://doi.org/10.1177/1065912916639137",
+   "volume": "69",
+   "issue": "2",
+   "first_page": "320",
+   "last_page": "334",
+   "cited": 307
+  },
+  {
+   "title": "Rational autocrats? Drivers of corruption patterns in competitive authoritarian regimes: towards an explanatory framework with empirical applications from Hungary",
+   "authors": [
+    "Áron Hajnal"
+   ],
+   "year": 2025,
+   "journal": "European Political Science",
+   "doi": "https://doi.org/10.1057/s41304-025-00514-y",
+   "volume": "24",
+   "issue": "2",
+   "first_page": "178",
+   "last_page": "197",
+   "cited": 11
+  },
+  {
+   "title": "Corruption and complexity: a scientific framework for the analysis of corruption networks",
+   "authors": [
+    "Issa Luna-Pla",
+    "José Roberto Nicolás-Carlock"
+   ],
+   "year": 2020,
+   "journal": "Applied Network Science",
+   "doi": "https://doi.org/10.1007/s41109-020-00258-2",
+   "volume": "5",
+   "issue": "1",
+   "first_page": "13",
+   "last_page": null,
+   "cited": 177
+  }
+ ],
+ "cohen1960_oa": [
+  {
+   "title": "A Coefficient of Agreement for Nominal Scales",
+   "authors": [
+    "Jacob Cohen"
+   ],
+   "year": 1960,
+   "journal": "Educational and Psychological Measurement",
+   "doi": "https://doi.org/10.1177/001316446002000104",
+   "volume": "20",
+   "issue": "1",
+   "first_page": "37",
+   "last_page": "46",
+   "cited": 53888
+  },
+  {
+   "title": "A coefficient of agreement of nominal scales",
+   "authors": [
+    "Jack Cohen"
+   ],
+   "year": 1960,
+   "journal": "Psychological Bulletin",
+   "doi": null,
+   "volume": "20",
+   "issue": null,
+   "first_page": "37",
+   "last_page": "46",
+   "cited": 321
+  },
+  {
+   "title": "A Coefficient of Agreement for Nominal Scales: An Asymmetric Version of Kappa",
+   "authors": [
+    "Tarald O. Kvålseth"
+   ],
+   "year": 1991,
+   "journal": "Educational and Psychological Measurement",
+   "doi": "https://doi.org/10.1177/0013164491511008",
+   "volume": "51",
+   "issue": "1",
+   "first_page": "95",
+   "last_page": "101",
+   "cited": 48
+  }
+ ],
+ "landis1977_oa": [
+  {
+   "title": "The Measurement of Observer Agreement for Categorical Data",
+   "authors": [
+    "John Richard Landis",
+    "Gary G. Koch"
+   ],
+   "year": 1977,
+   "journal": "Biometrics",
+   "doi": "https://doi.org/10.2307/2529310",
+   "volume": "33",
+   "issue": "1",
+   "first_page": "159",
+   "last_page": "174",
+   "cited": 98660
+  },
+  {
+   "title": "A general methodology for the measurement of observer agreement when the data are categorical",
+   "authors": [
+    "John Richard Landis"
+   ],
+   "year": 1975,
+   "journal": "NCSU Libraries Repository (North Carolina State University Libraries)",
+   "doi": null,
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 7
+  },
+  {
+   "title": "Measurement of Observer Agreement",
+   "authors": [
+    "Harold L. Kundel",
+    "Marcia Polansky"
+   ],
+   "year": 2003,
+   "journal": "Radiology",
+   "doi": "https://doi.org/10.1148/radiol.2282011860",
+   "volume": "228",
+   "issue": "2",
+   "first_page": "303",
+   "last_page": "308",
+   "cited": 1260
+  }
+ ],
+ "wilson1927_oa": [
+  {
+   "title": "Probable Inference, the Law of Succession, and Statistical Inference",
+   "authors": [
+    "Edwin Bidwell Wilson"
+   ],
+   "year": 1927,
+   "journal": "Journal of the American Statistical Association",
+   "doi": "https://doi.org/10.1080/01621459.1927.10502953",
+   "volume": "22",
+   "issue": "158",
+   "first_page": "209",
+   "last_page": "212",
+   "cited": 7244
+  },
+  {
+   "title": "Statistical Inference",
+   "authors": [
+    "George Casella",
+    "Roger L. Berger"
+   ],
+   "year": 1993,
+   "journal": "Chapman & Hall/CRC eBooks",
+   "doi": "https://doi.org/10.1201/9781003456285",
+   "volume": "49",
+   "issue": "1",
+   "first_page": "320",
+   "last_page": null,
+   "cited": 1190
+  },
+  {
+   "title": "Inference by Believers in the Law of Small Numbers",
+   "authors": [
+    "Matthew Rabin"
+   ],
+   "year": 2002,
+   "journal": "The Quarterly Journal of Economics",
+   "doi": "https://doi.org/10.1162/003355302760193896",
+   "volume": "117",
+   "issue": "3",
+   "first_page": "775",
+   "last_page": "816",
+   "cited": 744
+  }
+ ],
+ "hanley1983_oa": [
+  {
+   "title": "If Nothing Goes Wrong, Is Everything All Right? Interpreting Zero Numerators",
+   "authors": [
+    "James A. Hanley"
+   ],
+   "year": 1983,
+   "journal": "JAMA",
+   "doi": "https://doi.org/10.1001/jama.1983.03330370053031",
+   "volume": "249",
+   "issue": "13",
+   "first_page": "1743",
+   "last_page": "1745",
+   "cited": 1615
+  },
+  {
+   "title": "If Nothing Goes Wrong, Is Everything All Right?",
+   "authors": [
+    "Jay Charles Horrow"
+   ],
+   "year": 2008,
+   "journal": "Journal of Cardiothoracic and Vascular Anesthesia",
+   "doi": "https://doi.org/10.1053/j.jvca.2008.07.008",
+   "volume": "22",
+   "issue": "5",
+   "first_page": "653",
+   "last_page": "654",
+   "cited": 10
+  },
+  {
+   "title": "If a little bit is wrong, how much is alright? Interpreting the significance of small numerators in clinical trials",
+   "authors": [
+    "Michael L. Beach",
+    "Brian Daniel Sites"
+   ],
+   "year": 2014,
+   "journal": "Anaesthesia",
+   "doi": "https://doi.org/10.1111/anae.12980",
+   "volume": "70",
+   "issue": "3",
+   "first_page": "249",
+   "last_page": "252",
+   "cited": 9
+  }
+ ],
+ "korinek2023_oa": [
+  {
+   "title": "Generative AI for Economic Research: Use Cases and Implications for Economists",
+   "authors": [
+    "Anton Korinek"
+   ],
+   "year": 2023,
+   "journal": "Journal of Economic Literature",
+   "doi": "https://doi.org/10.1257/jel.20231736",
+   "volume": "61",
+   "issue": "4",
+   "first_page": "1281",
+   "last_page": "1317",
+   "cited": 486
+  },
+  {
+   "title": "Generative AI for Economic Research: LLMs Learn to Collaborate and Reason",
+   "authors": [
+    "Anton Korinek"
+   ],
+   "year": 2024,
+   "journal": "National Bureau of Economic Research",
+   "doi": "https://doi.org/10.3386/w33198",
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 26
+  },
+  {
+   "title": "Transforming Economic Research Through Generative AI",
+   "authors": [
+    "Varsha Tanaji Shinde",
+    "Vishal. V. Ambedkar"
+   ],
+   "year": 2026,
+   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+   "doi": "https://doi.org/10.5281/zenodo.18918709",
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 0
+  }
+ ],
+ "gentzkow2019_oa": [
+  {
+   "title": "Mobilizing Text As Data",
+   "authors": [
+    "Jihun Bae",
+    "Chung‐Yu Hung",
+    "Laurence van Lent"
+   ],
+   "year": 2023,
+   "journal": "European Accounting Review",
+   "doi": "https://doi.org/10.1080/09638180.2023.2218423",
+   "volume": "32",
+   "issue": "5",
+   "first_page": "1085",
+   "last_page": "1106",
+   "cited": 57
+  },
+  {
+   "title": "Text Algorithms in Economics",
+   "authors": [
+    "Elliott Ash",
+    "Stephen E. Hansen"
+   ],
+   "year": 2023,
+   "journal": "Annual Review of Economics",
+   "doi": "https://doi.org/10.1146/annurev-economics-082222-074352",
+   "volume": "15",
+   "issue": "1",
+   "first_page": "659",
+   "last_page": "688",
+   "cited": 306
+  },
+  {
+   "title": "Text as Data in Environmental Economics and Policy",
+   "authors": [
+    "Eugenie Dugoua",
+    "Marion Dumas",
+    "Joëlle Noailly"
+   ],
+   "year": 2022,
+   "journal": "Review of Environmental Economics and Policy",
+   "doi": "https://doi.org/10.1086/721079",
+   "volume": "16",
+   "issue": "2",
+   "first_page": "346",
+   "last_page": "356",
+   "cited": 26
+  }
+ ],
+ "becker2010_oa": [
+  {
+   "title": "Going NUTS: The effect of EU Structural Funds on regional performance",
+   "authors": [
+    "Sascha O. Becker",
+    "Peter H Egger",
+    "Maximilian V. Ehrlich"
+   ],
+   "year": 2010,
+   "journal": "Journal of Public Economics",
+   "doi": "https://doi.org/10.1016/j.jpubeco.2010.06.006",
+   "volume": "94",
+   "issue": "9-10",
+   "first_page": "578",
+   "last_page": "590",
+   "cited": 862
+  },
+  {
+   "title": "EU Structural Funds and Regional Income Convergence A Sobering Experience",
+   "authors": [
+    "Philipp Breidenbach",
+    "Timo Mitze",
+    "Christoph Μ. Schmidt"
+   ],
+   "year": 2016,
+   "journal": "SSRN Electronic Journal",
+   "doi": "https://doi.org/10.2139/ssrn.2758674",
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 70
+  },
+  {
+   "title": "Regional development, Absorption problems and the EU Structural Funds",
+   "authors": [
+    "Andrej Horvat",
+    "Günther Maier"
+   ],
+   "year": 2004,
+   "journal": "RePEc: Research Papers in Economics",
+   "doi": null,
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 24
+  }
+ ],
+ "charron2014_oa": [
+  {
+   "title": "Regional Governance Matters: Quality of Government within European Union Member States",
+   "authors": [
+    "Nicholas Charron",
+    "Lewis Dijkstra",
+    "Víctor Lapuente"
+   ],
+   "year": 2013,
+   "journal": "Regional Studies",
+   "doi": "https://doi.org/10.1080/00343404.2013.770141",
+   "volume": "48",
+   "issue": "1",
+   "first_page": "68",
+   "last_page": "90",
+   "cited": 883
+  },
+  {
+   "title": "Quality of government and regional resilience in the European Union. Evidence from the Great Recession",
+   "authors": [
+    "Roberto Ezcurra",
+    "Vicente Orts Ríos"
+   ],
+   "year": 2019,
+   "journal": "Papers of the Regional Science Association",
+   "doi": "https://doi.org/10.1111/pirs.12417",
+   "volume": "98",
+   "issue": "3",
+   "first_page": "1267",
+   "last_page": "1291",
+   "cited": 189
+  },
+  {
+   "title": "Quality of government and regional trade: evidence from European Union regions",
+   "authors": [
+    "Javier Barbero",
+    "Giovanni Mandras",
+    "Ernesto Rodríguez‐Crespo",
+    "Andrés Rodríguez‐Pose"
+   ],
+   "year": 2021,
+   "journal": "Regional Studies",
+   "doi": "https://doi.org/10.1080/00343404.2021.1873934",
+   "volume": "55",
+   "issue": "7",
+   "first_page": "1240",
+   "last_page": "1251",
+   "cited": 54
+  }
+ ],
+ "olken2007_oa": [
+  {
+   "title": "Monitoring Corruption: Evidence from a Field Experiment in Indonesia",
+   "authors": [
+    "Benjamin A. Olken"
+   ],
+   "year": 2007,
+   "journal": "Journal of Political Economy",
+   "doi": "https://doi.org/10.1086/517935",
+   "volume": "115",
+   "issue": "2",
+   "first_page": "200",
+   "last_page": "249",
+   "cited": 2104
+  },
+  {
+   "title": "Monitoring Corruption: Evidence from a Field Experiment in Indonesia",
+   "authors": [
+    "Benjamin A. Olken"
+   ],
+   "year": 2005,
+   "journal": "National Bureau of Economic Research",
+   "doi": "https://doi.org/10.3386/w11753",
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 300
+  },
+  {
+   "title": "Monitoring Corruption: Evidence from a Field Experiment in Indonesia",
+   "authors": [
+    "Benjamin A. Olken"
+   ],
+   "year": 2007,
+   "journal": "Harvard Dataverse",
+   "doi": "https://doi.org/10.7910/dvn/i6b536",
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 25
+  }
+ ],
+ "henderson2012_oa": [
+  {
+   "title": "Measuring Economic Growth from Outer Space",
+   "authors": [
+    "J. Vernon Henderson",
+    "Adam Storeygard",
+    "David Nathan Weil"
+   ],
+   "year": 2012,
+   "journal": "American Economic Review",
+   "doi": "https://doi.org/10.1257/aer.102.2.994",
+   "volume": "102",
+   "issue": "2",
+   "first_page": "994",
+   "last_page": "1028",
+   "cited": 3190
+  },
+  {
+   "title": "Measuring Economic Growth from Outer Space",
+   "authors": [
+    "J. Vernon Henderson",
+    "Adam Storeygard",
+    "David Nathan Weil"
+   ],
+   "year": 2009,
+   "journal": "National Bureau of Economic Research",
+   "doi": "https://doi.org/10.3386/w15199",
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 149
+  },
+  {
+   "title": "Measuring Economic Growth from Outer Space: A Comment",
+   "authors": [
+    "Marcus Berliant",
+    "Adam Weiss"
+   ],
+   "year": 2013,
+   "journal": "Munich Personal RePEc Archive (Ludwig Maximilian University of Munich)",
+   "doi": null,
+   "volume": null,
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 5
+  }
+ ],
+ "drusch2012_oa": [
+  {
+   "title": "Sentinel-2: ESA's Optical High-Resolution Mission for GMES Operational Services",
+   "authors": [
+    "Matthias Drusch",
+    "Umberto Del Bello",
+    "Stefane Carlier",
+    "O. Colin",
+    "V. Fernandez",
+    "Ferran Gascon"
+   ],
+   "year": 2012,
+   "journal": "Remote Sensing of Environment",
+   "doi": "https://doi.org/10.1016/j.rse.2011.11.026",
+   "volume": "120",
+   "issue": null,
+   "first_page": "25",
+   "last_page": "36",
+   "cited": 6507
+  },
+  {
+   "title": "Sentinel-2 optical high resolution mission for GMES operational services",
+   "authors": [
+    "Philippe Martimort",
+    "Olivier Arinò",
+    "Michael Berger",
+    "Roberto Biasutti",
+    "B. Carnicero",
+    "Umberto Del Bello"
+   ],
+   "year": 2007,
+   "journal": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+   "doi": "https://doi.org/10.1109/igarss.2007.4423394",
+   "volume": null,
+   "issue": null,
+   "first_page": "2677",
+   "last_page": "2680",
+   "cited": 95
+  },
+  {
+   "title": "Sentinel-2 Optical High Resolution Mission for GMES Land Operational Services",
+   "authors": [
+    "Matthias Drusch",
+    "Ferran Gascon",
+    "Philippe Martimort",
+    "François Spoto"
+   ],
+   "year": 2009,
+   "journal": "AGUFM",
+   "doi": null,
+   "volume": "2009",
+   "issue": null,
+   "first_page": null,
+   "last_page": null,
+   "cited": 0
+  }
+ ],
+ "zha2003_oa": [
+  {
+   "title": "Use of normalized difference built-up index in automatically mapping urban areas from TM imagery",
+   "authors": [
+    "Yong Zha",
+    "Jay Gao",
+    "Shaoxiang Ni"
+   ],
+   "year": 2003,
+   "journal": "International Journal of Remote Sensing",
+   "doi": "https://doi.org/10.1080/01431160304987",
+   "volume": "24",
+   "issue": "3",
+   "first_page": "583",
+   "last_page": "594",
+   "cited": 3650
+  },
+  {
+   "title": "A Modified Normalized Difference Impervious Surface Index (MNDISI) for Automatic Urban Mapping from Landsat Imagery",
+   "authors": [
+    "Zhongchang Sun",
+    "Cuizhen Wang",
+    "Huadong Guo",
+    "Ranran Shang"
+   ],
+   "year": 2017,
+   "journal": "Remote Sensing",
+   "doi": "https://doi.org/10.3390/rs9090942",
+   "volume": "9",
+   "issue": "9",
+   "first_page": "942",
+   "last_page": null,
+   "cited": 111
+  },
+  {
+   "title": "Improving the normalized difference built-up index to map urban built-up areas using a semiautomatic segmentation approach",
+   "authors": [
+    "Chunyang He",
+    "Peijun Shi",
+    "Dingyong Xie",
+    "Yuanyuan Zhao"
+   ],
+   "year": 2010,
+   "journal": "Remote Sensing Letters",
+   "doi": "https://doi.org/10.1080/01431161.2010.481681",
+   "volume": "1",
+   "issue": "4",
+   "first_page": "213",
+   "last_page": "221",
+   "cited": 437
+  }
+ ]
+}
