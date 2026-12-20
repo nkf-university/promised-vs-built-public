@@ -1,0 +1,28 @@
+{
+ "id": "Q2747525",
+ "claim": {
+  "intervention_type": "new_building",
+  "new_footprint": "yes",
+  "visible_submetre": "yes",
+  "site_text": "Cresa/Gradinita with extended program in Buftea, replacing the old body (C1) of kindergarten No. 5",
+  "site_specificity": "named_facility",
+  "locality": "Buftea",
+  "county": "Ilfov"
+ },
+ "site": {
+  "query": "Grădinița nr. 5, Buftea, Ilfov, Romania",
+  "hit_level": "site",
+  "lat": "44.5645056",
+  "lon": "25.9431506",
+  "dist_to_kohesio_m": "741"
+ },
+ "images": {
+  "before": "2017-05-03",
+  "after": "2025-09-05",
+  "files": [
+   "projects_tiles/Q2747525_t0.jpg",
+   "projects_tiles/Q2747525_t1.jpg"
+  ]
+ },
+ "flag": "visible change"
+}

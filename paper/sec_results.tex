@@ -1,12 +1,41 @@
-\paragraph{Sample.} Of the \NCountyMatch{} visible projects placed at object level in the right county, \NProjAllPairs{} have a Wayback capture after their planned end and an earlier one. For \NProjChecked{} of them the earlier capture also predates the planned start, so the pair brackets the works; this is the main sample. Wayback's irregular revisits, not the text or the geocoder, cut the sample at this step: in the other pairs the earlier capture falls during construction.
+\paragraph{Sample.} Of the \NCountyMatch{} checkable projects placed at object level in the right county, \NProjAllPairs{} have a Wayback capture after their planned end and an earlier one. For \NProjChecked{} of them the earlier capture also predates the planned start, so the pair brackets the works; this is the main sample (EU contribution \euro\MainEUMn{} million, median \euro\MainEUMedianMn{} million). Wayback's irregular revisits cut the sample at this step: in the other pairs the earlier capture falls during construction.
 
-\paragraph{Share with no visible change.} With Sonnet~5.5 and prompt p1, \NProjNoChangePOne{} of the \NProjChecked{} projects (\PctProjNoChange, 95\% CI \PctProjNoChangeLo--\PctProjNoChangeHi) show no new building, extension or paved surface inside the circle; corrected for the detector's control-set error rates \cite{rogan1978}, the share is \PctProjNoChangeRG. With prompt p2, which misses more construction on the control set, it is \PctProjNoChangePTwo. Across all \NProjAllPairs{} pairs it is \PctProjNoChangeAll.
+\begin{table}[t]
+\caption{Two independent reviews of the \NRev{} main-sample projects.}
+\label{tab:review}
+\small
+\begin{tabular}{@{}p{0.76\linewidth}r@{}}
+\toprule
+& Projects \\
+\midrule
+\multicolumn{2}{@{}l}{\emph{Is the 60~m circle on the site of the works?}} \\
+Both reviewers: on site & \NBothOn \\
+One reviewer: on site & \NOneOn \\
+Neither & \NNoneOn \\
+\midrule
+\multicolumn{2}{@{}l}{\emph{What does the later image show inside the circle?}} \\
+Both: the promised structure & \NBothPromised \\
+At least one: the promised structure & \NAnyPromised \\
+Both: no visible change (all judged off site by at least one) & \NBothNoChange \\
+\midrule
+\multicolumn{2}{@{}l}{\emph{On site and no visible change (candidate non-delivery)}} \\
+According to both reviewers & \NCandBoth \\
+According to exactly one reviewer & \NCandOne \\
+\bottomrule
+\end{tabular}
+\end{table}
 
-\paragraph{What the flags are.} A flag is a reason to look, not a finding. We inspected all \NProjNoChangePOne{} flagged pairs (Appendix~D). In \NFlagOffSite{} cases the point is not where the works are: the centroid of an airport, a long street, a citadel or a hill with the same name as the district where a square was built (Figure~\ref{fig:example}b). In \NFlagAmbiguous{} cases the point is right but the works, such as an extension inside a hospital or university courtyard or the widening of a port road, are hard to see at this scale. In none of them does the image show an untouched site where the works should be. Treating the \NEffAtSite{} correctly placed projects as a sample with zero confirmed non-delivery, the one-sided 95\% upper bound on the rate of non-delivery at correctly located sites is $1 - 0.05^{1/n} =$ \UpperBoundNotBuilt{} \cite{hanley1983}, or \UpperBoundNotBuiltAdj{} after dividing by the detector's sensitivity. A detection is not proof either: in Figure~\ref{fig:example}a the circle shows new buildings, but the image alone cannot tell whether one of them is the kindergarten.
+\paragraph{Is the circle in the right place?} The reviewers agree on this for \AgreeRevSite{} of the projects ($\kappa = \KRevSite$ [\KRevSiteLo, \KRevSiteHi]). Reviewer~1 looked up \NROneLookup{} sites on a street map and judges \NROneOff{} circles off site: a runway instead of the terminal, a wrong address for a kindergarten, a building just outside the circle. Reviewer~2 used no map and judges \NRTwoOff{} off site. Both accept the circle for \NBothOn{} projects (\PctBothOn). Location is where people disagree, and the reviewer who checked a map finds more than three times as many misplaced circles.
+
+\paragraph{What the images show.} The reviewers agree on the outcome for \AgreeRevOut{} of the projects ($\kappa = \KRevOut$ [\KRevOutLo, \KRevOutHi]). Both see the promised structure in \NBothPromised{} projects and at least one of them in \NAnyPromised{} (Figure~\ref{fig:example}a). Of the \NBothOn{} projects that both place on site, \NBothOnAnyPromised{} show the promised structure to at least one reviewer, \NBothOnBothCant{} cannot be judged by either (airport security works, two hospital extensions, an urban regeneration project), and \NBothOnOther{} is a university extension where one sees no change and the other cannot tell.
+
+\paragraph{Answer to RQ4.} In no project do both reviewers find a correctly placed circle without a visible change. In \NCandOne{} projects exactly one reviewer does, and in \NCandOneOtherOff{} of these the other reviewer judges the circle off site (Appendix~F lists them). We therefore have zero confirmed cases among the \NBothOn{} projects that both reviewers place on site. The one-sided 95\% upper bound on the rate of non-delivery among correctly located sites is $1 - 0.05^{1/n} =$ \BoundBothOn{} \cite{hanley1983}. The first build reported \UpperBoundNotBuilt{}, based on \NEffAtSite{} sites that the model's own review of the flags had accepted. The human review accepts fewer sites, so the honest bound is wider. A null result of this kind says little about delivery and a lot about measurement: \NRev{} of \NFrame{} projects reach this step, and for more than half of those two people do not agree that they are looking at the right place.
+
+\paragraph{Detectors on funded sites.} Scored against the reviewers, the detectors do better here than on the control sites. Sonnet~5.5 with p1 reports no change for \DetFlags{} of the \NRev{} pairs. Where reviewer~1 gives a clear answer it finds \DetROneTP{} of \DetROneNPos{} changes and all \DetROneNNeg{} cases without change ($\kappa = \DetROneK$); against reviewer~2 it finds all \DetRTwoNPos{} changes and \DetRTwoTN{} of \DetRTwoNNeg{} cases without ($\kappa = \DetRTwoK$). It answers yes for all \NBothPromised{} projects where both reviewers see the promised structure and no for all \NBothNoChange{} where both see nothing new. The two reviewers agree with each other on this binary question at $\kappa = \KRevChange$ (\NRevChange{} projects). The configuration the calibration rule selected, Haiku~5.5 with p3, reports no change for \WinFlags{} pairs and finds \WinYesBothPromised{} of the structures both reviewers see. A school wing is easier to see than a garage. The first build's review of its own \NFirstOff{} off-site flags is confirmed by at least one reviewer in \NFirstOffAny{} cases and by both in \NFirstOffBoth.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\linewidth]{../figures/example_pairs.jpg}
-\caption{Two projects, before the planned start and after the planned end (Esri Wayback). The circle has a radius of 60~m around the geocoded site.}
+\caption{Two main-sample projects, before the planned start and after the planned end (Esri World Imagery Wayback). The circle has a radius of 60~m around the geocoded site.}
 \label{fig:example}
 \end{figure}

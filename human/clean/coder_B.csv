@@ -1,0 +1,61 @@
+row,id,split,intervention_type,new_footprint,visible_submetre,visible_10m,multi_site,site_specificity,loc_confidence,site_text,locality,county,note,lat,lon
+1,Q2745426,dev,energy_renovation,unclear,no,no,no,named_facility,high,Oradea – Orthodox High School Bishop Roman Ciorogariu,Oradea,,,47.070882,21.911089
+2,Q2740944,test,energy_renovation,unclear,no,no,yes,locality,low,"INCREASING ENERGY EFFICIENCY OF HOUSING BLOCKS IN THE CITY OF DARMANESTI As such, most of the blocks are near the Rafinaria platform.",Darmanesti,,,,
+3,Q2747378,dev,energy_renovation,unclear,no,no,no,locality,low,"The general objective of the financing demand is to increase the energy efficiency of 9 residential buildings in Sector 3 of Bucharest and to promote a more resource-efficient, greener and more competitive economy through smart energy management, with sustainable development",Bucharest,,,,
+4,Q2747345,test,energy_renovation,yes,yes,unclear,yes,locality,low,"The general objective of the financing demand is to increase the energy efficiency of 8 residential buildings in Sector 3 of Bucharest and to promote a more resource-efficient, greener and more competitive economy through smart energy management, with sustainable development.",Bucharest,,same project as before?,,
+5,Q2744183,dev,energy_renovation,unclear,unclear,unclear,no,named_facility,high,Administrative Building 48-106-01 – Caracal Fire Detachment within the Inspectorate for Emergency Situations “MATEI BASARAB” of Olt County,Caracal,Olt,,44.115903,24.363506
+6,Q2745470,test,energy_renovation,unclear,unclear,unclear,yes,address,high,"Increasing the energy performance of the apartment building located on Republicii Street no. 4, stairs T1-T3, city Valea lui Mihai; Republicii Street no. 8, stairs T4-T5, city Valea lui Mihai",city Valea lui Mihai,,"Republicii Street no. 4, stairs T1-T3, Republicii Street no. 8, stairs T4-T5,",,
+7,Q2745545,dev,energy_renovation,yes,unclear,unclear,yes,locality,low,"Increasing energy efficiency of housing blocks in Nasaud, Bistrita-Nasaud county – stage 1, Nasaud, Bistrita-Nasaud county",Nasaud,Bistrita- Nasaud,,,
+8,Q4609972,test,energy_renovation,yes,yes,unclear,no,named_facility,high,"TOWN HALL MOLDOVA SPULITA, SUCEAVA COUNTY",MOLDOVA SPULITA,SUCEAVA,,47.691325,25.240825
+9,Q4611256,dev,building_rehabilitation,yes,yes,unclear,yes,locality,low,"Focsani The output indicators resulting from the implementation of the project are: — 7.27 km rehabilitated primary thermal network pipelines (3.635 km route related to rehabilitated thermal networks * 2 rehabilitated pipelines) — 6 rehabilitated thermal points (PT 19, PT 29, PT 45, PT 47, PT 48 and PT 57) — 26.85 km rehabilitated secondary thermal network pipelines related to the above PT (7.170 km route related to rehabilitated thermal distribution networks) The project will contribute to the improvement of the health and comfort of the citizens of Focsani (79.315 inhabitants — INS — Population and housing census 2011), by providing a public heat supply service at price",Focsani,,massiv underground work,,
+10,Q2745222,test,energy_renovation,yes,unclear,unclear,no,named_facility,high,Dudestii VECHI LICEUL building,Dudestii,,,46.041278,20.476052
+11,Q2744864,dev,energy_renovation,yes,unclear,unclear,yes,locality,low,Thermal efficiency of residential buildings town Petrila Stage V,Petrila,,,,
+12,Q7326266,dev,road_new,yes,yes,yes,yes,named_facility,low,The bypass version of Arad-Est TEN-T core road network,,,,,
+13,Q4610018,test,non_physical,no,no,no,no,road_segment,low,Lot 3 Vatra Dornei — Suceava,Vatra Dornei; Suceava,,,,
+14,Q2742733,dev,road_upgrade,yes,yes,unclear,no,road_segment,low,Bd. 1 May - Mangalia Road,Constanta,,,43.823691,28.571147
+15,Q3100300,test,road_new,yes,yes,yes,no,road_segment,low,Rasnov-Christian Highway km 162+ 300 – km 168+ 600 and connecting road,Rasnov-Christian,,,,
+16,Q2746454,dev,,unclear,unclear,unclear,,locality,,Green line of public transport of Sibiu,Sibiu,,,,
+17,Q2746478,test,public_space,yes,yes,yes,yes,locality,high,Bazna balneoclimatic resort,Bazna,Sibiu,,46.187708,24.282042
+18,Q2747550,dev,equipment_only,no,no,no,yes,locality,,"Pitesti, Tg.Mures","Pitesti, Tg.Mures",,,,
+19,Q2744417,dev,building_extension,yes,unclear,unclear,no,named_facility,high,"School with classes I-VIII, Coltesti village, Alunu commune, Valcea county",Coltesti,Valcea,,44.982732,23.829018
+20,Q2747452,test,building_extension,yes,unclear,unclear,no,named_facility,,Garden Golden Pissor (No. 241),,,,,
+21,Q2742777,dev,building_extension,yes,unclear,unclear,no,named_facility,high,"School of Gymnasium no. 16 Marin Ionescu Dobrogianu, Constanta",Constanta,,,44.156303,28.628981
+22,Q2741265,test,building_rehabilitation,no,no,no,no,named_facility,,"KINDERGARTEN WITH NORMAL PROGRAM COTNARI, COTNARI COMMUNE, IASI COUNTY",COTNARI,IASI,,,
+23,Q2744958,dev,building_extension,yes,yes,unclear,no,named_facility,low,"kindergarten with extended hours STREET MEADOW, ORASTIE",ORASTIE,,,45.835879,23.186734
+24,Q3100263,test,building_extension,yes,unclear,unclear,no,named_facility,high,"THE SECONDARY SCHOOL, BODESTI COMMUNE, NEAMT COUNTY",BODESTI,NEAMT,,47.028084,26.417807
+25,Q4611229,dev,building_extension,yes,yes,unclear,no,named_facility,,Gymnasium School “Gheorghe Nicolau”,Romanians,Neamt,,44.432256,24.351382
+26,Q2743521,test,building_extension,yes,yes,yes,no,named_facility,low,“Dimitrie Sfetescu” Gymnasium School Albești Paleologu,Romani,Neamt,,44.848415,26.038488
+27,Q2744968,dev,building_rehabilitation,no,no,no,no,named_facility,high,Gymnasium School no.3 Lupeni,Lupeni,,,45.350990,23.207399
+28,Q3095581,dev,other_linear,yes,yes,unclear,yes,locality,,"extension/rehabilitation of the water supply system and waste water collection and treatment systems in Tirgu Mures, Sighisoara, Târnăveni, Miercurea Niraj and Cristuru Secuiesc,","Tirgu Mures, Reghin, Sighisoara, Târnăveni and Cristuru Secuiesc.",Mures,,,
+29,Q3099095,test,equipment_only,unclear,unclear,unclear,no,named_facility,low,“George Enescu” Bacau International Airport,Bacau,,,46.519232,26.912397
+30,Q2746867,dev,public_space,yes,yes,yes,no,named_facility,,"Cserehat green zone through the conversion and reuse of the land, respectively the re-functionalisation of the degraded building of the astronomical observatory in Odorheiu Secuiesc, Jud. Harghita",Odorheiu Secuiesc,Harghita,,,
+31,Q2746340,test,public_space,yes,yes,yes,no,locality,,land from the banks of Somesului between the 2 road bridges in Satu Mare Municipality,Satu Mare,,,,
+32,Q4610914,dev,equipment_only,no,no,no,yes,locality,,"educational units in Probota commune, Iasi county",Probota,Iasi,,,
+33,Q4609866,test,equipment_only,no,no,no,no,named_facility,high,SLATINA COUNTY EMERGENCY HOSPITAL,Slatina,,,44.432360,24.367006
+34,Q3100287,dev,equipment_only,no,no,no,no,named_facility,low,Clinical Hospital of Infectious Diseases in Cluj-Napoca,Cluj-Napoca,,,46.760625,23.583993
+35,Q4609583,test,equipment_only,no,no,no,yes,locality,,"6 educational units in the municipality of Aiud, Alba County Agricultural Technology High School “Alexandru Borza” Ciumbrud; “Axente Sever” Gymnasium School Aiud; National College “Bethlen Gabor” Aiud; “Ovidiu Hulea” Gymnasium School Aiud; The National College “Titu Maiorescu” Aiud and the Aiud Technological High School,",Aiud; Ciumbrud,Alba,,,
+36,Q3099182,dev,equipment_only,no,no,no,no,named_facility,high,ROMAN MUNICIPAL Emergency SPITAL,Roman,,,46.946936,26.945811
+37,Q4611005,test,equipment_only,no,no,no,yes,locality,,"schools in Fruntişeni, Vaslui county",Fruntişeni,Vaslui,,,
+38,Q3099208,dev,equipment_only,no,no,no,no,named_facility,low,"Sinaia City Hospital (S.O.S.),",Sinaia,,,45.334421,25.555169
+39,Q3099543,test,equipment_only,no,no,no,yes,,,the COVID-19 crisis for beneficiaries and employees in 10 public residential centres and structures subordinated to DGASPC Sector 5,,,,,
+40,Q4609615,dev,equipment_only,no,no,no,no,locality,,"the educational units in the municipality of Jurilovca, Tulcea County”",Jurilovca,Tulcea,,,
+41,Q4609922,test,building_extension,yes,unclear,unclear,no,named_facility,low,Integrated Community Center in Dragu,Dragu,Salaj,,44.916384,25.478225
+42,Q3319576,dev,equipment_only,no,no,no,no,named_facility,,Medical Center within the Special Telecommunications Service for managing the COVID-19 health crisis,,,,,
+43,Q3100560,test,equipment_only,no,no,no,no,named_facility,high,Urlati City Hospital,Urlati,,,44.991365,26.240489
+44,Q4611623,dev,building_extension,yes,unclear,unclear,no,named_facility,,"“Promoting social inclusion, combating poverty” in Samihaiu Almasului commune, Salaj County. REABILITY/MODERNISATION real estate destined for INTEGRAT COMMUNITY CENTRU.",Samihaiu Almasului,Salaj,,,
+45,Q4611176,test,equipment_only,no,no,no,yes,locality,,State Pre-university Education Units within the range of U.A.T. Nojorid in order to manage,Nojorid,Bihor,,,
+46,Q2745616,dev,building_extension,yes,yes,unclear,no,named_facility,high,"hospital services in Bistrita-Nasaud county through rehabilitation, modernisation, extension and endowment of the Emergency Receiving Unit (UPU-SMURD) within Bistrita County Emergency Hospital.",Bistrita,Bistrita-Nasaud,,47.140653,24.506742
+47,Q2741796,test,building_extension,yes,unclear,unclear,no,named_facility,high,specialised outpatient hospital “Elisabeta Lady” Psychiatry Hospital Galati,Galati,,,45.459437,28.038959
+48,Q4609886,dev,building_rehabilitation,unclear,unclear,unclear,no,named_facility,low,THE MOLDOVAN CAMPULUNG MUNICIPAL HOSPITAL TO MANAGE THE HEALTH CRISIS,CÂMPULUNG MOLDOVENESC,,three hits on google maps,47.531830,25.543762
+49,Q4608991,test,equipment_only,no,no,no,no,named_facility,high,Increasing the capacity to manage the COVID-19 health crisis at Deva County Emergency Hospital,Deva,,,45.875837,22.905371
+50,Q2741668,dev,public_space,yes,yes,unclear,yes,,high,"(Parking near Ianca Culture House delimited by blocks F3, F4 and F5) as well as upgrading, realising and equipping the House of Culture of Ianca City.",Bralia,,,45.132994,27.478509
+51,Q2742075,test,building_rehabilitation,unclear,unclear,unclear,no,locality,,"Establishment of Social Center for elderly people in Smeeni commune, Buzau county",Smeeni,Buzau,,,
+52,Q4611624,dev,new_building,yes,yes,yes,no,named_facility,high,"The overall objective of the project is to promote sports activities within the “Candiano Popescu” School in Ploiesti,",Ploiesti,,,44.950553,26.021361
+53,Q4611570,test,new_building,yes,yes,no,no,locality,low,Establishment of the Seniors’ Club in Husi,Husi,,Really unsure about location because it has a bar inside haha,46.673921,28.091036
+54,Q3097821,dev,non_physical,no,no,no,no,locality,,The general objective of the project is to ensure and monitor the implementation of SDL in the territory of Gherla Municipality and to achieve the objectives of the SDL,Gherla,,,,
+55,Q2742094,test,new_building,yes,yes,unclear,yes,locality,,"The general objective of the project “INTEGRATED PROIECT ON THE CONSTRUCATION OF SOCIAL LOCENT BLOCKS, CONSTRUITION AND DOTING Recreative Center and MODERNISING LOCAL DRUMs in Pogoane Town, BUZAU JUDET” aims to improve the quality of life of the population in Pogoane city. T",Pogoanele,Buzau,,,
+56,Q2747073,dev,new_building,yes,yes,yes,no,locality,,"Improving the physical, economic and social regeneration of marginalised communities in the municipality of Alba Iulia county residence.",Alba lulia,,,,
+57,Q2746000,dev,building_rehabilitation,no,unclear,no,no,named_facility,high,Cultural Palace in Sighetu Marmatiei with the destination of “Saint Iosif the Confessor Pastoral Cultural Center”,Sighetu Marmatiei,,,47.931640,23.883182
+58,Q2742482,test,public_space,unclear,unclear,unclear,no,locality,,"Arrangement and endowment of the park in Pardina commune, Tulcea county",Pardina,Tulcea,,,
+59,Q2741522,dev,building_rehabilitation,no,no,no,no,named_facility,,"RESTORATION, PRESERVATION OF CULTURAL HERITAGE AT BOGDANA MONASTERY",Radauti,,,47.842852,25.917729
+60,Q2741226,test,building_rehabilitation,no,no,no,no,named_facility,,“VASILE POGOR” MUSEUM IASI,lasi,,,47.172145,27.576182

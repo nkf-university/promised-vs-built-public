@@ -1,0 +1,26 @@
+{
+ "n": 300,
+ "production_yes": 51,
+ "frozen_yes": 54,
+ "both_yes": 43,
+ "only_production": 8,
+ "only_frozen": 11,
+ "kappa_checkable": 0.7807017543859648,
+ "kappa_ci": [
+  0.6756990487172095,
+  0.8701298701298701
+ ],
+ "kappa_type": 0.8353590566620555,
+ "production_share": [
+  0.17,
+  0.13172947235659208,
+  0.21661519144191346
+ ],
+ "frozen_share": [
+  0.18,
+  0.1406576554702192,
+  0.2274341397283316
+ ],
+ "cost_usd": 2.363002,
+ "frozen_cents_per_project": 0.7876673333333333
+}

@@ -1,0 +1,1203 @@
+{
+ "n": 31,
+ "site_agreement": {
+  "n": 31,
+  "agree": 0.6129032258064516,
+  "kappa": 0.32851985559566793,
+  "ci": [
+   0.14734774066797637,
+   0.5544147843942505
+  ]
+ },
+ "outcome_agreement": {
+  "n": 31,
+  "agree": 0.6774193548387096,
+  "kappa": 0.5359281437125748,
+  "ci": [
+   0.30180180180180183,
+   0.7495961227786754
+  ]
+ },
+ "site_counts": {
+  "R1": {
+   "off_site": 17,
+   "on_site": 14
+  },
+  "R2": {
+   "off_site": 5,
+   "cant_tell": 3,
+   "on_site": 23
+  }
+ },
+ "outcome_counts": {
+  "R1": {
+   "no_visible_change": 6,
+   "other_construction_only": 3,
+   "cant_tell": 12,
+   "promised_visible": 10
+  },
+  "R2": {
+   "no_visible_change": 9,
+   "cant_tell": 13,
+   "promised_visible": 8,
+   "other_construction_only": 1
+  }
+ },
+ "site_table": {
+  "off_site|off_site": 5,
+  "off_site|cant_tell": 3,
+  "on_site|on_site": 14,
+  "off_site|on_site": 9
+ },
+ "outcome_table": {
+  "no_visible_change|no_visible_change": 5,
+  "no_visible_change|cant_tell": 1,
+  "other_construction_only|cant_tell": 1,
+  "cant_tell|cant_tell": 9,
+  "cant_tell|no_visible_change": 1,
+  "other_construction_only|no_visible_change": 2,
+  "promised_visible|promised_visible": 7,
+  "cant_tell|other_construction_only": 1,
+  "promised_visible|cant_tell": 2,
+  "promised_visible|no_visible_change": 1,
+  "cant_tell|promised_visible": 1
+ },
+ "map_lookup": {
+  "R1": 16,
+  "R2": 0
+ },
+ "n_both_on_site": 14,
+ "n_one_on_site": 9,
+ "n_both_off_site": 5,
+ "n_none_on_site": 8,
+ "both_on_outcomes": {
+  "no_visible_change|cant_tell": 1,
+  "cant_tell|cant_tell": 4,
+  "promised_visible|promised_visible": 7,
+  "promised_visible|cant_tell": 2
+ },
+ "n_both_promised_visible": 7,
+ "n_any_promised_visible": 11,
+ "n_both_on_and_both_promised": 7,
+ "n_both_on_and_any_promised": 9,
+ "n_both_on_and_both_cant_tell": 4,
+ "n_candidate_both": 0,
+ "candidate_one_reviewer": [
+  {
+   "id": "Q2745288",
+   "item": "P05",
+   "R1": [
+    "on_site",
+    "no_visible_change"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ]
+  },
+  {
+   "id": "Q3095683",
+   "item": "P09",
+   "R1": [
+    "off_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "on_site",
+    "no_visible_change"
+   ]
+  },
+  {
+   "id": "Q2742971",
+   "item": "P12",
+   "R1": [
+    "off_site",
+    "other_construction_only"
+   ],
+   "R2": [
+    "on_site",
+    "no_visible_change"
+   ]
+  },
+  {
+   "id": "Q4609154",
+   "item": "P19",
+   "R1": [
+    "off_site",
+    "other_construction_only"
+   ],
+   "R2": [
+    "on_site",
+    "no_visible_change"
+   ]
+  },
+  {
+   "id": "Q2747537",
+   "item": "P21",
+   "R1": [
+    "off_site",
+    "promised_visible"
+   ],
+   "R2": [
+    "on_site",
+    "no_visible_change"
+   ]
+  }
+ ],
+ "n_candidate_one": 5,
+ "n_both_no_visible_change": 5,
+ "both_no_change_sites": {
+  "off_site|off_site": 4,
+  "off_site|cant_tell": 1
+ },
+ "zero_bound_both_on": 0.19263617565013536,
+ "reviewers_change_agreement": {
+  "n": 15,
+  "agree": 0.8,
+  "kappa": 0.6086956521739132,
+  "ci": [
+   0.23728813559322026,
+   1.0
+  ]
+ },
+ "detectors": {
+  "claude-haiku-5-5|p3": {
+   "n_flag_no_change": 24,
+   "answers": {
+    "no": 24,
+    "yes": 7
+   },
+   "R1": {
+    "n": 19,
+    "tp": 7,
+    "fn": 6,
+    "tn": 6,
+    "fp": 0,
+    "sens": [
+     0.5384615384615384,
+     0.2914343243183205,
+     0.7679424569851186
+    ],
+    "spec": [
+     1.0,
+     0.6096569663469354,
+     0.9999999999999999
+    ],
+    "kappa": 0.42424242424242425,
+    "kappa_ci": [
+     0.15763546798029554,
+     0.7764705882352941
+    ]
+   },
+   "R2": {
+    "n": 18,
+    "tp": 5,
+    "fn": 4,
+    "tn": 9,
+    "fp": 0,
+    "sens": [
+     0.5555555555555556,
+     0.2666473457440297,
+     0.811224570528086
+    ],
+    "spec": [
+     1.0,
+     0.7008472464490407,
+     1
+    ],
+    "kappa": 0.5555555555555556,
+    "kappa_ci": [
+     0.22222222222222232,
+     0.8860759493670886
+    ]
+   },
+   "yes_on_both_promised": [
+    5,
+    7
+   ],
+   "yes_on_both_no_change": [
+    0,
+    5
+   ]
+  },
+  "claude-opus-5-5|p3": {
+   "n_flag_no_change": 14,
+   "answers": {
+    "no": 14,
+    "yes": 17
+   },
+   "R1": {
+    "n": 19,
+    "tp": 9,
+    "fn": 4,
+    "tn": 6,
+    "fp": 0,
+    "sens": [
+     0.6923076923076923,
+     0.4236888781333764,
+     0.8731950283838191
+    ],
+    "spec": [
+     1.0,
+     0.6096569663469354,
+     0.9999999999999999
+    ],
+    "kappa": 0.5869565217391305,
+    "kappa_ci": [
+     0.2692307692307692,
+     0.8938547486033518
+    ]
+   },
+   "R2": {
+    "n": 18,
+    "tp": 6,
+    "fn": 3,
+    "tn": 7,
+    "fp": 2,
+    "sens": [
+     0.6666666666666666,
+     0.35419734749908977,
+     0.879418401317257
+    ],
+    "spec": [
+     0.7777777777777778,
+     0.4525833436728054,
+     0.9367762376877727
+    ],
+    "kappa": 0.4444444444444444,
+    "kappa_ci": [
+     0.0,
+     0.88
+    ]
+   },
+   "yes_on_both_promised": [
+    5,
+    7
+   ],
+   "yes_on_both_no_change": [
+    0,
+    5
+   ]
+  },
+  "claude-sonnet-5-5|p1": {
+   "n_flag_no_change": 11,
+   "answers": {
+    "no": 10,
+    "unclear": 1,
+    "yes": 20
+   },
+   "R1": {
+    "n": 19,
+    "tp": 12,
+    "fn": 1,
+    "tn": 6,
+    "fp": 0,
+    "sens": [
+     0.9230769230769231,
+     0.6668546607175265,
+     0.9862899336203037
+    ],
+    "spec": [
+     1.0,
+     0.6096569663469354,
+     0.9999999999999999
+    ],
+    "kappa": 0.8834355828220858,
+    "kappa_ci": [
+     0.5957446808510639,
+     1.0
+    ]
+   },
+   "R2": {
+    "n": 18,
+    "tp": 9,
+    "fn": 0,
+    "tn": 6,
+    "fp": 3,
+    "sens": [
+     1.0,
+     0.7008472464490407,
+     1
+    ],
+    "spec": [
+     0.6666666666666666,
+     0.35419734749908977,
+     0.879418401317257
+    ],
+    "kappa": 0.6666666666666667,
+    "kappa_ci": [
+     0.32835820895522394,
+     1.0
+    ]
+   },
+   "yes_on_both_promised": [
+    7,
+    7
+   ],
+   "yes_on_both_no_change": [
+    0,
+    5
+   ]
+  },
+  "claude-sonnet-5-5|p1c": {
+   "n_flag_no_change": 12,
+   "answers": {
+    "unclear": 1,
+    "no": 11,
+    "yes": 19
+   },
+   "R1": {
+    "n": 19,
+    "tp": 11,
+    "fn": 2,
+    "tn": 6,
+    "fp": 0,
+    "sens": [
+     0.8461538461538461,
+     0.5776482949136899,
+     0.9567427368172621
+    ],
+    "spec": [
+     1.0,
+     0.6096569663469354,
+     0.9999999999999999
+    ],
+    "kappa": 0.7764705882352941,
+    "kappa_ci": [
+     0.4571428571428571,
+     1.0
+    ]
+   },
+   "R2": {
+    "n": 18,
+    "tp": 7,
+    "fn": 2,
+    "tn": 7,
+    "fp": 2,
+    "sens": [
+     0.7777777777777778,
+     0.4525833436728054,
+     0.9367762376877727
+    ],
+    "spec": [
+     0.7777777777777778,
+     0.4525833436728054,
+     0.9367762376877727
+    ],
+    "kappa": 0.5555555555555556,
+    "kappa_ci": [
+     0.11111111111111116,
+     0.8888888888888888
+    ]
+   },
+   "yes_on_both_promised": [
+    6,
+    7
+   ],
+   "yes_on_both_no_change": [
+    0,
+    5
+   ]
+  },
+  "claude-sonnet-5-5|p2": {
+   "n_flag_no_change": 20,
+   "answers": {
+    "no": 18,
+    "unclear": 2,
+    "yes": 11
+   },
+   "R1": {
+    "n": 19,
+    "tp": 8,
+    "fn": 5,
+    "tn": 6,
+    "fp": 0,
+    "sens": [
+     0.6153846153846154,
+     0.35522480972268555,
+     0.8229055341876319
+    ],
+    "spec": [
+     1.0,
+     0.6096569663469354,
+     0.9999999999999999
+    ],
+    "kappa": 0.5026178010471203,
+    "kappa_ci": [
+     0.21487603305785116,
+     0.8256880733944952
+    ]
+   },
+   "R2": {
+    "n": 18,
+    "tp": 7,
+    "fn": 2,
+    "tn": 8,
+    "fp": 1,
+    "sens": [
+     0.7777777777777778,
+     0.4525833436728054,
+     0.9367762376877727
+    ],
+    "spec": [
+     0.8888888888888888,
+     0.5649937852319399,
+     0.9801096286728695
+    ],
+    "kappa": 0.6666666666666667,
+    "kappa_ci": [
+     0.26027397260273966,
+     1.0
+    ]
+   },
+   "yes_on_both_promised": [
+    6,
+    7
+   ],
+   "yes_on_both_no_change": [
+    0,
+    5
+   ]
+  },
+  "claude-sonnet-5-5|p3": {
+   "n_flag_no_change": 20,
+   "answers": {
+    "no": 20,
+    "yes": 11
+   },
+   "R1": {
+    "n": 19,
+    "tp": 8,
+    "fn": 5,
+    "tn": 6,
+    "fp": 0,
+    "sens": [
+     0.6153846153846154,
+     0.35522480972268555,
+     0.8229055341876319
+    ],
+    "spec": [
+     1.0,
+     0.6096569663469354,
+     0.9999999999999999
+    ],
+    "kappa": 0.5026178010471203,
+    "kappa_ci": [
+     0.21917808219178075,
+     0.7912087912087912
+    ]
+   },
+   "R2": {
+    "n": 18,
+    "tp": 6,
+    "fn": 3,
+    "tn": 7,
+    "fp": 2,
+    "sens": [
+     0.6666666666666666,
+     0.35419734749908977,
+     0.879418401317257
+    ],
+    "spec": [
+     0.7777777777777778,
+     0.4525833436728054,
+     0.9367762376877727
+    ],
+    "kappa": 0.4444444444444444,
+    "kappa_ci": [
+     0.0,
+     0.7804878048780486
+    ]
+   },
+   "yes_on_both_promised": [
+    5,
+    7
+   ],
+   "yes_on_both_no_change": [
+    0,
+    5
+   ]
+  }
+ },
+ "first_flag_review": [
+  {
+   "id": "Q2741345",
+   "item": "P01",
+   "first": "off_site",
+   "R1": [
+    "off_site",
+    "no_visible_change"
+   ],
+   "R2": [
+    "off_site",
+    "no_visible_change"
+   ]
+  },
+  {
+   "id": "Q2745232",
+   "item": "P02",
+   "first": "off_site",
+   "R1": [
+    "off_site",
+    "no_visible_change"
+   ],
+   "R2": [
+    "off_site",
+    "no_visible_change"
+   ]
+  },
+  {
+   "id": "Q2741588",
+   "item": "P03",
+   "first": "off_site",
+   "R1": [
+    "off_site",
+    "no_visible_change"
+   ],
+   "R2": [
+    "cant_tell",
+    "no_visible_change"
+   ]
+  },
+  {
+   "id": "Q4611322",
+   "item": "P04",
+   "first": "off_site",
+   "R1": [
+    "off_site",
+    "no_visible_change"
+   ],
+   "R2": [
+    "off_site",
+    "no_visible_change"
+   ]
+  },
+  {
+   "id": "Q2745288",
+   "item": "P05",
+   "first": "ambiguous_at_site",
+   "R1": [
+    "on_site",
+    "no_visible_change"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ]
+  },
+  {
+   "id": "Q2747072",
+   "item": "P06",
+   "first": "off_site",
+   "R1": [
+    "off_site",
+    "other_construction_only"
+   ],
+   "R2": [
+    "cant_tell",
+    "cant_tell"
+   ]
+  },
+  {
+   "id": "Q3099403",
+   "item": "P07",
+   "first": "off_site",
+   "R1": [
+    "off_site",
+    "no_visible_change"
+   ],
+   "R2": [
+    "off_site",
+    "no_visible_change"
+   ]
+  },
+  {
+   "id": "Q4608690",
+   "item": "P08",
+   "first": "off_site",
+   "R1": [
+    "on_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ]
+  },
+  {
+   "id": "Q3095683",
+   "item": "P09",
+   "first": "ambiguous_at_site",
+   "R1": [
+    "off_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "on_site",
+    "no_visible_change"
+   ]
+  },
+  {
+   "id": "Q2741246",
+   "item": "P10",
+   "first": "ambiguous_at_site",
+   "R1": [
+    "on_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ]
+  },
+  {
+   "id": "Q2741218",
+   "item": "P11",
+   "first": "off_site",
+   "R1": [
+    "off_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "off_site",
+    "cant_tell"
+   ]
+  }
+ ],
+ "first_off_site_confirmed": {
+  "n": 8,
+  "R1_off": 7,
+  "R2_off": 5,
+  "both_off": 5,
+  "any_off": 7
+ },
+ "items": [
+  {
+   "item": "P01",
+   "id": "Q2741345",
+   "title": "IMPROVING THE URBAN ENVIRONMENT IN THE STONE CITY OF NEAMT BY ARRANGING A SQUARE IN THE PE",
+   "R1": [
+    "off_site",
+    "no_visible_change"
+   ],
+   "R2": [
+    "off_site",
+    "no_visible_change"
+   ],
+   "sonnet_p1": "no",
+   "sonnet_p1c": "unclear",
+   "haiku_p3": "no",
+   "opus_p3": "no"
+  },
+  {
+   "item": "P02",
+   "id": "Q2745232",
+   "title": "Physical, economic and social regeneration of the marginalised area str. Freidorf district",
+   "R1": [
+    "off_site",
+    "no_visible_change"
+   ],
+   "R2": [
+    "off_site",
+    "no_visible_change"
+   ],
+   "sonnet_p1": "no",
+   "sonnet_p1c": "no",
+   "haiku_p3": "no",
+   "opus_p3": "no"
+  },
+  {
+   "item": "P03",
+   "id": "Q2741588",
+   "title": "Extension of infrastructure for pre-school education in Vaslui municipality \u2013 construction",
+   "R1": [
+    "off_site",
+    "no_visible_change"
+   ],
+   "R2": [
+    "cant_tell",
+    "no_visible_change"
+   ],
+   "sonnet_p1": "no",
+   "sonnet_p1c": "no",
+   "haiku_p3": "no",
+   "opus_p3": "no"
+  },
+  {
+   "item": "P04",
+   "id": "Q4611322",
+   "title": "Development of Iasi International Airport \u2014 Expansion of passenger terminals and parking f",
+   "R1": [
+    "off_site",
+    "no_visible_change"
+   ],
+   "R2": [
+    "off_site",
+    "no_visible_change"
+   ],
+   "sonnet_p1": "no",
+   "sonnet_p1c": "no",
+   "haiku_p3": "no",
+   "opus_p3": "no"
+  },
+  {
+   "item": "P05",
+   "id": "Q2745288",
+   "title": "Extension of existing educational spaces for the Faculty of Arts and Design and the Facult",
+   "R1": [
+    "on_site",
+    "no_visible_change"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ],
+   "sonnet_p1": "no",
+   "sonnet_p1c": "no",
+   "haiku_p3": "no",
+   "opus_p3": "no"
+  },
+  {
+   "item": "P06",
+   "id": "Q2747072",
+   "title": "Functional conversion, exterior ditch \u2013 the northern side of the Alba Carolina Citadel, pu",
+   "R1": [
+    "off_site",
+    "other_construction_only"
+   ],
+   "R2": [
+    "cant_tell",
+    "cant_tell"
+   ],
+   "sonnet_p1": "no",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "no",
+   "opus_p3": "no"
+  },
+  {
+   "item": "P07",
+   "id": "Q3099403",
+   "title": "\u201cSupplementation of the operating capacities for the landing runway and the aircraft stati",
+   "R1": [
+    "off_site",
+    "no_visible_change"
+   ],
+   "R2": [
+    "off_site",
+    "no_visible_change"
+   ],
+   "sonnet_p1": "no",
+   "sonnet_p1c": "no",
+   "haiku_p3": "no",
+   "opus_p3": "no"
+  },
+  {
+   "item": "P08",
+   "id": "Q4608690",
+   "title": "INCREASING SECURITY AND SAFETY AT STEFAN CEL MARE AIRPORT \u2014 SUCEAVA",
+   "R1": [
+    "on_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ],
+   "sonnet_p1": "no",
+   "sonnet_p1c": "no",
+   "haiku_p3": "no",
+   "opus_p3": "no"
+  },
+  {
+   "item": "P09",
+   "id": "Q3095683",
+   "title": "Extension to 4 lanes of the existing road between Gate 10 Bis and Gate 10",
+   "R1": [
+    "off_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "on_site",
+    "no_visible_change"
+   ],
+   "sonnet_p1": "no",
+   "sonnet_p1c": "no",
+   "haiku_p3": "no",
+   "opus_p3": "no"
+  },
+  {
+   "item": "P10",
+   "id": "Q2741246",
+   "title": "Increasing the quality of specialised medical services by extension, modernisation and out",
+   "R1": [
+    "on_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ],
+   "sonnet_p1": "no",
+   "sonnet_p1c": "no",
+   "haiku_p3": "no",
+   "opus_p3": "no"
+  },
+  {
+   "item": "P11",
+   "id": "Q2741218",
+   "title": "Rehabilitation and modernisation of the recreational area C.A. Rosetti",
+   "R1": [
+    "off_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "off_site",
+    "cant_tell"
+   ],
+   "sonnet_p1": "unclear",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "no",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P12",
+   "id": "Q2742971",
+   "title": "Building Technological Campus \u2013 Topoloveni Technological High School",
+   "R1": [
+    "off_site",
+    "other_construction_only"
+   ],
+   "R2": [
+    "on_site",
+    "no_visible_change"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "no",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P13",
+   "id": "Q2747328",
+   "title": "Restoration, preservation and enhancement of the historical monument \u201cThe Brancovenian Ass",
+   "R1": [
+    "on_site",
+    "promised_visible"
+   ],
+   "R2": [
+    "on_site",
+    "promised_visible"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "no",
+   "opus_p3": "no"
+  },
+  {
+   "item": "P14",
+   "id": "Q4610466",
+   "title": "\u201cArrangement of children\u2019s playground in str. May 1st, mun. Moinesti\u2019",
+   "R1": [
+    "off_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "cant_tell",
+    "other_construction_only"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "no",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P15",
+   "id": "Q2747525",
+   "title": "Construction of a new infrastructure for preschool education \u2013 Cresa/Gradinita with extend",
+   "R1": [
+    "on_site",
+    "promised_visible"
+   ],
+   "R2": [
+    "on_site",
+    "promised_visible"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "yes",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P16",
+   "id": "Q2747534",
+   "title": "EXTENSION WITH CLASSROOMS, ANNEXES, GYMNASIUM AND THEIR ENDOWMENT \u2013 SECONDARY SCHOOL NO. 1",
+   "R1": [
+    "on_site",
+    "promised_visible"
+   ],
+   "R2": [
+    "on_site",
+    "promised_visible"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "yes",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P17",
+   "id": "Q2745270",
+   "title": "REHABILITATION AND EXTENSION OF GENERAL SCHOOL BUILDINGS WITH 0-VIII GRADES FROM GIROC COM",
+   "R1": [
+    "on_site",
+    "promised_visible"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "yes",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P18",
+   "id": "Q2741586",
+   "title": "Improvement of the physical and socio-economic regeneration of the community in the margin",
+   "R1": [
+    "on_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "no",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P19",
+   "id": "Q4609154",
+   "title": "Demolition of existing construction and construction Day center for adults with disabiliti",
+   "R1": [
+    "off_site",
+    "other_construction_only"
+   ],
+   "R2": [
+    "on_site",
+    "no_visible_change"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "no",
+   "opus_p3": "no"
+  },
+  {
+   "item": "P20",
+   "id": "Q3319542",
+   "title": "Obtaining building permit for body building with classrooms and secondary laboratories at ",
+   "R1": [
+    "on_site",
+    "promised_visible"
+   ],
+   "R2": [
+    "on_site",
+    "promised_visible"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "yes",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P21",
+   "id": "Q2747537",
+   "title": "CONSOLIDATION, MODERNISATION, REHABILITATION AND EXPANSION OF THE BUILDING WITH THE DESTIN",
+   "R1": [
+    "off_site",
+    "promised_visible"
+   ],
+   "R2": [
+    "on_site",
+    "no_visible_change"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "no",
+   "haiku_p3": "no",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P22",
+   "id": "Q2747526",
+   "title": "\u201cBuilding kindergartens with groups of pre-schoolers, George Calinescu Street, Pantelimon ",
+   "R1": [
+    "off_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "no",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P23",
+   "id": "Q2741045",
+   "title": "MODERNISATION OF OUTPATIENTS WITHIN DOROHOI MUNICIPAL HOSPITAL, BOTOSANI COUNTY",
+   "R1": [
+    "off_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "no",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P24",
+   "id": "Q4609784",
+   "title": "EXTENSION, REHABILITATION, ENDOWMENT AND CONSTRUCTION OF A SPORTS FIELD AT THE GYMNASIUM S",
+   "R1": [
+    "on_site",
+    "promised_visible"
+   ],
+   "R2": [
+    "on_site",
+    "promised_visible"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "yes",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P25",
+   "id": "Q2747509",
+   "title": "Park Valley Mangului",
+   "R1": [
+    "on_site",
+    "promised_visible"
+   ],
+   "R2": [
+    "on_site",
+    "promised_visible"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "yes",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P26",
+   "id": "Q2747538",
+   "title": "Establishment of the school infrastructure in Chiajna commune primary and secondary school",
+   "R1": [
+    "on_site",
+    "promised_visible"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "yes",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P27",
+   "id": "Q2745264",
+   "title": "Building under height regime P+ 2E with the function of Kuncz Cultural and Educational Cen",
+   "R1": [
+    "off_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "no",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P28",
+   "id": "Q2744154",
+   "title": "Extension, rehabilitation, modernisation and endowment of the Osica de Jos Gymnasium Schoo",
+   "R1": [
+    "on_site",
+    "promised_visible"
+   ],
+   "R2": [
+    "on_site",
+    "promised_visible"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "no",
+   "haiku_p3": "no",
+   "opus_p3": "no"
+  },
+  {
+   "item": "P29",
+   "id": "Q2747089",
+   "title": "Extension and endowment of emergency reception unit of Alba Iulia Emergency County Hospita",
+   "R1": [
+    "on_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "no",
+   "opus_p3": "yes"
+  },
+  {
+   "item": "P30",
+   "id": "Q4611229",
+   "title": "Rehabilitation, modernisation, extension and endowment of the Gymnasium School \u201cGheorghe N",
+   "R1": [
+    "off_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "on_site",
+    "promised_visible"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "no",
+   "haiku_p3": "no",
+   "opus_p3": "no"
+  },
+  {
+   "item": "P31",
+   "id": "Q4609521",
+   "title": "\u201cDevelopment of children\u2019s playground in Dezbenzinarii Street, Moinesti Municipality\u201d",
+   "R1": [
+    "off_site",
+    "cant_tell"
+   ],
+   "R2": [
+    "on_site",
+    "cant_tell"
+   ],
+   "sonnet_p1": "yes",
+   "sonnet_p1c": "yes",
+   "haiku_p3": "no",
+   "opus_p3": "yes"
+  }
+ ]
+}

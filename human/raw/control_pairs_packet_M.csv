@@ -1,0 +1,38 @@
+item,date_before,date_after,label,confidence,note
+M01,2018-10-16,2024-08-09,unchanged,high,
+M02,2013-08-13,2024-11-05,built,high,
+M03,2013-08-13,2024-11-05,built,high,
+M04,2013-05-20,2025-06-03,unusable,low,water
+M05,2013-08-13,2024-11-05,built,high,road
+M06,2013-05-20,2025-06-03,unchanged,high,
+M07,2013-05-20,2025-06-03,unusable,high,water
+M08,2013-08-13,2024-11-05,built,high,pool
+M09,2013-08-13,2024-11-05,built,low,very difficullt to see some garage on middle bottom
+M10,2019-02-19,2025-09-05,unchanged,low,
+M11,2019-02-19,2025-10-25,unchanged,low,
+M12,2019-02-19,2025-09-05,changed,high,
+M13,2013-05-20,2023-05-01,changed,high,
+M14,2013-08-13,2024-11-06,changed,low,very difficullt to see some garage bottom left
+M15,2019-02-19,2025-10-25,unchanged,low,
+M16,2013-08-13,2024-11-05,changed,low,
+M17,2013-05-20,2025-06-03,unusable,high,water
+M18,2013-05-20,2025-06-03,changed,low,mini building bottom left (borderline case)
+M19,2013-05-20,2025-06-03,unchanged,high,
+M20,2013-05-20,2025-06-03,unchanged,low,
+M21,2019-02-19,2025-09-05,changed,high,
+M22,2019-02-19,2025-09-05,changed,high,
+M23,2019-02-19,2025-09-05,changed,low,left garage or sth
+M24,2014-04-08,2023-03-24,changed,high,
+M25,2019-02-19,2025-10-25,changed,low,
+M26,2019-02-19,2025-09-22,changed,high,
+M27,2013-05-20,2023-03-24,changed,high,construction site
+M28,2013-05-20,2025-06-03,changed,high,parking lot
+M29,2019-02-19,2025-09-05,changed,low,
+M30,2013-08-13,2024-11-05,unchanged,high,
+M31,2013-08-13,2024-11-05,changed,high,parking lot
+M32,2013-08-13,2024-11-05,changed,low,borderline case (solar panles)
+M33,2014-04-08,2023-03-24,unchanged,low,
+M34,2019-02-19,2025-09-05,changed,high,
+M35,2013-05-20,2025-06-03,changed,high,
+M36,2013-08-13,2024-11-05,changed,high,
+M37,2019-04-03,2025-02-24,changed,high,

@@ -1,0 +1,61 @@
+row,id,split,intervention_type,new_footprint,visible_submetre,visible_10m,multi_site,site_specificity,loc_confidence,site_text,locality,county,note,lat,lon
+1,Q2745426,dev,energy_renovation,no,no,no,yes,named_facility,,Oradea – Orthodox High School Bishop Roman Ciorogariu,Oradea,,,47.070951,21.911115
+2,Q2740944,test,energy_renovation,no,no,no,yes,locality,,Darmanesti city,Dărmănești,,,,
+3,Q2747378,dev,energy_renovation,no,no,no,no,locality,,"FE64, Sector 3, City of Bukarest",Sector 3,,,,
+4,Q2747345,test,energy_renovation,no,no,no,no,locality,,"FE31, Sector 3, City of Bukarest",Sector 3,,,,
+5,Q2744183,dev,energy_renovation,no,no,no,no,named_facility,high,Administrative Building 48-106-01,Caracal,,,44.115928,24.363502
+6,Q2745470,test,energy_renovation,no,no,no,yes,address,high,"Republicii Street no. 4, stairs T1-T3, city Valea lui Mihai; Republicii Street no. 8, stairs T4-T5, city Valea lui Mihai",Valea lui Mihai,,,45.642361,25.590847
+7,Q2745545,dev,energy_renovation,no,no,no,yes,locality,,"9 blocks of dwellings located in the city of Nasaud, Bistrita- Nasaud county.",Năsăud,Bistrița-Năsăud,,,
+8,Q4609972,test,energy_renovation,no,no,no,no,named_facility,,"TOWN HALL MOLDOVA SPULITA, SUCEAVA COUNTY",Moldova-Sulița,Suceava,,47.691325,25.240825
+9,Q4611256,dev,energy_renovation,no,no,no,yes,locality,,Focsani municipality,Focșani,,,,
+10,Q2745222,test,energy_renovation,no,no,no,no,named_facility,high,Dudestii VECHI LICEUL building,Dudeștii Vechi,,,46.041278,20.476052
+11,Q2744864,dev,energy_renovation,no,no,no,yes,locality,,residential buildings town Petrila Stage V,Petrila,,,,
+12,Q7326266,dev,road_upgrade,yes,yes,unclear,no,road_segment,high,"Arad-Est, TEN-T core road network",Arad,,,46.124095,21.342182
+13,Q4610018,test,non_physical,no,no,no,yes,road_segment,,Suceava: Lot 3 Vatra Dornei,Vatra Dornei; Suceava,,,,
+14,Q2742733,dev,road_upgrade,no,no,no,no,road_segment,,"municipalityConstanta, Bd. 1 May – Mangalia Road",Constanța,,,,
+15,Q3100300,test,road_new,yes,yes,yes,yes,road_segment,high,"Bucharest – Brasov motorway, Comarnic section – Brasov, Lot 2: sector Predeal – Cristian, km 162+ 300 – km 168+ 600 and connecting road",Râșnov; Cristian,,,45.633559,25.564651
+16,Q2746454,dev,other_linear,unclear,unclear,unclear,no,locality,,Sibiu,Sibiu,,Text does not say what is built (buses vs. track/lanes); type is a guess from the title,,
+17,Q2746478,test,public_space,yes,yes,unclear,yes,locality,,spa resort Bazna,Bazna,Sibiu,"Streets, sidewalks, green spaces, park/square, playgrounds, bike tracks + promotion",,
+18,Q2747550,dev,equipment_only,no,no,no,yes,locality,,municipalities of Pitesti ... and Târgu Mureş Municipality,Pitești; Târgu Mureș,,Electric buses only,,
+19,Q2744417,dev,building_extension,yes,unclear,no,no,named_facility,,"school with classes I-VIII Coltesti, Alunu commune, Valcea county",Colțești (Alunu commune),Vâlcea,Summary mentions extension; size not given,,
+20,Q2747452,test,building_extension,yes,unclear,no,no,named_facility,high,Golden Pissor Garden (No. 241),Colțești,,Locality not named in text; extension size not given,44.982413,23.829181
+21,Q2742777,dev,building_extension,yes,unclear,no,no,named_facility,high,"School of Gymnasium no. 16 Marin Ionescu Dobrogianu, Constanta",Constanța,,"Summary says rehabilitation, modernisation, expansion",44.156003,28.628997
+22,Q2741265,test,building_rehabilitation,no,no,no,no,named_facility,low,"KINDERGARTEN WITH NORMAL PROGRAM COTNARI, COTNARI COMMUNE, IASI COUNTY",Cotnari,Iași,,47.347150,26.941927
+23,Q2744958,dev,building_extension,yes,unclear,no,no,address,,long-time kindergarten located in the municipality of Orastie str. Eight meadows,Orăștie,,"Extension horizontal and vertical; street named, no house number",45.843226,23.197955
+24,Q3100263,test,building_extension,yes,unclear,no,no,named_facility,high,"Secondary School, Bodesti Commune, Neamt County",Bodești,Neamț,,47.028105,26.417733
+25,Q4611229,dev,building_extension,yes,yes,unclear,no,named_facility,high,"Gymnasium School “Gheorghe Nicolau”, Romanians, jud. Neamt",Români,Neamț,Extension incl. classrooms and a sports hall,46.792371,26.689693
+26,Q2743521,test,building_extension,yes,yes,unclear,no,named_facility,high,“Dimitrie Sfetescu” Gymnasium School Albești Paleologu,Albești-Paleologu,Prahova,Sports hall expansion,44.953519,26.228250
+27,Q2744968,dev,building_rehabilitation,no,no,no,no,named_facility,high,Gymnasium School no.3 Lupeni,Lupeni,,,45.351066,23.207367
+28,Q3095581,dev,other_linear,yes,yes,unclear,yes,locality,,"Tirgu Mures, Reghin, Sighisoara, Târnăveni, Miercurea Niraj and Cristuru Secuiesc",Târgu Mureș; Reghin; Sighișoara; Târnăveni; Miercurea Nirajului; Cristuru Secuiesc,Mureș; Harghita,Water/sewer network extension plus new drinking water treatment plant in Miercurea Niraj,,
+29,Q3099095,test,equipment_only,unclear,unclear,no,no,named_facility,,“George Enescu” Bacau International Airport,Bacău,,"Mostly vehicles/equipment; ~13.7m of 69.5m lei is construction-assembly, works not described",46.519180,26.912429
+30,Q2746867,dev,public_space,yes,yes,unclear,no,named_facility,,"abandoned terrain near the degraded buildings of the astronomical observatory, Odorheiu Secuiesc",Odorheiu Secuiesc,Harghita,New recreation park; observatory rehab funded separately,,
+31,Q2746340,test,public_space,yes,yes,yes,no,named_facility,,banks of Somesului between the 2 road bridges in Satu Mare Municipality,Satu Mare,,Park on almost 6 ha of degraded land,,
+32,Q4610914,dev,equipment_only,no,no,no,yes,locality,,"educational units in Probota commune, Iasi county",Probota,Iași,,,
+33,Q4609866,test,equipment_only,no,no,no,no,named_facility,,Slatina County Emergency Hospital,Slatina,,,44.432306,24.367081
+34,Q3100287,dev,equipment_only,no,no,no,no,named_facility,,Clinical Hospital of Infectious Diseases in Cluj-Napoca,Cluj-Napoca,,,46.760559,23.584003
+35,Q4609583,test,equipment_only,no,no,no,yes,locality,,"6 educational units in the municipality of Aiud, Alba County",Aiud,,Six schools named in the text,46.305650,23.760850
+36,Q3099182,dev,equipment_only,no,no,no,no,named_facility,high,ROMAN MUNICIPAL Emergency Hospital,Roman,,exact facility,46.928022,26.930946
+37,Q4611005,test,equipment_only,no,no,no,yes,locality,low,"3 educational units, located in the area of ATU Comuna Fruntiseni",Fruntișeni,Vaslui,main school only (project covers 3 units),46.204335,27.764957
+38,Q3099208,dev,equipment_only,no,no,no,no,named_facility,low,Sinaia City Hospital,Sinaia,,exact facility,45.333551,25.554993
+39,Q3099543,test,equipment_only,no,no,no,yes,locality,low,10 public residential centres and structures subordinated to DGASPC Sector 5,Sector 5,,"HQ only (project covers 10 residential centres), Bucharest not named in the text",44.415307,26.090122
+40,Q4609615,dev,equipment_only,no,no,no,no,locality,high,the school located within the territorial range of the Jurilovca Commune,Jurilovca,Tulcea,"Protective materials, exact facility (likely)",44.761766,28.875771
+41,Q4609922,test,building_extension,yes,unclear,no,no,named_facility,high,Integrated Community Center in Dragu,Dragu,Sălaj,"Rehabilitation/modernisation/extension, village centre; Community Center not on Maps",47.036089,23.397094
+42,Q3319576,dev,equipment_only,no,no,no,no,named_facility,low,Medical Center within the Special Telecommunications Service,,,STS headquarters; Medical Center not listed separately,44.443067,26.036587
+43,Q3100560,test,equipment_only,no,no,no,no,named_facility,high,Urlati City Hospital,Urlați,,"exact facility, PCR lab equipment; locality not named",44.991167,26.240478
+44,Q4611623,dev,building_rehabilitation,unclear,unclear,no,no,named_facility,low,"Integrated Community Center, Samihaiu Almasului commune, Salaj County",Sânmihaiu Almașului,Sălaj,"Main phrase is rehabilitation/modernisation, but boilerplate also says extended",47.036748,23.266738
+45,Q4611176,test,equipment_only,no,no,no,yes,locality,low,U.A.T. Nojorid Education Units,Nojorid,Bihor,main school only (several units in the commune),46.993951,21.882454
+46,Q2745616,dev,building_extension,yes,unclear,no,no,named_facility,high,Emergency Receiving Unit (UPU-SMURD) within Bistrita County Emergency Hospital,Bistrița,Bistrița-Năsăud,"1,414 sqm rehabilitated/upgraded/extended in total; extension share not given, hospital (the emergency unit, UPU-SMURD, is on site)",47.140478,24.506656
+47,Q2741796,test,building_extension,yes,unclear,no,no,named_facility,low,ambulatory of the Psychiatric Hospital “Elisabeta Doamna” Galati,Galați,,"Extension in title only, hospital (outpatient unit not listed separately)",45.459301,28.038981
+48,Q4609886,dev,building_rehabilitation,unclear,unclear,no,no,named_facility,,Municipal Hospital Câmpulung Moldovenesc,Câmpulung Moldovenesc,,"Mostly installations (electrical, medical fluids, ventilation, fire alarm); ""expansion"" may refer to installations",,
+49,Q4608991,test,equipment_only,no,no,no,no,named_facility,high,Deva County Emergency Hospital,Deva,,,45.877070,22.905445
+50,Q2741668,dev,road_upgrade,unclear,unclear,no,yes,road_segment,,"Str. The horizon, Str. Of the vineyards, Str. Salcamilor; Parking near Ianca Culture House delimited by blocks F3, F4 and F5",Ianca,Brăila,"Also park modernisation, parking lots, House of Culture upgrade",,
+51,Q2742075,test,new_building,unclear,unclear,no,no,locality,,"Smeeni commune, Buzau county",Smeeni,Buzău,Day centre; text does not say if new or existing building,,
+52,Q4611624,dev,new_building,yes,yes,unclear,no,named_facility,,“Candiano Popescu” School in Ploiesti,Ploiești,,New physical education hall plus school modernisation,44.950677,26.021349
+53,Q4611570,test,new_building,yes,yes,no,no,locality,,"Husi Seniors Club ... in the territory of ZUM 1,3,4",Huși,,Construction of a 100 sqm club,,
+54,Q3097821,dev,non_physical,no,no,no,no,locality,,territory of Gherla Municipality,Gherla,,LAG operating costs/staff,,
+55,Q2742094,test,new_building,yes,yes,unclear,yes,locality,,"Pogoane city, county. Buzau",Pogoanele,Buzău,New social housing blocks and recreation centre; also local road modernisation,,
+56,Q2747073,dev,new_building,yes,yes,unclear,no,locality,,municipality of Alba Iulia,Alba Iulia,,Multifunctional complex construction,,
+57,Q2746000,dev,building_rehabilitation,no,no,no,no,named_facility,,Cultural Palace of Sighetu Marmatiei,Sighetu Marmației,,,47.931636,23.883156
+58,Q2742482,test,public_space,unclear,unclear,unclear,no,named_facility,,"park in Pardina commune, Tulcea county",Pardina,Tulcea,Not stated whether new or existing park,,
+59,Q2741522,dev,building_rehabilitation,no,no,no,no,named_facility,,"Bogdana Monastery, Radauti (church St. Nicolae, bell tower, Parochial House)",Rădăuți,,Restoration plus change of destination of Parochial House to museum,47.842656,25.916222
+60,Q2741226,test,building_rehabilitation,no,no,no,no,named_facility,,“VASILE POGOR” MUSEUM IASI,Iași,,,47.172158,27.576124

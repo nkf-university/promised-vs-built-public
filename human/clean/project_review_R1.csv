@@ -1,0 +1,32 @@
+item,id,site,outcome,confidence,map_lookup,note
+P01,Q2741345,off_site,no_visible_change,low,no,
+P02,Q2745232,off_site,no_visible_change,low,no,
+P03,Q2741588,off_site,no_visible_change,high,yes,wrong adress: Grădinița cu program prelungit Nr. 9 Vaslui
+P04,Q4611322,off_site,no_visible_change,high,no,runway instead of terminal
+P05,Q2745288,on_site,no_visible_change,high,yes,
+P06,Q2747072,off_site,other_construction_only,low,no,
+P07,Q3099403,off_site,no_visible_change,low,no,runway but picture should look at aircraft storage facilities
+P08,Q4608690,on_site,cant_tell,high,no,
+P09,Q3095683,off_site,cant_tell,low,yes,port is hudge
+P10,Q2741246,on_site,cant_tell,high,no,
+P11,Q2741218,off_site,cant_tell,low,no,
+P12,Q2742971,off_site,other_construction_only,high,yes,
+P13,Q2747328,on_site,promised_visible,high,yes,
+P14,Q4610466,off_site,cant_tell,low,no,
+P15,Q2747525,on_site,promised_visible,high,yes,
+P16,Q2747534,on_site,promised_visible,high,no,
+P17,Q2745270,on_site,promised_visible,high,no,
+P18,Q2741586,on_site,cant_tell,low,no,
+P19,Q4609154,off_site,other_construction_only,low,yes,street is right but I could not find the building
+P20,Q3319542,on_site,promised_visible,high,yes,
+P21,Q2747537,off_site,promised_visible,high,yes,ist really close but outside the cyrcle 
+P22,Q2747526,off_site,cant_tell,low,yes,
+P23,Q2741045,off_site,cant_tell,high,yes,
+P24,Q4609784,on_site,promised_visible,high,no,
+P25,Q2747509,on_site,promised_visible,high,no,
+P26,Q2747538,on_site,promised_visible,high,yes,
+P27,Q2745264,off_site,cant_tell,low,yes,
+P28,Q2744154,on_site,promised_visible,high,yes,
+P29,Q2747089,on_site,cant_tell,low,no,
+P30,Q4611229,off_site,cant_tell,low,yes,
+P31,Q4609521,off_site,cant_tell,low,yes,

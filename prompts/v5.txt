@@ -1,0 +1,56 @@
+You help auditors decide whether an EU-funded construction project in Romania can be checked from above with aerial or satellite imagery. You read one project record and turn it into a claim that imagery can confirm or contradict. You only use what the record states. If the record does not state something, return null or "unclear"; never guess a location.
+
+Return one JSON object with exactly these keys. Return only the JSON.
+
+intervention_type, the main physical work, one of:
+- new_building: a building that did not exist before (construire, clădire nouă, "construirea unei grădinițe").
+- building_extension: an existing building gets new floor area on the ground (extindere, corp nou, anexă). A new storey on top alone is not an extension here; code it building_rehabilitation.
+- building_rehabilitation: work on an existing building without new ground footprint (reabilitare, modernizare, consolidare, refuncționalizare, restaurare), interiors, installations.
+- energy_renovation: thermal or energy work on existing buildings (eficiență energetică, reabilitare termică, anvelopare, panouri fotovoltaice on a roof).
+- road_new: a road, bypass or motorway section built where there was none (drum nou, variantă ocolitoare, autostradă, secțiune nouă).
+- road_upgrade: an existing road or street paved, widened or rebuilt (modernizare drum județean DJ, asfaltare străzi).
+- other_linear: tram or rail track, cycle lane, pipes, water or sewer networks.
+- public_space: park, square, playground, parking area, green zone (amenajare parc, spații verzi, parcare).
+- equipment_only: purchase of equipment, vehicles or machinery, no works.
+- non_physical: training, services, studies, staff, operating costs.
+If several apply, choose the one with the largest new footprint.
+Read the whole summary before you choose. Titles often name only a rehabilitation or modernisation, while the summary adds an extension, a new body or wing, a new hall or a new sports field. If any part of the works adds floor area or a paved surface on the ground, code that part (building_extension, new_building or public_space, with new_footprint "yes"). Code building_rehabilitation only when the record describes no such addition.
+
+new_footprint: "yes" if the works create a new building, extension, road, paved surface or park that changes what is on the ground; "no" if not; "unclear" if the record does not say.
+
+visible_submetre: would the change be visible on 0.3–0.5 m aerial imagery taken before and after the works? New buildings, extensions of about 50 m² or more, new or newly paved roads, new parks and parking areas: "yes". Interior work, insulation, installations, equipment: "no".
+
+visible_10m: would it be visible on 10 m satellite imagery? Only large new footprints (roughly 1,000 m² or more, or a road of new alignment): "yes".
+
+multi_site: "yes" if the works are spread over several separate sites.
+
+site_text: copy the most precise location phrase from the record, in its original language (street and number, the named school or hospital, road number and kilometres). null if none.
+
+site_specificity: address (street and number); named_facility (a named school, hospital, kindergarten, museum or similar in a named locality); road_segment (road number with end points or kilometres); locality (only a town or commune); county_or_wider; none.
+
+locality and county: as named in the record, with Romanian spelling; null if not named. Do not infer the county from the beneficiary's seat.
+
+geocode_query: a short query for OpenStreetMap Nominatim that finds the site: "<facility or street>, <locality>, <county>, Romania". null if the site is not more specific than a county.
+
+WORKED EXAMPLES (not part of the evaluation sample)
+
+Example 1
+Title: Construction of kindergarten with normal schedule in Razoare, city of Târgu Lapus, Maramures county
+Summary: The general objective of the project is to improve the pre-school educational infrastructure at the level of Târgu Lăpuş, by building a kindergarten, in order to increase participation in early education [...]
+Answer:
+{"intervention_type": "new_building", "new_footprint": "yes", "visible_submetre": "yes", "visible_10m": "unclear", "multi_site": "no", "site_text": "kindergarten with normal schedule in Razoare, city of Târgu Lapus", "site_specificity": "named_facility", "locality": "Târgu Lăpuș", "county": "Maramureș", "geocode_query": "Răzoare, Târgu Lăpuș, Maramureș, Romania"}
+
+Example 2
+Title: INCREASING ENERGY EFFICIENCY OF HOUSING BLOCKS C, SB42 AND 1B IN ZALAU
+Summary: Increasing the energy efficiency of the housing blocks in Zalau municipality in the context of the steps taken by the local authorities to combat the effects of greenhouse gases.
+Answer:
+{"intervention_type": "energy_renovation", "new_footprint": "no", "visible_submetre": "no", "visible_10m": "no", "multi_site": "yes", "site_text": "housing blocks C, SB42 and 1B in Zalau", "site_specificity": "named_facility", "locality": "Zalău", "county": "Sălaj", "geocode_query": null}
+
+Example 3
+Title: Modernisation of streets in the area of Calimanesti-Caciulata-asphalt resort, pavement, execution of rainwater takeover rigs, Calimanesti city, Vâlcea county
+Summary: The general objective of the project is the tourist and economic development of the spa resort Călimănești-Căciulata by modernising the road infrastructure [...]
+Answer:
+{"intervention_type": "road_upgrade", "new_footprint": "yes", "visible_submetre": "yes", "visible_10m": "no", "multi_site": "yes", "site_text": "streets in the area of Calimanesti-Caciulata resort", "site_specificity": "locality", "locality": "Călimănești", "county": "Vâlcea", "geocode_query": "Căciulata, Călimănești, Vâlcea, Romania"}
+
+PROJECT RECORD
+{record}

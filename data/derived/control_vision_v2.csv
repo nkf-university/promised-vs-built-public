@@ -1,0 +1,721 @@
+site_id,model,vprompt,change,confidence,note,cost_usd,parsed,date_utc
+S0009,claude-sonnet-5-5,p1c,no,,,0.001962,1,2026-12-20T22:28:58
+S0009,claude-sonnet-5-5,p3,no,high,"Inside the circle the forest and the dirt path look the same in both photos; the path is slightly more visible in the after image, but no new building, paved surface or construction site appeared.",0.00239,1,2026-12-20T22:28:57
+S0009,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:28:57
+S0009,claude-haiku-5-5,p3,no,high,"Inside the circle the forest cover and the dirt path look the same in both photos; no new building, paved surface or construction site is visible.",0.000113,1,2026-12-20T22:28:57
+S0009,claude-opus-5-5,p3,no,high,"Forest with the same dirt track in both photos; the track looks more worn but is not newly built or paved, and no new structures appear inside the circle.",0.005688,1,2026-12-20T22:28:58
+S0010,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:28:56
+S0010,claude-sonnet-5-5,p3,unusable,high,"The circle is almost entirely open water in both photos (the beach sits only at the edge of the after image), so there is no land in which to judge new construction.",0.00229,1,2026-12-20T22:28:58
+S0010,claude-haiku-5-5,p1c,no,,,8.9e-05,1,2026-12-20T22:28:57
+S0010,claude-haiku-5-5,p3,no,high,"Inside the circle the before image is open water and the after image shows the same water with a sandy shoreline edge; no new building, paved surface or construction is visible.",0.000116,1,2026-12-20T22:28:57
+S0010,claude-opus-5-5,p3,unusable,high,The circle is almost entirely open water in both photos; only a thin strip of beach appears at the left edge in the after image.,0.004788,1,2026-12-20T22:28:58
+S0037,claude-sonnet-5-5,p1c,no,,,0.002372,1,2026-12-20T22:28:59
+S0037,claude-sonnet-5-5,p3,no,high,"The large warehouse is present in both photos with the same outline; no new buildings, paved areas or construction inside the circle.",0.00305,1,2026-12-20T22:28:59
+S0037,claude-haiku-5-5,p1c,no,,,0.000124,1,2026-12-20T22:28:58
+S0037,claude-haiku-5-5,p3,no,low,"Both photos show the same large warehouse roof and loading area; differences appear to be lighting, vehicles and vegetation, with no clearly new building or paved surface inside the circle.",0.000121,1,2026-12-20T22:28:58
+S0037,claude-opus-5-5,p3,no,low,"Same warehouse roof outline and loading area; the main difference is vegetation regrowth on the bare ground to the south, with no clear new structure or paving.",0.007948,1,2026-12-20T22:29:00
+S0038,claude-sonnet-5-5,p1c,no,,,0.003522,1,2026-12-20T22:29:01
+S0038,claude-sonnet-5-5,p3,no,high,"Same scrapyard and greenhouse-like sheds in both photos; the only differences are larger scrap/material piles and vehicles, with no new building, paving or construction site.",0.0024,1,2026-12-20T22:28:59
+S0038,claude-haiku-5-5,p1c,no,,,0.000139,1,2026-12-20T22:28:59
+S0038,claude-haiku-5-5,p3,yes,low,"After photo shows piles of stacked material/debris and new scattered storage in the yard that were absent before, plus new vehicles; no clear new building outline, so borderline.",0.000117,1,2026-12-20T22:28:59
+S0038,claude-opus-5-5,p3,no,low,"Same scrap yard layout and the two long shed roofs appear in both photos; the new scrap piles and containers count as stored materials, and no clearly new building or paving is visible inside the circle.",0.007248,1,2026-12-20T22:29:01
+S0073,claude-sonnet-5-5,p1c,no,,,0.002442,1,2026-12-20T22:29:00
+S0073,claude-sonnet-5-5,p3,no,high,"The amphitheater seating area and surrounding paths/gardens are the same in both photos; only tree growth and shadow differences are visible, with no new buildings or paved surfaces.",0.00242,1,2026-12-20T22:29:00
+S0073,claude-haiku-5-5,p1c,no,,,0.000109,1,2026-12-20T22:29:00
+S0073,claude-haiku-5-5,p3,no,low,"Court and path layout inside the circle appears the same; differences look like lighting, shadows and vegetation rather than new structures.",0.000176,1,2026-12-20T22:29:01
+S0073,claude-opus-5-5,p3,no,high,"The open-air theatre, its stage shell, the seating area and the formal garden look the same in both photos; the differences are only season, lighting and shadows.",0.007268,1,2026-12-20T22:29:02
+S0074,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:29:01
+S0074,claude-sonnet-5-5,p3,no,high,"The circle is mostly dense tree canopy in both photos, with the same paths and layout; only seasonal color and shadows differ, and no new building, paved surface or construction site appears.",0.00242,1,2026-12-20T22:29:01
+S0074,claude-haiku-5-5,p1c,no,,,9.3e-05,1,2026-12-20T22:29:01
+S0074,claude-haiku-5-5,p3,no,high,"Inside the circle the tree canopy and paths look the same in both photos; the seasonal foliage colour change and shadows are the only differences, with no new roof, pavement or construction.",0.000121,1,2026-12-20T22:29:01
+S0074,claude-opus-5-5,p3,no,low,"Wooded park in both photos; the blue strips along the southern path likely match the linear features already visible in 2013, so the difference looks like season and water, not new construction.",0.009268,1,2026-12-20T22:29:04
+S0177,claude-sonnet-5-5,p1c,yes,,,0.002902,1,2026-12-20T22:29:04
+S0177,claude-sonnet-5-5,p3,yes,high,"A new white building appears at the bottom of the circle, on ground that was an open grassy field in the before photo.",0.00508,1,2026-12-20T22:29:04
+S0177,claude-haiku-5-5,p1c,no,,,0.000114,1,2026-12-20T22:29:02
+S0177,claude-haiku-5-5,p3,no,low,"Inside the circle the shoreline, vegetation and houses appear the same in both photos; only lighting, shadows and tree foliage differ, with no new roof outline or paved surface visible.",0.000122,1,2026-12-20T22:29:02
+S0177,claude-opus-5-5,p3,yes,low,"New white-roofed buildings appear near the bottom edge of the circle, where the before photo shows bare or vegetated land; most of the circle is river.",0.008928,1,2026-12-20T22:29:05
+S0178,claude-sonnet-5-5,p1c,yes,,,0.003722,1,2026-12-20T22:29:05
+S0178,claude-sonnet-5-5,p3,no,low,"Residential layout inside the circle looks the same in both photos; differences are mostly vegetation growth, season and lighting, with no clearly new roof outline or paved surface.",0.00239,1,2026-12-20T22:29:04
+S0178,claude-haiku-5-5,p1c,unclear,,,0.000117,1,2026-12-20T22:29:03
+S0178,claude-haiku-5-5,p3,no,low,"No clearly new roof outline, paved area or construction site inside the circle; differences look like vegetation and lighting.",0.00016,1,2026-12-20T22:29:04
+S0178,claude-opus-5-5,p3,no,low,"Dense residential block; roofs inside the circle seem to match between photos, but the leafless 2019 versus foliage 2025 imagery makes small additions hard to rule out.",0.009448,1,2026-12-20T22:29:07
+S0201,claude-sonnet-5-5,p1c,yes,,,0.003402,1,2026-12-20T22:29:07
+S0201,claude-sonnet-5-5,p3,no,low,"Same dense residential area in both photos; the buildings and roads inside the circle look the same, with only differences in tree cover, lighting and viewing angle, and no clear new building or paved surface.",0.00245,1,2026-12-20T22:29:05
+S0201,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:29:05
+S0201,claude-haiku-5-5,p3,no,low,"Building outlines and road layout inside the circle match; apparent differences look like lighting, shadows and vegetation rather than new structures.",0.000167,1,2026-12-20T22:29:06
+S0201,claude-opus-5-5,p3,no,low,"The dense residential block appears to have the same building footprints in both photos; I see no clear new roofs, paving or construction, though the offset and lighting make a close comparison difficult.",0.012248,1,2026-12-20T22:29:09
+S0202,claude-sonnet-5-5,p1c,no,,,0.001912,1,2026-12-20T22:29:07
+S0202,claude-sonnet-5-5,p3,no,high,"Same buildings, roads and layout in both photos; differences are only tree foliage, lighting and minor tilt, with no new roofs, paved areas or construction sites.",0.00238,1,2026-12-20T22:29:06
+S0202,claude-haiku-5-5,p1c,no,,,0.000111,1,2026-12-20T22:29:07
+S0202,claude-haiku-5-5,p3,no,low,"Inside the circle the building outlines and roofs look the same in both photos; differences appear to be only shadows, vehicles and lighting.",0.000114,1,2026-12-20T22:29:06
+S0202,claude-opus-5-5,p3,no,low,"The same building footprints and street layout appear in both photos; the differences inside the circle look like roof colour, tree growth and lighting rather than new structures.",0.008888,1,2026-12-20T22:29:09
+S0205,claude-sonnet-5-5,p1c,no,,,0.001832,1,2026-12-20T22:29:07
+S0205,claude-sonnet-5-5,p3,no,high,"The large flat-roofed building, its car park and the surrounding structures are the same in both photos; only cars, shadows and vegetation differ.",0.00229,1,2026-12-20T22:29:07
+S0205,claude-haiku-5-5,p1c,no,,,0.000106,1,2026-12-20T22:29:08
+S0205,claude-haiku-5-5,p3,no,high,"The building outline, roof and surrounding paved area look the same in both photos; differences are only vehicles, vegetation and lighting.",0.000113,1,2026-12-20T22:29:08
+S0205,claude-opus-5-5,p3,no,high,"Same large building and car park in both photos; differences are parked cars, vegetation and season only.",0.006528,1,2026-12-20T22:29:09
+S0206,claude-sonnet-5-5,p1c,no,,,0.003982,1,2026-12-20T22:29:12
+S0206,claude-sonnet-5-5,p3,no,low,"The houses and layout inside the circle look the same in both photos; differences are in tree cover, lighting, and viewing angle, with no clearly new building or paved area.",0.00236,1,2026-12-20T22:29:08
+S0206,claude-haiku-5-5,p1c,unclear,,,0.000111,1,2026-12-20T22:29:09
+S0206,claude-haiku-5-5,p3,no,low,"Building layout inside the circle appears the same in both photos; differences seem limited to lighting, shadows and vehicles.",0.000182,1,2026-12-20T22:29:09
+S0206,claude-opus-5-5,p3,yes,low,"The building on the right inside the circle (about 235,105) looks larger in the after photo than the small green-roofed structure in the before photo, so it may be new or extended. The oblique viewing angle makes this uncertain.",0.014548,1,2026-12-20T22:29:14
+S0333,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:29:09
+S0333,claude-sonnet-5-5,p3,unusable,high,"Image 1 shows open water (sea) inside the circle and image 2 is almost entirely black/blank, so no meaningful comparison can be made.",0.00231,1,2026-12-20T22:29:09
+S0333,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:29:09
+S0333,claude-haiku-5-5,p3,unusable,high,Before image is uniform water-like surface and after image is nearly black/blank; no judgeable land content inside the circle.,0.000157,1,2026-12-20T22:29:10
+S0333,claude-opus-5-5,p3,unusable,high,"Before photo shows only open water inside the circle, and the after photo is blank/black, so change cannot be judged.",0.004388,1,2026-12-20T22:29:10
+S0334,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:29:11
+S0334,claude-sonnet-5-5,p3,unusable,high,"The circle is almost entirely open water, and the after photo is nearly black, so no change on land can be judged.",0.00217,1,2026-12-20T22:29:10
+S0334,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:29:10
+S0334,claude-haiku-5-5,p3,unusable,high,"The after photo (image 2) is nearly black across the circle with almost no visible detail, so change cannot be judged reliably.",0.000111,1,2026-12-20T22:29:10
+S0334,claude-opus-5-5,p3,unusable,high,"The circle is almost entirely open water in both photos, so there is no ground on which to judge new construction.",0.004308,1,2026-12-20T22:29:11
+S0425,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:29:11
+S0425,claude-sonnet-5-5,p3,no,high,"Both photos show continuous forest canopy inside the circle; only seasonal color and lighting differ, with no new buildings, roads, paved areas or construction.",0.00235,1,2026-12-20T22:29:11
+S0425,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:29:11
+S0425,claude-haiku-5-5,p3,no,high,"Inside the circle the before and after images both show continuous forest canopy with no new roofs, roads, paved surfaces or bare construction ground; differences are only lighting and seasonal foliage tone.",0.000124,1,2026-12-20T22:29:11
+S0425,claude-opus-5-5,p3,no,high,"Dense forest canopy in both photos; only seasonal colour differences, no new structures or paving inside the circle.",0.004428,1,2026-12-20T22:29:12
+S0426,claude-sonnet-5-5,p1c,no,,,0.001802,1,2026-12-20T22:29:13
+S0426,claude-sonnet-5-5,p3,no,high,"Same runway edge and angular paved shoulder with identical markings in both photos; only color/tone and wear differ, no new pavement or structures inside the circle.",0.00235,1,2026-12-20T22:29:12
+S0426,claude-haiku-5-5,p1c,no,,,0.000105,1,2026-12-20T22:29:12
+S0426,claude-haiku-5-5,p3,no,low,"Same road markings and grass edge in both; only tone and faint surface-boundary differences, no new paved area or structure.",0.000179,1,2026-12-20T22:29:13
+S0426,claude-opus-5-5,p3,no,high,"Same runway and turning pad with painted markings in both photos; only the color and tone differ (markings now yellow, rubber deposits), with no new pavement or structures.",0.004748,1,2026-12-20T22:29:13
+S0465,claude-sonnet-5-5,p1c,yes,,,0.003382,1,2026-12-20T22:29:15
+S0465,claude-sonnet-5-5,p3,unusable,low,"The two photos do not appear to show the same place: Image 1 is rural grassland with sparse buildings, Image 2 is a suburban street with dense housing and no matching features.",0.00397,1,2026-12-20T22:29:14
+S0465,claude-haiku-5-5,p1c,yes,,,5e-05,1,2026-12-20T22:29:13
+S0465,claude-haiku-5-5,p3,yes,low,"The after photo shows a new building block/structure at the upper-center area near the road that is absent in the before image, and the vegetation/terrain differs; the change is partly within the circle.",0.000118,1,2026-12-20T22:29:13
+S0465,claude-opus-5-5,p3,yes,high,Several new houses and a paved road along the left side of the circle now stand where the before photo showed open grassland.,0.009368,1,2026-12-20T22:29:16
+S0466,claude-sonnet-5-5,p1c,yes,,,0.002992,1,2026-12-20T22:29:15
+S0466,claude-sonnet-5-5,p3,no,low,"Residential street layout and building outlines inside the circle look the same in both photos; differences appear to be view angle, shadows, and vegetation, with no clearly new building or paved area.",0.00241,1,2026-12-20T22:29:14
+S0466,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:29:14
+S0466,claude-haiku-5-5,p3,no,low,Both photos show the same residential street layout with similar roofs and trees inside the circle; differences look like lighting and vegetation rather than new buildings or paved areas.,0.000118,1,2026-12-20T22:29:14
+S0466,claude-opus-5-5,p3,yes,low,"A long, light-roofed building in the upper-left of the circle appears in the after photo where the before photo shows mostly trees and small roofs. It may be a new structure, but this is uncertain.",0.010188,1,2026-12-20T22:29:18
+S0521,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:29:15
+S0521,claude-sonnet-5-5,p3,unusable,high,"After photo is almost entirely black/blank and the before photo is a uniform dark teal texture (likely water), so no comparison is possible.",0.00326,1,2026-12-20T22:29:16
+S0521,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:29:15
+S0521,claude-haiku-5-5,p3,no,high,"Inside the circle the before photo shows a uniform dark textured surface and the after photo shows only a dark field with no new structures, roads or construction visible.",0.000116,1,2026-12-20T22:29:15
+S0521,claude-opus-5-5,p3,unusable,high,"The before photo shows what looks like open water, and the after photo is almost entirely black or blank, so no change can be judged.",0.005428,1,2026-12-20T22:29:16
+S0522,claude-sonnet-5-5,p1c,no,,,0.001752,1,2026-12-20T22:29:17
+S0522,claude-sonnet-5-5,p3,unusable,high,"Both photos show a featureless dark surface (likely water or a near-blank image), so no structures or paving can be compared.",0.00331,1,2026-12-20T22:29:17
+S0522,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:29:15
+S0522,claude-haiku-5-5,p3,no,low,"Both circle interiors look like uniform dark ground with no visible new roofs, paved surfaces, or construction; the after image is much darker, likely due to lighting or exposure rather than structural change.",0.000123,1,2026-12-20T22:29:16
+S0522,claude-opus-5-5,p3,unusable,high,Before image shows only uniform water-like texture and after image is essentially blank/black; no change can be judged.,0.005108,1,2026-12-20T22:29:17
+S0617,claude-sonnet-5-5,p1c,yes,,,0.000992,1,2026-12-20T22:29:17
+S0617,claude-sonnet-5-5,p3,yes,high,"Bare/vacant land in the west and north of the circle now holds large new buildings, including one with a swimming pool and terrace.",0.00301,1,2026-12-20T22:29:18
+S0617,claude-haiku-5-5,p1c,yes,,,0.000125,1,2026-12-20T22:29:18
+S0617,claude-haiku-5-5,p3,yes,high,The after photo shows a large new building with a courtyard/pool structure and new wing inside the circle where the before photo showed bare ground and a smaller roof outline.,0.000116,1,2026-12-20T22:29:18
+S0617,claude-opus-5-5,p3,yes,high,"Bare earth lot in the western half of the circle is replaced by a large new building complex with a swimming pool, next to the existing building.",0.004468,1,2026-12-20T22:29:18
+S0618,claude-sonnet-5-5,p1c,no,,,0.002052,1,2026-12-20T22:29:18
+S0618,claude-sonnet-5-5,p3,no,high,"Same buildings, roofs and car park layout in both photos; differences are only shadows, lighting and slight image tilt, with no new structures or paved areas inside the circle.",0.00239,1,2026-12-20T22:29:18
+S0618,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:29:17
+S0618,claude-haiku-5-5,p3,no,low,"Same building layout inside the circle in both photos; differences appear limited to lighting, shadows and vehicles.",0.000169,1,2026-12-20T22:29:19
+S0618,claude-opus-5-5,p3,no,high,"Same building footprints and paved areas in both photos; differences are only roof appearance, lighting and parked cars.",0.006808,1,2026-12-20T22:29:20
+S0673,claude-sonnet-5-5,p1c,no,,,0.001762,1,2026-12-20T22:29:19
+S0673,claude-sonnet-5-5,p3,no,high,"The central lot was bare soil in 2013 and is now overgrown with vegetation; the surrounding buildings are the same, with no new roofs, paved areas or construction site inside the circle.",0.00245,1,2026-12-20T22:29:19
+S0673,claude-haiku-5-5,p1c,no,,,0.000127,1,2026-12-20T22:29:20
+S0673,claude-haiku-5-5,p3,yes,low,"Inside the circle the before photo shows bare/sparse ground with a few structures, while the after photo shows dense vegetation and a new-looking structure area near the top; change is ambiguous but suggests new construction or clearing with building activity.",0.000129,1,2026-12-20T22:29:19
+S0673,claude-opus-5-5,p3,no,low,"The open lot has become overgrown with vegetation, and the roadside buildings keep the same outlines; no clear new roof, paving or construction is visible.",0.007428,1,2026-12-20T22:29:21
+S0674,claude-sonnet-5-5,p1c,no,,,0.003202,1,2026-12-20T22:29:21
+S0674,claude-sonnet-5-5,p3,no,high,"The pitch, the road and the grass strip are the same in both photos; the strip is only more overgrown with vegetation in 2024. No new building, paved area or construction site inside the circle.",0.00243,1,2026-12-20T22:29:20
+S0674,claude-haiku-5-5,p1c,no,,,9.8e-05,1,2026-12-20T22:29:20
+S0674,claude-haiku-5-5,p3,no,high,"Inside the circle the sports field, track edge and vegetation strip look the same; differences are only seasonal grass colour and player/vehicle positions, with no new buildings or paved surfaces.",0.000123,1,2026-12-20T22:29:20
+S0674,claude-opus-5-5,p3,no,high,"Same football pitch, road and strip inside the circle; only vegetation growth and seasonal differences, and the new building at the bottom-left lies outside the circle.",0.007868,1,2026-12-20T22:29:23
+S0693,claude-sonnet-5-5,p1c,yes,,,0.002612,1,2026-12-20T22:29:21
+S0693,claude-sonnet-5-5,p3,yes,low,"Additional/larger roofs appear in the after image (e.g., upper-center large dark roof, buildings on formerly vacant strip), suggesting new construction, though the viewing angle differs.",0.00536,1,2026-12-20T22:29:24
+S0693,claude-haiku-5-5,p1c,yes,,,0.000117,1,2026-12-20T22:29:21
+S0693,claude-haiku-5-5,p3,no,low,"Building outlines in the circle look the same; the central strip differences could be vehicles, grading or shadows rather than a new paved surface or structure.",0.000175,1,2026-12-20T22:29:22
+S0693,claude-opus-5-5,p3,yes,low,"Some roof outlines in the after photo look new, mainly the upper-left and central parts of the circle, but the angle shift and tree cover make this uncertain.",0.014648,1,2026-12-20T22:29:27
+S0694,claude-sonnet-5-5,p1c,yes,,,0.002192,1,2026-12-20T22:29:22
+S0694,claude-sonnet-5-5,p3,,,,0.00491,0,2026-12-20T22:29:24
+S0694,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:29:21
+S0694,claude-haiku-5-5,p3,no,high,"Inside the circle the building outlines and roads look the same in both photos; differences are only in vegetation, colour and shadows.",0.000112,1,2026-12-20T22:29:22
+S0694,claude-opus-5-5,p3,yes,high,"New large building and houses in the formerly open field in the upper part of the circle, north of the existing row of houses.",0.009348,1,2026-12-20T22:29:25
+S0709,claude-sonnet-5-5,p1c,yes,,,0.002132,1,2026-12-20T22:29:23
+S0709,claude-sonnet-5-5,p3,yes,high,"A new teal-roofed building with an adjacent paved area appears in the lower center of the circle, where the before photo showed an open yard.",0.00312,1,2026-12-20T22:29:24
+S0709,claude-haiku-5-5,p1c,yes,,,0.000137,1,2026-12-20T22:29:24
+S0709,claude-haiku-5-5,p3,no,low,"Inside the circle the layout of stacked materials, storage yards and the building roof appear largely the same; differences look like stored goods and lighting rather than new structures.",0.000118,1,2026-12-20T22:29:23
+S0709,claude-opus-5-5,p3,yes,high,"A new building with a teal-green roof stands inside the circle at centre-bottom, where the before photo shows only an open fenced yard. The timber stacks were cleared, which does not count on its own.",0.006728,1,2026-12-20T22:29:25
+S0710,claude-sonnet-5-5,p1c,yes,,,0.002562,1,2026-12-20T22:29:26
+S0710,claude-sonnet-5-5,p3,yes,low,"Central area shows a new cream/red-roofed building where image 1 had a grayish, partly demolished-looking structure; some uncertainty since it may be a re-roof.",0.00538,1,2026-12-20T22:29:28
+S0710,claude-haiku-5-5,p1c,unclear,,,0.000113,1,2026-12-20T22:29:25
+S0710,claude-haiku-5-5,p3,no,low,Layout of buildings and parking lots looks the same; differences appear limited to vehicles and lighting.,0.000165,1,2026-12-20T22:29:26
+S0710,claude-opus-5-5,p3,yes,low,"The block left of centre looks rebuilt: new pitched-roof buildings (red and dark-brown) stand where the before photo shows a grey, flat or ruined structure. The two photos are offset, so this is uncertain.",0.011908,1,2026-12-20T22:29:29
+S0717,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:29:25
+S0717,claude-sonnet-5-5,p3,no,high,"Both photos show grassland with the same faint track and field strips; no new buildings, paving or construction site inside the circle.",0.00222,1,2026-12-20T22:29:26
+S0717,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:29:26
+S0717,claude-haiku-5-5,p3,no,high,"Inside the circle both images show the same open field with a road/track along the edge; no new building, paved surface or construction site is visible, only seasonal colour and soil differences.",0.000118,1,2026-12-20T22:29:26
+S0717,claude-opus-5-5,p3,no,high,"Grassland with dirt tracks in both photos; only vegetation tone and lighting differ, no new structures or paving inside the circle.",0.004568,1,2026-12-20T22:29:27
+S0718,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:29:27
+S0718,claude-sonnet-5-5,p3,no,high,"Both photos show an agricultural field with a dirt track running diagonally; only crop and season colour differ, with no new buildings, paved surfaces or construction inside the circle.",0.0024,1,2026-12-20T22:29:27
+S0718,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:29:27
+S0718,claude-haiku-5-5,p3,no,high,"Inside the circle, the before and after photos show the same agricultural field and road with no new buildings, paved surfaces, or construction; differences are only in colour, season and crop/soil texture.",0.000122,1,2026-12-20T22:29:27
+S0718,claude-opus-5-5,p3,no,high,"Same agricultural field and diagonal dirt track in both photos; only seasonal colour change, no new structures or paving.",0.004468,1,2026-12-20T22:29:28
+S0729,claude-sonnet-5-5,p1c,unclear,,,0.004252,1,2026-12-20T22:29:31
+S0729,claude-sonnet-5-5,p3,no,low,"Same buildings and street layout appear in both photos; differences look like viewing angle, shadows and lighting, with no clearly new building, paved area or construction site inside the circle.",0.0024,1,2026-12-20T22:29:28
+S0729,claude-haiku-5-5,p1c,yes,,,0.000125,1,2026-12-20T22:29:28
+S0729,claude-haiku-5-5,p3,yes,low,"After photo shows a large new roofed structure/wing at the lower-left of the circle where the before image had a different roof layout, plus possible new paving; the change is subtle and the photos differ in angle, so confidence is low.",0.000125,1,2026-12-20T22:29:28
+S0729,claude-opus-5-5,p3,no,low,"The same high-rise complex appears in both photos; the differences inside the circle look like viewing-angle, shadow and vegetation changes, though the structure near the top of the circle may be under construction.",0.011748,1,2026-12-20T22:29:32
+S0730,claude-sonnet-5-5,p1c,no,,,0.002222,1,2026-12-20T22:29:29
+S0730,claude-sonnet-5-5,p3,no,high,"The road, adjacent buildings and open/green areas inside the circle are the same in both photos; the differences are only shadows, season and tree cover, with no new buildings or paved surfaces.",0.00244,1,2026-12-20T22:29:29
+S0730,claude-haiku-5-5,p1c,unclear,,,0.000146,1,2026-12-20T22:29:29
+S0730,claude-haiku-5-5,p3,no,low,"Inside the circle the road, trees and buildings look largely the same; differences appear to be vehicles, shadows and lighting rather than new structures or paved surfaces.",0.000119,1,2026-12-20T22:29:29
+S0730,claude-opus-5-5,p3,no,high,"Same road, green space and building edges in both photos; differences come only from season (winter vs summer foliage), shadows and vehicles.",0.004528,1,2026-12-20T22:29:29
+S0773,claude-sonnet-5-5,p1c,yes,,,0.000992,1,2026-12-20T22:29:30
+S0773,claude-sonnet-5-5,p3,yes,high,"The before photo shows mostly bare ground and rubble in the circle; the after photo shows a large new building with a dark roof on the right, plus houses and paved streets where there was open land.",0.00239,1,2026-12-20T22:29:31
+S0773,claude-haiku-5-5,p1c,yes,,,0.000106,1,2026-12-20T22:29:30
+S0773,claude-haiku-5-5,p3,yes,low,"The after photo shows a larger building footprint and new structures in the upper-right area of the circle that were absent or different in the before photo, though the comparison is difficult due to differing angles and scale.",0.000121,1,2026-12-20T22:29:30
+S0773,claude-opus-5-5,p3,yes,high,"Bare land and a building shell in 2013 became a large new house, several new houses with gardens and a paved street inside the circle by 2024.",0.004508,1,2026-12-20T22:29:30
+S0774,claude-sonnet-5-5,p1c,yes,,,0.000992,1,2026-12-20T22:29:30
+S0774,claude-sonnet-5-5,p3,yes,high,"The before photo shows mostly empty grassland with only a few houses at the right edge; the after photo shows a dense residential neighborhood with many new houses, streets and gardens inside the circle.",0.00242,1,2026-12-20T22:29:31
+S0774,claude-haiku-5-5,p1c,yes,,,5e-05,1,2026-12-20T22:29:31
+S0774,claude-haiku-5-5,p3,yes,high,"Inside the circle, the after photo shows a dense cluster of new residential houses and access roads where the before photo showed bare vegetated land with only a few buildings at the edge.",0.000118,1,2026-12-20T22:29:31
+S0774,claude-opus-5-5,p3,yes,high,Open grassland with a few houses in 2013 is now a dense residential development with many new houses and paved streets inside the circle.,0.004428,1,2026-12-20T22:29:32
+S0785,claude-sonnet-5-5,p1c,yes,,,0.000992,1,2026-12-20T22:29:31
+S0785,claude-sonnet-5-5,p3,yes,high,The 2019 photo shows mostly bare steppe with a dirt track and a small fenced plot; by 2025 the circle contains many new houses with roofs and a new network of roads.,0.0024,1,2026-12-20T22:29:32
+S0785,claude-haiku-5-5,p1c,yes,,,5e-05,1,2026-12-20T22:29:31
+S0785,claude-haiku-5-5,p3,yes,high,"Inside the circle, several new residential buildings and paved driveways appear in the after photo where the before photo showed open land.",0.000156,1,2026-12-20T22:29:32
+S0785,claude-opus-5-5,p3,yes,high,Former scrubland inside the circle is now covered by many new houses and new access roads.,0.004168,1,2026-12-20T22:29:32
+S0786,claude-sonnet-5-5,p1c,no,,,0.004182,1,2026-12-20T22:29:36
+S0786,claude-sonnet-5-5,p3,no,high,"Same buildings in both photos; only vegetation growth and seasonal/lighting differences, no new structures or paved areas inside the circle.",0.00376,1,2026-12-20T22:29:34
+S0786,claude-haiku-5-5,p1c,unclear,,,0.000118,1,2026-12-20T22:29:32
+S0786,claude-haiku-5-5,p3,no,low,"Main building outlines match across dates; apparent differences are mostly vegetation, lighting and car positions, with at most an ambiguous small roof change.",0.000196,1,2026-12-20T22:29:34
+S0786,claude-opus-5-5,p3,no,low,The L-shaped orange-roofed building and the southern brown-roofed building appear on the same outlines in both photos; the visible differences are vegetation growth and season.,0.008248,1,2026-12-20T22:29:36
+S0861,claude-sonnet-5-5,p1c,no,,,0.002902,1,2026-12-20T22:29:35
+S0861,claude-sonnet-5-5,p3,no,high,"The long linear structure and the buildings at its ends appear in both photos on the same outlines. Differences are only in color, light and vegetation, and no new building or paved area has appeared inside the circle.",0.00246,1,2026-12-20T22:29:34
+S0861,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:29:33
+S0861,claude-haiku-5-5,p3,no,low,"Both photos show the same elongated structure and yard inside the circle; differences appear to be lighting, vehicles and vegetation rather than new buildings or paved surfaces.",0.00012,1,2026-12-20T22:29:33
+S0861,claude-opus-5-5,p3,no,low,"The long building and the small structures inside the circle keep the same footprints; the differences look like roof colour and vegetation changes, with no clear new construction.",0.008108,1,2026-12-20T22:29:36
+S0862,claude-sonnet-5-5,p1c,unclear,,,0.003442,1,2026-12-20T22:29:36
+S0862,claude-sonnet-5-5,p3,no,low,"Both photos show the same quayside strip with rail lines or conveyors and a dark coal-like stockpile; the after photo adds a moored ship and stacked materials, which don't count, and no new building or paved surface is clearly visible.",0.00259,1,2026-12-20T22:29:35
+S0862,claude-haiku-5-5,p1c,no,,,0.000118,1,2026-12-20T22:29:35
+S0862,claude-haiku-5-5,p3,yes,low,"After image shows stacked lumber/timber piles and a moored barge-like vessel near the tracks that are absent in the before image; looks like new material storage/construction staging rather than a permanent building, so confidence is low.",0.000125,1,2026-12-20T22:29:35
+S0862,claude-opus-5-5,p3,no,low,"Inside the circle, the new features are stacked materials in rows, a docked ship and the removal of the diagonal conveyor structures; these count as storage, vessels and demolition, not new construction or paving.",0.008248,1,2026-12-20T22:29:38
+S0893,claude-sonnet-5-5,p1c,unclear,,,0.002842,1,2026-12-20T22:29:37
+S0893,claude-sonnet-5-5,p3,no,low,"Dense residential street with the same building layout in both photos; differences look like lighting, tree cover, roof colour and viewing angle, with no clear new roof outline, paved area or construction site inside the circle.",0.00249,1,2026-12-20T22:29:37
+S0893,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:29:36
+S0893,claude-haiku-5-5,p3,no,low,"Both photos show the same dense residential street; no clearly new roof outline, paved surface or construction site is evident inside the circle, only shifts in colour and shadows.",0.000118,1,2026-12-20T22:29:36
+S0893,claude-opus-5-5,p3,no,low,"Dense residential block. Roof outlines look largely the same; the differences seem to come from season, vegetation and roof colour, though small additions are hard to rule out.",0.007928,1,2026-12-20T22:29:39
+S0894,claude-sonnet-5-5,p1c,yes,,,0.002782,1,2026-12-20T22:29:38
+S0894,claude-sonnet-5-5,p3,no,low,"Same dense residential block in both photos; building outlines and street layout look the same, differences are mostly lighting, tree cover and roof colour, with no clear new building or paved area inside the circle.",0.00245,1,2026-12-20T22:29:37
+S0894,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:29:37
+S0894,claude-haiku-5-5,p3,no,low,"Inside the circle the building outlines and roofs appear largely the same; differences look like lighting, shadows and vegetation rather than new structures or paved surfaces.",0.000118,1,2026-12-20T22:29:37
+S0894,claude-opus-5-5,p3,no,low,"Dense residential block. Inside the circle the roof layout looks largely consistent between the photos, with no clear new footprint or construction site, though the season and viewing angle differ and some upper-right roofs are ambiguous.",0.008068,1,2026-12-20T22:29:40
+S0909,claude-sonnet-5-5,p1c,yes,,,0.003422,1,2026-12-20T22:29:40
+S0909,claude-sonnet-5-5,p3,no,low,"Same building layout and green plot in both photos; differences appear to be image shift, lighting and roof colour, with no clearly new structure or paved area in the circle.",0.00378,1,2026-12-20T22:29:39
+S0909,claude-haiku-5-5,p1c,unclear,,,0.000114,1,2026-12-20T22:29:38
+S0909,claude-haiku-5-5,p3,no,low,"Inside the circle the layout of roofs and roads looks the same in both photos; differences appear to be lighting, vegetation and vehicles rather than new structures.",0.000118,1,2026-12-20T22:29:38
+S0909,claude-opus-5-5,p3,yes,low,"Dense residential blocks look similar, but a few new or enlarged roof outlines seem to appear in the southern half of the circle (blue-roofed structure, new roofs near the lower right).",0.010328,1,2026-12-20T22:29:43
+S0910,claude-sonnet-5-5,p1c,yes,,,0.000992,1,2026-12-20T22:29:39
+S0910,claude-sonnet-5-5,p3,yes,high,"In the after photo, a new multi-storey building shell under construction (with scaffolding and bare earth) appears in the upper part of the circle where there was only vacant land and a small red-roofed building before.",0.00244,1,2026-12-20T22:29:39
+S0910,claude-haiku-5-5,p1c,yes,,,0.000134,1,2026-12-20T22:29:40
+S0910,claude-haiku-5-5,p3,yes,high,"Inside the circle, the after photo shows a large new building/structure with a multi-storey outline and construction framing where the before photo had only open ground and a small grid-like plot.",0.000118,1,2026-12-20T22:29:39
+S0910,claude-opus-5-5,p3,yes,high,"Upper half of circle: open land and red-roof building replaced by large new building complex under construction, new tall building and paved area to the right.",0.004468,1,2026-12-20T22:29:40
+S0921,claude-sonnet-5-5,p1c,no,,,0.003382,1,2026-12-20T22:29:44
+S0921,claude-sonnet-5-5,p3,no,low,"Same industrial conveyor/building complex in both photos; no clearly new building, pavement or construction site inside the circle, only color/texture differences.",0.00468,1,2026-12-20T22:29:44
+S0921,claude-haiku-5-5,p1c,unclear,,,0.000113,1,2026-12-20T22:29:42
+S0921,claude-haiku-5-5,p3,yes,low,"Inside the circle the after photo shows more structures and rail-like/pipe features near the center-right that are not clearly present in the before photo; the site appears more built-up, though the change is subtle and could partly be equipment or materials.",0.000127,1,2026-12-20T22:29:40
+S0921,claude-opus-5-5,p3,no,low,"The industrial conveyor structures and the small building at the top of the circle appear in both photos; the main differences are vegetation growth and colour, with no clear new roof outline or paving.",0.007788,1,2026-12-20T22:29:43
+S0922,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:29:41
+S0922,claude-sonnet-5-5,p3,no,high,"Both photos show bare dark ground (coal/soil area) with the same rail-like linear tracks; only color and texture differ, with no new buildings, paved surfaces or construction site in the circle.",0.00247,1,2026-12-20T22:29:42
+S0922,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:29:41
+S0922,claude-haiku-5-5,p3,no,high,"Inside the circle the before and after photos show the same bare/dark ground and track lines; no new building, paved surface or construction site appears, only lighting and vegetation differences.",0.00012,1,2026-12-20T22:29:42
+S0922,claude-opus-5-5,p3,no,high,"Same open ground crossed by dirt tracks in both photos; only vegetation and colour differ, with no new structures or paving inside the circle.",0.004608,1,2026-12-20T22:29:42
+S0925,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:29:43
+S0925,claude-sonnet-5-5,p3,no,high,"The circle is covered by dense forest canopy in both photos, with no new buildings, roads, paved areas or construction sites; differences are only in colour and lighting.",0.00236,1,2026-12-20T22:29:44
+S0925,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:29:43
+S0925,claude-haiku-5-5,p3,no,high,"Inside the circle both photos show the same continuous tree canopy with no new roofs, paved surfaces, or bare construction ground; only minor lighting and foliage differences.",0.00012,1,2026-12-20T22:29:43
+S0925,claude-opus-5-5,p3,no,high,"Dense forest canopy inside the circle in both photos; only colour/lighting differences, no new structures or paved surfaces.",0.004508,1,2026-12-20T22:29:44
+S0926,claude-sonnet-5-5,p1c,yes,,,0.003212,1,2026-12-20T22:29:45
+S0926,claude-sonnet-5-5,p3,no,low,"A dirt road along the south edge exists in both photos (more distinct in 2024); the rest is only vegetation/season change, with no clear new building or paved surface.",0.00554,1,2026-12-20T22:29:48
+S0926,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:29:44
+S0926,claude-haiku-5-5,p3,no,high,"Inside the circle, the before photo shows bare/grassy ground and sparse trees while the after photo shows denser tree cover and a dirt track; no new building, paved surface, or construction site is apparent.",0.000125,1,2026-12-20T22:29:44
+S0926,claude-opus-5-5,p3,no,low,"Same wooded patch; the dirt track along the bottom edge seems to follow an earlier cleared strip and is unpaved, with no new buildings or paving visible.",0.009428,1,2026-12-20T22:29:47
+S1017,claude-sonnet-5-5,p1c,yes,,,0.002982,1,2026-12-20T22:29:46
+S1017,claude-sonnet-5-5,p3,yes,high,"A large new building roof appears on the right side, extending well into the circle where there was bare soil before.",0.00488,1,2026-12-20T22:29:47
+S1017,claude-haiku-5-5,p1c,yes,,,0.000104,1,2026-12-20T22:29:45
+S1017,claude-haiku-5-5,p3,no,low,"Inside the circle the layout looks largely the same; the large pile/earthwork area and roads persist, with only minor differences in equipment and shadows, no clearly new roof outline or paved surface.",0.000123,1,2026-12-20T22:29:45
+S1017,claude-opus-5-5,p3,yes,high,"A large new building roof appears on the east side of the road, inside the circle's right edge, where there was bare soil in 2019.",0.008788,1,2026-12-20T22:29:48
+S1018,claude-sonnet-5-5,p1c,no,,,0.002942,1,2026-12-20T22:29:47
+S1018,claude-sonnet-5-5,p3,no,low,"Shipyard in both photos; only ship hulls/blocks and equipment differ, no new building, pavement or construction site clearly appeared.",0.00386,1,2026-12-20T22:29:48
+S1018,claude-haiku-5-5,p1c,yes,,,0.00013,1,2026-12-20T22:29:47
+S1018,claude-haiku-5-5,p3,yes,low,Inside the circle a new pink/salmon roof-like structure and blue framework appear in the after photo where the before photo showed a hull and open yard.,0.000213,1,2026-12-20T22:29:49
+S1018,claude-opus-5-5,p3,no,low,"Active shipyard in both photos; the changes are different ship hulls, blocks and cranes on the same slipway, with no new building outline or new paved area.",0.009088,1,2026-12-20T22:29:50
+S1057,claude-sonnet-5-5,p1c,no,,,0.002642,1,2026-12-20T22:29:49
+S1057,claude-sonnet-5-5,p3,no,high,"The domed building, surrounding roofs, courtyard and paved areas match in both photos; differences are only shadows, tilt and colour, with no new structures or paving inside the circle.",0.00242,1,2026-12-20T22:29:48
+S1057,claude-haiku-5-5,p1c,no,,,9.7e-05,1,2026-12-20T22:29:48
+S1057,claude-haiku-5-5,p3,no,low,"Inside the circle the building outlines and dome structure look the same in both photos; differences appear to be lighting, shadows and vegetation only.",0.000115,1,2026-12-20T22:29:48
+S1057,claude-opus-5-5,p3,no,low,"The dome, surrounding buildings and red-roofed blocks match in both photos; a possible small reddish structure near the stairs on the east side is too unclear to call new construction.",0.008948,1,2026-12-20T22:29:51
+S1058,claude-sonnet-5-5,p1c,no,,,0.002362,1,2026-12-20T22:29:51
+S1058,claude-sonnet-5-5,p3,no,high,"Same buildings, road and park outline in both photos; differences are only shadows, season and viewing angle, with no new roofs or paved areas inside the circle.",0.00234,1,2026-12-20T22:29:50
+S1058,claude-haiku-5-5,p1c,no,,,0.000109,1,2026-12-20T22:29:50
+S1058,claude-haiku-5-5,p3,no,high,Inside the circle the building outlines and the wooded area along the road look the same in both photos; differences appear to be only seasonal foliage and lighting.,0.000116,1,2026-12-20T22:29:49
+S1058,claude-opus-5-5,p3,no,high,"Same buildings, street and wooded park inside the circle; differences are only season, lighting, shadows and parked cars.",0.004448,1,2026-12-20T22:29:50
+S1061,claude-sonnet-5-5,p1c,yes,,,0.003272,1,2026-12-20T22:29:52
+S1061,claude-sonnet-5-5,p3,no,high,"Same building footprints and surfaces in both photos; only colour, shadow and vegetation differ, no new structures or paved areas in the circle.",0.00366,1,2026-12-20T22:29:52
+S1061,claude-haiku-5-5,p1c,unclear,,,0.000114,1,2026-12-20T22:29:51
+S1061,claude-haiku-5-5,p3,no,low,Building footprints and roads inside the circle look the same; differences appear limited to cars and lighting.,0.000153,1,2026-12-20T22:29:51
+S1061,claude-opus-5-5,p3,yes,low,"On the east side of the circle the after photo appears to show a new building with a white roof and a grey roof outline, where the before photo showed paved parking or a lower structure.",0.009328,1,2026-12-20T22:29:54
+S1062,claude-sonnet-5-5,p1c,yes,,,0.002742,1,2026-12-20T22:29:52
+S1062,claude-sonnet-5-5,p3,no,low,"Central platform exists in both photos, only its surface changed to green; paths, buildings and lawns look the same, so no new building or paved area is evident.",0.00398,1,2026-12-20T22:29:54
+S1062,claude-haiku-5-5,p1c,unclear,,,0.000137,1,2026-12-20T22:29:52
+S1062,claude-haiku-5-5,p3,no,low,"Inside the circle the layout of paths, lawns and trees looks essentially the same; the after photo shows a green sports/play court that may have been added or just repainted, but no clearly new building or paved surface appears.",0.000125,1,2026-12-20T22:29:52
+S1062,claude-opus-5-5,p3,no,low,"The park layout, central paved square and surrounding roads look essentially the same; the square was resurfaced or given a green feature, and the grass colour changed, but no clear new building or new paved area appears inside the circle.",0.009568,1,2026-12-20T22:29:56
+S1081,claude-sonnet-5-5,p1c,yes,,,0.004252,1,2026-12-20T22:29:55
+S1081,claude-sonnet-5-5,p3,no,high,"Same buildings and road layout in both photos; only color, shadow and vehicle differences, no new structures or paved areas inside the circle.",0.00353,1,2026-12-20T22:29:54
+S1081,claude-haiku-5-5,p1c,yes,,,0.000112,1,2026-12-20T22:29:53
+S1081,claude-haiku-5-5,p3,no,low,"No clearly new roof outline, paved surface or construction site visible inside the circle; differences look like vehicles or colour/shadow changes.",0.000184,1,2026-12-20T22:29:53
+S1081,claude-opus-5-5,p3,no,low,"Inside the circle, roof outlines and roads look much the same; the differences are roof colours, a likely red tram or vehicle on the street, and slight misalignment.",0.011848,1,2026-12-20T22:29:58
+S1082,claude-sonnet-5-5,p1c,yes,,,0.003982,1,2026-12-20T22:29:56
+S1082,claude-sonnet-5-5,p3,no,low,"Part of the large central building appears demolished, leaving a green/bare lot; no new buildings or paved surfaces visible in the circle.",0.00398,1,2026-12-20T22:29:56
+S1082,claude-haiku-5-5,p1c,unclear,,,0.000103,1,2026-12-20T22:29:55
+S1082,claude-haiku-5-5,p3,no,low,"Road layout and building outlines match; only lighting, vehicles and minor roof colour differences are visible inside the circle.",0.000157,1,2026-12-20T22:29:56
+S1082,claude-opus-5-5,p3,no,low,"The same buildings and road layout appear in both photos; the only clear difference near the centre looks like removal or greening, with no clear new roof outlines or paving inside the circle.",0.011608,1,2026-12-20T22:29:59
+S1101,claude-sonnet-5-5,p1c,yes,,,0.003222,1,2026-12-20T22:29:57
+S1101,claude-sonnet-5-5,p3,yes,low,Dark-roofed buildings appear in the upper part of the circle where image 1 showed dense trees; tilt between photos makes this uncertain.,0.00631,1,2026-12-20T22:29:59
+S1101,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:29:56
+S1101,claude-haiku-5-5,p3,yes,low,"Possible new roof/structure in the upper-central part of the circle in the after photo; main buildings otherwise similar, so uncertain.",0.000208,1,2026-12-20T22:29:57
+S1101,claude-opus-5-5,p3,yes,high,"New dark-roofed houses appear in the northern part of the circle where the 2013 photo shows trees, plus new structures in the eastern gardens.",0.009848,1,2026-12-20T22:30:00
+S1102,claude-sonnet-5-5,p1c,yes,,,0.002152,1,2026-12-20T22:29:59
+S1102,claude-sonnet-5-5,p3,yes,high,"Open grassy plots in the center and lower part of the circle now have new house roofs (e.g. around 95,210; 150,200; 185,180; 200,230) that were not in the 2013 photo.",0.00424,1,2026-12-20T22:29:59
+S1102,claude-haiku-5-5,p1c,yes,,,0.000115,1,2026-12-20T22:29:59
+S1102,claude-haiku-5-5,p3,no,low,"No clearly new roof outline, paved area, or construction site inside the circle; differences look like vegetation and lighting.",0.000164,1,2026-12-20T22:29:59
+S1102,claude-opus-5-5,p3,yes,high,New house roofs appear in the formerly open green garden/field area in the centre-left and centre of the circle.,0.007708,1,2026-12-20T22:30:00
+S1153,claude-sonnet-5-5,p1c,yes,,,0.004552,1,2026-12-20T22:30:03
+S1153,claude-sonnet-5-5,p3,no,high,"Inside the circle, the rows of young trees/orchard in the before photo are now mature green vegetation; no new buildings, paved surfaces or construction sites appeared (new houses at bottom right lie outside the circle).",0.00256,1,2026-12-20T22:30:00
+S1153,claude-haiku-5-5,p1c,no,,,0.000121,1,2026-12-20T22:30:00
+S1153,claude-haiku-5-5,p3,yes,low,"Inside the circle the after photo shows a dense new tree/vineyard-like planting and a cleared strip where the before photo had bare soil with faint rows; a new building or paved surface is not clearly visible, so this is a low-confidence call.",0.00013,1,2026-12-20T22:30:00
+S1153,claude-opus-5-5,p3,yes,low,"A house with a dark roof appears inside the lower part of the circle (about x170, y255) where the before photo shows only orchard rows and a track.",0.010788,1,2026-12-20T22:30:05
+S1154,claude-sonnet-5-5,p1c,yes,,,0.001952,1,2026-12-20T22:30:01
+S1154,claude-sonnet-5-5,p3,yes,high,"The 2025 photo shows new houses inside the circle, including a grey-roofed house at upper centre and a dark-roofed house at centre-right, on land that was open ground or trees in 2019.",0.00244,1,2026-12-20T22:30:01
+S1154,claude-haiku-5-5,p1c,yes,,,0.000159,1,2026-12-20T22:30:02
+S1154,claude-haiku-5-5,p3,yes,low,A new roofed building with a blue-grey roof appears inside the circle in the after photo where the before photo showed only grass and trees.,0.000183,1,2026-12-20T22:30:02
+S1154,claude-opus-5-5,p3,yes,high,New houses appear inside the circle on formerly vacant land: a large dark-roofed house in the upper middle and a long building in the center-right with a lawn and paved yard.,0.004728,1,2026-12-20T22:30:02
+S1173,claude-sonnet-5-5,p1c,yes,,,0.002992,1,2026-12-20T22:30:03
+S1173,claude-sonnet-5-5,p3,yes,low,A new gray rectangular structure appears at lower right inside the circle where only a small paved area/kiosk was before.,0.00481,1,2026-12-20T22:30:04
+S1173,claude-haiku-5-5,p1c,yes,,,0.000117,1,2026-12-20T22:30:03
+S1173,claude-haiku-5-5,p3,no,low,"Same plaza and building layout; differences appear limited to parked cars, lighting and minor building-edge details, with no clearly new structure or paved area.",0.000178,1,2026-12-20T22:30:03
+S1173,claude-opus-5-5,p3,yes,low,"A new rectangular structure or paved area appears in the lower-right of the circle, and the building at the top-center looks like a new or rebuilt block; the angle and shadow differences make this uncertain.",0.014088,1,2026-12-20T22:30:10
+S1174,claude-sonnet-5-5,p1c,yes,,,0.002562,1,2026-12-20T22:30:04
+S1174,claude-sonnet-5-5,p3,yes,low,New larger building/roof outlines appear on the left side of the road (around left-center and lower-left of circle) where before there were yards/small sheds.,0.00455,1,2026-12-20T22:30:05
+S1174,claude-haiku-5-5,p1c,yes,,,0.000113,1,2026-12-20T22:30:04
+S1174,claude-haiku-5-5,p3,no,low,"Both photos show the same residential street layout; no clearly new roof outline, paved surface, or construction site is evident inside the circle, though image quality and small changes are hard to judge.",0.000121,1,2026-12-20T22:30:04
+S1174,claude-opus-5-5,p3,yes,high,"New houses appear west of the road inside the circle: a large red-roofed building around the upper-middle and a light-roofed house on the left, where the before photo shows gardens or smaller structures.",0.008688,1,2026-12-20T22:30:07
+S1181,claude-sonnet-5-5,p1c,no,,,0.002912,1,2026-12-20T22:30:06
+S1181,claude-sonnet-5-5,p3,no,low,"The main house with the orange roof, the neighbouring buildings and the road layout look the same in both photos; the after image is greener from summer foliage, which hides some detail, and no clearly new roof or paved area is visible inside the circle.",0.00258,1,2026-12-20T22:30:06
+S1181,claude-haiku-5-5,p1c,unclear,,,0.000129,1,2026-12-20T22:30:05
+S1181,claude-haiku-5-5,p3,yes,low,"Inside the circle, the after photo shows a new roofed structure near the centre-left and cleared/graded ground where vegetation and an old outbuilding stood before, suggesting new construction.",0.000121,1,2026-12-20T22:30:05
+S1181,claude-opus-5-5,p3,no,low,"Main house, outbuildings and the building at the lower edge look the same; the differences are mostly vegetation growth and season, with no clearly new roof or paving inside the circle.",0.008128,1,2026-12-20T22:30:08
+S1182,claude-sonnet-5-5,p1c,no,,,0.003642,1,2026-12-20T22:30:08
+S1182,claude-sonnet-5-5,p3,no,low,"Buildings, roads and roof outlines inside the circle match between the photos; differences look like season, shadow and tree growth, with no clear new roof outline or paved area.",0.00238,1,2026-12-20T22:30:07
+S1182,claude-haiku-5-5,p1c,unclear,,,0.000117,1,2026-12-20T22:30:07
+S1182,claude-haiku-5-5,p3,no,low,"No new roof outline, paved area or construction site visible inside the circle; differences appear limited to lighting and vegetation.",0.000169,1,2026-12-20T22:30:07
+S1182,claude-opus-5-5,p3,no,low,"Same residential block layout in both photos; differences look like season and vegetation, with no clearly new roof outlines or paving inside the circle.",0.011348,1,2026-12-20T22:30:11
+S1193,claude-sonnet-5-5,p1c,yes,,,0.003322,1,2026-12-20T22:30:09
+S1193,claude-sonnet-5-5,p3,yes,low,"Large roof south of the central lot was replaced by a car park and a smaller dark-roofed building, which looks like new construction/paving; other changes are only cars and rooftop solar.",0.00636,1,2026-12-20T22:30:11
+S1193,claude-haiku-5-5,p1c,unclear,,,0.000157,1,2026-12-20T22:30:09
+S1193,claude-haiku-5-5,p3,no,low,"Same buildings and parking layout; differences look like car positions, lighting and shadows rather than new construction.",0.000168,1,2026-12-20T22:30:09
+S1193,claude-opus-5-5,p3,no,low,"The large glass-roofed building at the bottom was partly demolished and its western part became a car park on the former building footprint; the rest appears re-roofed on the same outline, with no clearly new structure.",0.015228,1,2026-12-20T22:30:15
+S1194,claude-sonnet-5-5,p1c,no,,,0.002322,1,2026-12-20T22:30:10
+S1194,claude-sonnet-5-5,p3,no,high,"The main building keeps the same roof outline, the surrounding trees and parking area look the same, and the tennis courts outside the circle are only resurfaced; no new building, paved area or construction site appears inside the circle.",0.00252,1,2026-12-20T22:30:10
+S1194,claude-haiku-5-5,p1c,yes,,,0.000122,1,2026-12-20T22:30:11
+S1194,claude-haiku-5-5,p3,no,low,"Main building, tennis courts and trees appear the same; only lighting and vegetation tone differ, no new structure or paved area evident.",0.00016,1,2026-12-20T22:30:10
+S1194,claude-opus-5-5,p3,yes,low,"A large white structure, possibly a covered court or tennis dome, now sits east of the tennis court, and small new roofs appear north and east of the main building, at least partly inside the circle.",0.013488,1,2026-12-20T22:30:16
+S1213,claude-sonnet-5-5,p1c,no,,,0.003552,1,2026-12-20T22:30:13
+S1213,claude-sonnet-5-5,p3,no,low,"Buildings and roofs inside the circle appear to be on the same outlines in both photos; differences look like season, shadows and vegetation, with no clear new building or paved area.",0.00239,1,2026-12-20T22:30:12
+S1213,claude-haiku-5-5,p1c,no,,,0.000109,1,2026-12-20T22:30:11
+S1213,claude-haiku-5-5,p3,no,low,"Same houses, roads and plots in both; differences appear to be seasonal/lighting, no new roof outline or paved area inside the circle.",0.00017,1,2026-12-20T22:30:12
+S1213,claude-opus-5-5,p3,no,low,"Roof layout inside the circle looks largely the same; differences seem due to season, vegetation and image offset, though a few centre buildings are ambiguous.",0.012808,1,2026-12-20T22:30:19
+S1214,claude-sonnet-5-5,p1c,no,,,0.002282,1,2026-12-20T22:30:13
+S1214,claude-sonnet-5-5,p3,no,high,"The cemetery inside the circle looks the same in both photos; the only differences are tree foliage and lighting, with no new buildings, paved areas or construction sites.",0.00236,1,2026-12-20T22:30:13
+S1214,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:30:13
+S1214,claude-haiku-5-5,p3,no,low,"Inside the circle the cemetery layout and surrounding buildings look essentially the same; differences appear to be vegetation and lighting only, with no clearly new roof outline or paved surface.",0.000122,1,2026-12-20T22:30:13
+S1214,claude-opus-5-5,p3,no,low,"Cemetery with church and surrounding buildings looks the same; differences come from season and tree cover, and the red roof at top right appears to lie outside the circle.",0.009988,1,2026-12-20T22:30:17
+S1253,claude-sonnet-5-5,p1c,no,,,0.003432,1,2026-12-20T22:30:15
+S1253,claude-sonnet-5-5,p3,no,low,"Main buildings are the same in both photos; the center lot is just cleared/vegetated and the small lower structures seem gone, with no clearly new building or paved area.",0.00399,1,2026-12-20T22:30:16
+S1253,claude-haiku-5-5,p1c,unclear,,,0.000133,1,2026-12-20T22:30:14
+S1253,claude-haiku-5-5,p3,yes,low,"After photo shows a new roofed structure and cleared ground near the centre-right of the circle that were not present in the before photo, though the change is subtle at this resolution.",0.000116,1,2026-12-20T22:30:14
+S1253,claude-opus-5-5,p3,no,low,"Buildings inside the circle appear to keep the same footprints; the central bare or debris area became grass, and differences near the left house and the lower roofs look like shifts or roof changes rather than clear new construction.",0.012668,1,2026-12-20T22:30:20
+S1254,claude-sonnet-5-5,p1c,no,,,0.002952,1,2026-12-20T22:30:17
+S1254,claude-sonnet-5-5,p3,no,low,"Building footprints and road layout inside the circle look the same in both photos; differences appear to be only vegetation, season, shadows and roof colours, with no clear new building or paved area.",0.00241,1,2026-12-20T22:30:17
+S1254,claude-haiku-5-5,p1c,unclear,,,0.000142,1,2026-12-20T22:30:17
+S1254,claude-haiku-5-5,p3,no,low,"Inside the circle the building outlines and road layout look largely the same in both photos; differences appear to be lighting, shadows and vegetation rather than new structures.",0.000117,1,2026-12-20T22:30:16
+S1254,claude-opus-5-5,p3,no,low,"Dense residential block; roofs inside the circle look the same in both photos, apart from a slight shift and seasonal vegetation. No new roof outline, paving or construction site is clearly visible.",0.009868,1,2026-12-20T22:30:21
+S1281,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:30:17
+S1281,claude-sonnet-5-5,p3,no,high,"The circle shows only dense tree canopy in both photos; the differences are seasonal colour and lighting, with no new buildings, paved surfaces or construction inside the circle.",0.0024,1,2026-12-20T22:30:18
+S1281,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:30:17
+S1281,claude-haiku-5-5,p3,no,high,"Inside the circle, both photos show the same wooded area with paths and the same building edges; no new roof, paved surface or construction is visible.",0.000114,1,2026-12-20T22:30:18
+S1281,claude-opus-5-5,p3,no,low,"Wooded area stays the same; the clearing at the left edge was restored as a formal garden with lawns and gravel paths, which is landscaping rather than a new building or paved surface.",0.008508,1,2026-12-20T22:30:21
+S1282,claude-sonnet-5-5,p1c,no,,,0.002512,1,2026-12-20T22:30:19
+S1282,claude-sonnet-5-5,p3,no,high,"Both photos show the same two city blocks with the same roof outlines, the same road and the same car park; differences are only shadows, lighting and a slight tilt, with no new buildings, paving or construction site inside the circle.",0.00253,1,2026-12-20T22:30:19
+S1282,claude-haiku-5-5,p1c,unclear,,,0.000142,1,2026-12-20T22:30:19
+S1282,claude-haiku-5-5,p3,no,low,"Inside the circle the building outlines and street layout look the same in both photos; differences seem to be only car parking and lighting, with no clearly new structure or paved area.",0.000118,1,2026-12-20T22:30:19
+S1282,claude-opus-5-5,p3,no,high,"Same dense urban blocks, courtyards and street layout; differences come only from roof colour, viewing angle, shadows and trees, with no new building outline or paved area inside the circle.",0.007168,1,2026-12-20T22:30:21
+S1333,claude-sonnet-5-5,p1c,no,,,0.003452,1,2026-12-20T22:30:22
+S1333,claude-sonnet-5-5,p3,no,low,"Buildings inside the circle (gray roofs, red roofs, left-side large building) appear on the same outlines in both photos; differences look like vegetation, shadow and color changes, with no clear new roof or paved surface.",0.00255,1,2026-12-20T22:30:22
+S1333,claude-haiku-5-5,p1c,unclear,,,0.00013,1,2026-12-20T22:30:21
+S1333,claude-haiku-5-5,p3,no,low,"Inside the circle the building footprints match; the only apparent difference is a green lawn/sports area near the right edge, which is not a new building or paved surface.",0.000171,1,2026-12-20T22:30:21
+S1333,claude-opus-5-5,p3,no,low,"Building footprints inside the circle look the same; the reddish roof near the bottom edge may have been re-roofed on the existing outline, and the main differences are roof colours and tree growth.",0.012488,1,2026-12-20T22:30:27
+S1334,claude-sonnet-5-5,p1c,no,,,0.004742,1,2026-12-20T22:30:25
+S1334,claude-sonnet-5-5,p3,no,high,"Same buildings, road and courtyard in both photos; differences are only tilt, light and vegetation.",0.00381,1,2026-12-20T22:30:23
+S1334,claude-haiku-5-5,p1c,no,,,9.5e-05,1,2026-12-20T22:30:22
+S1334,claude-haiku-5-5,p3,no,low,"Main building outlines in the circle match; apparent differences are mainly shadows, lighting and vegetation.",0.000165,1,2026-12-20T22:30:22
+S1334,claude-opus-5-5,p3,no,low,"Buildings, roads and courtyards inside the circle look the same; the red roof near the left edge seems to sit on an existing outline, so it is probably a replaced roof.",0.007968,1,2026-12-20T22:30:24
+S1365,claude-sonnet-5-5,p1c,yes,,,0.000992,1,2026-12-20T22:30:23
+S1365,claude-sonnet-5-5,p3,yes,high,"In the after photo a large new building with a solar-panel roof and courtyard appears in the lower-left of the circle, plus a new pool house/structure and landscaped grounds where the before photo showed only trees and open land.",0.0025,1,2026-12-20T22:30:23
+S1365,claude-haiku-5-5,p1c,yes,,,0.000119,1,2026-12-20T22:30:23
+S1365,claude-haiku-5-5,p3,yes,high,"A new large flat-roofed building with solar panels appears inside the circle in the after photo, and the lot on the right has been cleared/paved where grass and vegetation were before.",0.000204,1,2026-12-20T22:30:24
+S1365,claude-opus-5-5,p3,yes,high,"Large new building with solar panels and a new house with a pool appeared inside the circle, on former vegetated plots in the lower-left and centre.",0.004528,1,2026-12-20T22:30:24
+S1366,claude-sonnet-5-5,p1c,unclear,,,0.003162,1,2026-12-20T22:30:27
+S1366,claude-sonnet-5-5,p3,no,low,"Same houses and road layout in both photos; differences look like lighting, tree growth and roof colour, with no clearly new building or paved area inside the circle.",0.00402,1,2026-12-20T22:30:25
+S1366,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:30:24
+S1366,claude-haiku-5-5,p3,no,low,"Both views show the same residential area with similar building outlines; differences appear mainly due to vegetation, lighting and shadows, with no clearly new roof or paved surface inside the circle.",0.000121,1,2026-12-20T22:30:25
+S1366,claude-opus-5-5,p3,no,low,Same residential street and houses in both photos. A possible new roof on the right edge near the circle boundary is not clearly new.,0.012088,1,2026-12-20T22:30:29
+S1369,claude-sonnet-5-5,p1c,yes,,,0.002142,1,2026-12-20T22:30:26
+S1369,claude-sonnet-5-5,p3,yes,high,"A new paved road/loop appears on the east side of the circle over former grass, and a new building shows up near the bottom center.",0.00324,1,2026-12-20T22:30:26
+S1369,claude-haiku-5-5,p1c,no,,,0.00011,1,2026-12-20T22:30:26
+S1369,claude-haiku-5-5,p3,no,low,"Same houses and road layout inside the circle; only vegetation and lighting differences, no clearly new building or paved surface.",0.00017,1,2026-12-20T22:30:26
+S1369,claude-opus-5-5,p3,yes,high,"A new paved road now curves along the east side of the houses near the lake, with a paved area at the upper right, where there was grass and soil before.",0.007428,1,2026-12-20T22:30:29
+S1370,claude-sonnet-5-5,p1c,yes,,,0.003042,1,2026-12-20T22:30:28
+S1370,claude-sonnet-5-5,p3,no,low,"Building layout inside the circle matches; differences look like roof color changes and image shift, no clear new footprint or paved area.",0.00427,1,2026-12-20T22:30:28
+S1370,claude-haiku-5-5,p1c,yes,,,0.00011,1,2026-12-20T22:30:27
+S1370,claude-haiku-5-5,p3,no,low,Same street and building outlines in both photos; apparent differences look like lighting/colour rather than new structures.,0.000163,1,2026-12-20T22:30:27
+S1370,claude-opus-5-5,p3,yes,low,"Near the top of the circle, the red-roofed house appears replaced by a larger dark-roofed building with a different outline; the rest looks largely unchanged.",0.008928,1,2026-12-20T22:30:30
+S1385,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:30:28
+S1385,claude-sonnet-5-5,p3,no,high,"Both photos show uniform textured vegetation/water-like surface with no buildings, paved areas or construction sites appearing inside the circle; only color/tone differs.",0.00237,1,2026-12-20T22:30:28
+S1385,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:30:28
+S1385,claude-haiku-5-5,p3,no,high,"Both circle interiors show uniform vegetation/terrain texture with no new roof outlines, paved surfaces, or construction; differences are only color/lighting.",0.000118,1,2026-12-20T22:30:29
+S1385,claude-opus-5-5,p3,unusable,high,"Both photos show only a uniform dark textured surface, apparently open water, with no land features to compare inside the circle.",0.006108,1,2026-12-20T22:30:30
+S1386,claude-sonnet-5-5,p1c,yes,,,0.002452,1,2026-12-20T22:30:30
+S1386,claude-sonnet-5-5,p3,yes,high,"A new dark-roofed building appears in the lower right of the circle, on a spot that was garden/green plot in 2013.",0.0037,1,2026-12-20T22:30:31
+S1386,claude-haiku-5-5,p1c,no,,,0.000117,1,2026-12-20T22:30:29
+S1386,claude-haiku-5-5,p3,no,low,Building outlines and roads inside the circle look the same in both photos; differences appear to be shadows and vegetation.,0.000173,1,2026-12-20T22:30:30
+S1386,claude-opus-5-5,p3,yes,high,"A new dark-roofed house appears in the lower-right part of the circle (around x=215, y=235), on what was a garden plot in 2013.",0.006888,1,2026-12-20T22:30:31
+S1405,claude-sonnet-5-5,p1c,yes,,,0.003672,1,2026-12-20T22:30:33
+S1405,claude-sonnet-5-5,p3,no,low,"Buildings, road layout and the white-roofed house at bottom are the same in both photos; differences look like tree cover, lighting and viewing angle, with no clear new roof or paved surface inside the circle.",0.0025,1,2026-12-20T22:30:31
+S1405,claude-haiku-5-5,p1c,no,,,0.000106,1,2026-12-20T22:30:31
+S1405,claude-haiku-5-5,p3,no,high,"Inside the circle the building outlines and road layout look the same in both photos; differences appear to be only colour, shadows and vegetation.",0.000113,1,2026-12-20T22:30:31
+S1405,claude-opus-5-5,p3,yes,low,"Dense residential block; some roof outlines (e.g., left-centre near the gray-roofed houses) appear new or extended, but the change is subtle and uncertain.",0.012468,1,2026-12-20T22:30:36
+S1406,claude-sonnet-5-5,p1c,yes,,,0.004022,1,2026-12-20T22:30:34
+S1406,claude-sonnet-5-5,p3,no,high,"Same main warehouse and layout in both photos; only roof tone, shadows and stored items differ, with no new buildings, paving or construction site in the circle.",0.0035,1,2026-12-20T22:30:34
+S1406,claude-haiku-5-5,p1c,unclear,,,0.000154,1,2026-12-20T22:30:33
+S1406,claude-haiku-5-5,p3,no,low,"Main building footprint matches; differences seem limited to lighting, vehicles and minor surface changes at the circle edge.",0.000172,1,2026-12-20T22:30:32
+S1406,claude-opus-5-5,p3,yes,low,"An elongated light-roofed structure and a small building appear inside the circle on the right, east of the main hall, where the before photo shows trees and minor sheds. Image shift makes this uncertain.",0.012008,1,2026-12-20T22:30:37
+S1409,claude-sonnet-5-5,p1c,yes,,,0.002362,1,2026-12-20T22:30:33
+S1409,claude-sonnet-5-5,p3,yes,low,A grey paved area with road markings and cars appears at the top of the circle where image 1 showed a green field; buildings at the bottom are unchanged.,0.00539,1,2026-12-20T22:30:37
+S1409,claude-haiku-5-5,p1c,yes,,,0.000135,1,2026-12-20T22:30:34
+S1409,claude-haiku-5-5,p3,no,high,"Inside the circle the building outlines, river, and surrounding trees look the same in both photos; differences are only lighting and seasonal vegetation.",0.000116,1,2026-12-20T22:30:34
+S1409,claude-opus-5-5,p3,yes,low,"The green field north of the river now looks like a grey paved area with markings and parked cars, possibly a new car park; it may have been artificial turf that was only resurfaced.",0.010368,1,2026-12-20T22:30:37
+S1410,claude-sonnet-5-5,p1c,no,,,0.002392,1,2026-12-20T22:30:36
+S1410,claude-sonnet-5-5,p3,no,high,"The same buildings and roof outlines appear in both photos within the circle; differences are only in lighting, shadows, tree cover and viewing angle, with no new structures or paved surfaces.",0.00244,1,2026-12-20T22:30:35
+S1410,claude-haiku-5-5,p1c,no,,,0.000107,1,2026-12-20T22:30:36
+S1410,claude-haiku-5-5,p3,no,low,Building footprints and roofs inside the circle match before and after; differences appear limited to vegetation and lighting.,0.000156,1,2026-12-20T22:30:36
+S1410,claude-opus-5-5,p3,no,low,"The same set of houses and roofs appears inside the circle in both photos; differences seem limited to lighting, shadows and tree growth.",0.007248,1,2026-12-20T22:30:38
+S1425,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:30:36
+S1425,claude-sonnet-5-5,p3,no,high,"Inside the circle the bank is still bare soil and grass beside the river in both photos; only colour and season differ, with no new buildings, paved surfaces or construction sites.",0.00239,1,2026-12-20T22:30:37
+S1425,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:30:36
+S1425,claude-haiku-5-5,p3,no,high,"Inside the circle the bare soil and water edge look the same in both photos; the only differences are lighting and water tone, with no new structure, road or construction.",0.000116,1,2026-12-20T22:30:37
+S1425,claude-opus-5-5,p3,no,high,"Riverbank grassland and dirt tracks look the same in both photos; only colour and water tone differ, with no new structures or paving.",0.004548,1,2026-12-20T22:30:37
+S1426,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:30:38
+S1426,claude-sonnet-5-5,p3,unusable,low,"Both photos are almost uniformly dark with no discernible features (the after image is nearly black), so no structures or surfaces can be compared inside the circle.",0.00232,1,2026-12-20T22:30:38
+S1426,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:30:37
+S1426,claude-haiku-5-5,p3,no,low,Uniform dark surface in both photos with no visible new structures; the difference appears to be tone/exposure only.,0.00016,1,2026-12-20T22:30:38
+S1426,claude-opus-5-5,p3,unusable,high,"Both images are featureless uniform dark fills (teal before, near-black after) with no visible ground detail, so change cannot be judged.",0.004528,1,2026-12-20T22:30:38
+S1453,claude-sonnet-5-5,p1c,yes,,,0.003302,1,2026-12-20T22:30:40
+S1453,claude-sonnet-5-5,p3,no,low,"Buildings are the same; only roof colors differ (e.g., white roof at upper right replacing darker one on same outline); no clear new structure or paving.",0.00397,1,2026-12-20T22:30:40
+S1453,claude-haiku-5-5,p1c,unclear,,,0.000115,1,2026-12-20T22:30:39
+S1453,claude-haiku-5-5,p3,no,low,No clearly new building or paved area; a light roof near top-center may be new but is ambiguous due to shadows and vegetation in the before image.,0.000179,1,2026-12-20T22:30:39
+S1453,claude-opus-5-5,p3,yes,low,"Possible new or rebuilt houses inside the circle, e.g. a white flat-roofed building upper right and new roof outlines in the lower part, though the image offset makes it uncertain.",0.013428,1,2026-12-20T22:30:44
+S1454,claude-sonnet-5-5,p1c,yes,,,0.001712,1,2026-12-20T22:30:39
+S1454,claude-sonnet-5-5,p3,yes,high,A large new white building appears in the upper-center of the circle in the 2023 photo where only gardens and small structures stood in 2013.,0.00307,1,2026-12-20T22:30:40
+S1454,claude-haiku-5-5,p1c,unclear,,,0.000109,1,2026-12-20T22:30:40
+S1454,claude-haiku-5-5,p3,yes,low,Possible new light-roofed building block near upper-centre of the circle in the after photo where the before photo shows greenery; difference is subtle at this resolution.,0.000175,1,2026-12-20T22:30:41
+S1454,claude-opus-5-5,p3,yes,high,"A new large white-roofed building appears just east of the road in the upper part of the circle, where the before photo shows vegetation and small structures.",0.006548,1,2026-12-20T22:30:41
+S1481,claude-sonnet-5-5,p1c,yes,,,0.003362,1,2026-12-20T22:30:42
+S1481,claude-sonnet-5-5,p3,,,,0.00521,0,2026-12-20T22:30:44
+S1481,claude-haiku-5-5,p1c,yes,,,0.000146,1,2026-12-20T22:30:41
+S1481,claude-haiku-5-5,p3,yes,low,"After photo shows a new paved/parking area and a building wing at the upper-right of the circle that are not clearly present in the before photo; the layout changed noticeably, though the comparison is uncertain.",0.000122,1,2026-12-20T22:30:41
+S1481,claude-opus-5-5,p3,yes,low,"The ruined building in the upper part of the circle is gone, and a paved car park with parked cars now covers that area and the bare ground next to it; the rest of the buildings keep the same outlines.",0.015128,1,2026-12-20T22:30:47
+S1482,claude-sonnet-5-5,p1c,no,,,0.002712,1,2026-12-20T22:30:43
+S1482,claude-sonnet-5-5,p3,no,high,"Main building, yard and road are the same in both photos; the only differences are vehicles, vegetation and cleared debris at the left, so nothing new was built.",0.00396,1,2026-12-20T22:30:44
+S1482,claude-haiku-5-5,p1c,unclear,,,0.000158,1,2026-12-20T22:30:43
+S1482,claude-haiku-5-5,p3,yes,low,"A new white-roofed structure and additional cleared paved area appear inside the circle in the after photo, though the change is partly ambiguous.",0.000178,1,2026-12-20T22:30:43
+S1482,claude-opus-5-5,p3,no,low,"The main building, the yard and the surrounding buildings appear on the same outlines in both photos. Differences are vehicles, stored materials and vegetation, with no clear new roof or paving inside the circle.",0.007828,1,2026-12-20T22:30:45
+S1541,claude-sonnet-5-5,p1c,unclear,,,0.003822,1,2026-12-20T22:30:47
+S1541,claude-sonnet-5-5,p3,no,low,"Main buildings (red roof house, cluster at right) and road are present in both photos; differences look like season/vegetation, no clearly new structure inside the circle.",0.00332,1,2026-12-20T22:30:45
+S1541,claude-haiku-5-5,p1c,unclear,,,0.000138,1,2026-12-20T22:30:44
+S1541,claude-haiku-5-5,p3,no,low,Inside the circle the building layout and roofs look the same; differences appear to be vegetation and lighting only.,0.000173,1,2026-12-20T22:30:45
+S1541,claude-opus-5-5,p3,no,low,"The same roofs appear in both photos (red-roofed house in the centre, cluster to the east, buildings to the south); the differences look like seasonal foliage and lighting, but some roof outlines are ambiguous.",0.010048,1,2026-12-20T22:30:48
+S1542,claude-sonnet-5-5,p1c,no,,,0.003542,1,2026-12-20T22:30:47
+S1542,claude-sonnet-5-5,p3,no,low,"Houses, road and bare sandy patch exist in both photos; differences are vegetation growth and season, no clear new building or paved surface in the circle.",0.00413,1,2026-12-20T22:30:47
+S1542,claude-haiku-5-5,p1c,yes,,,0.000137,1,2026-12-20T22:30:47
+S1542,claude-haiku-5-5,p3,yes,low,"Inside the circle, the after photo shows a cleared bare-earth area with a new light-coloured patch where vegetation/soil previously was, plus a new track; this looks like a possible construction/earthworks site, though the change is ambiguous.",0.00013,1,2026-12-20T22:30:46
+S1542,claude-opus-5-5,p3,no,low,"The road, the houses at the top left and the bare patch on the right all appear in both photos; the differences look like season and vegetation, though the road may have been resurfaced.",0.011188,1,2026-12-20T22:30:51
+S1545,claude-sonnet-5-5,p1c,yes,,,0.003862,1,2026-12-20T22:30:49
+S1545,claude-sonnet-5-5,p3,no,low,"Buildings and roads inside the circle match between photos; differences appear to be vegetation/season and view angle, with no clearly new structure.",0.0037,1,2026-12-20T22:30:50
+S1545,claude-haiku-5-5,p1c,unclear,,,0.000114,1,2026-12-20T22:30:48
+S1545,claude-haiku-5-5,p3,no,low,Village layout and roof outlines look the same; differences appear to be vegetation and lighting rather than new structures.,0.000183,1,2026-12-20T22:30:49
+S1545,claude-opus-5-5,p3,yes,low,"A red-roofed building appears to be new near the centre-south of the circle (about x150, y190), where the before photo shows a yard with small structures and vehicles.",0.009748,1,2026-12-20T22:30:52
+S1546,claude-sonnet-5-5,p1c,no,,,0.004692,1,2026-12-20T22:30:51
+S1546,claude-sonnet-5-5,p3,no,low,"Same buildings and road layout in both photos; differences are vegetation, roof colour and vehicles, with no clearly new structure or paved area inside the circle.",0.00384,1,2026-12-20T22:30:50
+S1546,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:30:49
+S1546,claude-haiku-5-5,p3,yes,low,"The after photo shows a new roofed structure or wing near the centre-left of the circle (a red-roofed block and extended roof area) that is not clearly present in the before photo, though the change is subtle.",0.000122,1,2026-12-20T22:30:52
+S1546,claude-opus-5-5,p3,no,low,"The main long building, warehouses and buildings at the bottom match in both photos; small possible additions near the right side are unclear and may be stored materials.",0.010188,1,2026-12-20T22:30:54
+S1561,claude-sonnet-5-5,p1c,yes,,,0.001942,1,2026-12-20T22:30:51
+S1561,claude-sonnet-5-5,p3,yes,high,A new roundabout and paved junction with crosswalks and a new road branch appear where the 2019 photo showed an unpaved Y-junction and bare ground; an additional paved/landscaped area appears near the building at top-left.,0.00254,1,2026-12-20T22:30:52
+S1561,claude-haiku-5-5,p1c,yes,,,0.000139,1,2026-12-20T22:30:52
+S1561,claude-haiku-5-5,p3,yes,high,"Inside the circle, the before photo shows bare soil/grass where the after photo shows a new paved area and a cleared, graded lot with a new road/plaza layout near the intersection.",0.00012,1,2026-12-20T22:30:51
+S1561,claude-opus-5-5,p3,yes,low,"The simple junction inside the circle was rebuilt as a roundabout, with new paved lanes and splitter islands. This looks like new road surface, but it could be read as a rework of the existing road.",0.007628,1,2026-12-20T22:30:54
+S1562,claude-sonnet-5-5,p1c,yes,,,0.003022,1,2026-12-20T22:30:53
+S1562,claude-sonnet-5-5,p3,yes,high,A new large building with a long shadow appears in the lower part of the circle where there was only bare ground/vegetation in 2019.,0.00334,1,2026-12-20T22:30:53
+S1562,claude-haiku-5-5,p1c,yes,,,0.000109,1,2026-12-20T22:30:53
+S1562,claude-haiku-5-5,p3,yes,low,"A new dark-roofed building footprint appears in the lower-centre of the circle in the after photo, where the before photo showed open ground.",0.000167,1,2026-12-20T22:30:53
+S1562,claude-opus-5-5,p3,yes,high,"A tall new building now stands in the lower part of the circle where the before photo showed only a low structure or foundation, and the surrounding ground is cleared bare earth typical of a construction site.",0.008668,1,2026-12-20T22:30:56
+S1573,claude-sonnet-5-5,p1c,yes,,,0.001712,1,2026-12-20T22:30:54
+S1573,claude-sonnet-5-5,p3,yes,high,Open grass/dirt area in the upper part of the circle became a paved car park with parked cars in the after photo.,0.0029,1,2026-12-20T22:30:55
+S1573,claude-haiku-5-5,p1c,yes,,,0.000112,1,2026-12-20T22:30:54
+S1573,claude-haiku-5-5,p3,yes,low,Open grassy area in upper circle in before photo appears paved as a car park with parked vehicles in after photo; tree canopy below looks unchanged.,0.000193,1,2026-12-20T22:30:55
+S1573,claude-opus-5-5,p3,yes,high,The bare soil/grass field in the upper-left part of the circle is now a paved car park full of parked cars.,0.006128,1,2026-12-20T22:30:56
+S1574,claude-sonnet-5-5,p1c,no,,,0.002952,1,2026-12-20T22:30:57
+S1574,claude-sonnet-5-5,p3,no,high,"The courtyard building complex has the same footprint in both photos; differences are only lighting, shadows, roof colour and viewing angle, with no new building, paved area or construction site.",0.0024,1,2026-12-20T22:30:56
+S1574,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:30:55
+S1574,claude-haiku-5-5,p3,no,low,"Building outlines inside the circle match; only lighting, shadows and street vehicles differ.",0.000156,1,2026-12-20T22:30:56
+S1574,claude-opus-5-5,p3,no,low,"The same courtyard building complex appears in both photos; the grey roofs were replaced with orange tiles on the same outlines, and no clear new footprint or paving is visible inside the circle.",0.007548,1,2026-12-20T22:30:57
+S1689,claude-sonnet-5-5,p1c,no,,,0.002752,1,2026-12-20T22:30:57
+S1689,claude-sonnet-5-5,p3,no,high,"The house with the green roof is present in both photos on the same footprint; no new buildings, paved surfaces or construction sites appear in the circle, only vegetation and season differences.",0.00239,1,2026-12-20T22:30:57
+S1689,claude-haiku-5-5,p1c,no,,,0.000122,1,2026-12-20T22:30:58
+S1689,claude-haiku-5-5,p3,no,low,"Same building outline in both photos; differences inside the circle look like vegetation and lighting, with no new structure, paved surface or construction site.",0.000175,1,2026-12-20T22:30:57
+S1689,claude-opus-5-5,p3,no,high,"The same house and fenced plot appear in both photos, and the dirt tracks are unchanged; the only differences are season and vegetation.",0.005968,1,2026-12-20T22:30:58
+S1690,claude-sonnet-5-5,p1c,no,,,0.003162,1,2026-12-20T22:30:59
+S1690,claude-sonnet-5-5,p3,no,low,"Same buildings, pool and open central plot in both photos; no clearly new roof outline or paved area inside the circle.",0.00403,1,2026-12-20T22:30:59
+S1690,claude-haiku-5-5,p1c,unclear,,,0.000131,1,2026-12-20T22:30:58
+S1690,claude-haiku-5-5,p3,no,low,Inside the circle the building outlines and yards look the same; a possible new small blue-roofed structure near the bottom-center is ambiguous.,0.000196,1,2026-12-20T22:30:59
+S1690,claude-opus-5-5,p3,yes,low,"A bright new-looking structure appears on the east side near the center-right, and some roof outlines in the south-west seem changed, but alignment differences make this uncertain.",0.011408,1,2026-12-20T22:31:02
+S1729,claude-sonnet-5-5,p1c,no,,,0.003302,1,2026-12-20T22:31:00
+S1729,claude-sonnet-5-5,p3,no,low,"The houses, the central garden plots and the mown strip look the same in both photos; the differences appear to be only shadows, vegetation and image tilt, with no clear new roof or paved surface.",0.00244,1,2026-12-20T22:30:59
+S1729,claude-haiku-5-5,p1c,unclear,,,0.000112,1,2026-12-20T22:30:59
+S1729,claude-haiku-5-5,p3,no,low,Building outlines and open field band look the same; only vegetation and lighting differences visible inside the circle.,0.000175,1,2026-12-20T22:31:00
+S1729,claude-opus-5-5,p3,yes,low,"A small red-roofed structure near the west edge (around x90, y165) appears where the before photo shows vegetation, but misalignment makes this uncertain.",0.011728,1,2026-12-20T22:31:04
+S1730,claude-sonnet-5-5,p1c,yes,,,0.000992,1,2026-12-20T22:30:59
+S1730,claude-sonnet-5-5,p3,yes,high,New large buildings (orange and dark roofs) appear in the upper and lower parts of the circle where there were gardens/small structures before.,0.00419,1,2026-12-20T22:31:02
+S1730,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:31:00
+S1730,claude-haiku-5-5,p3,yes,low,Possible new roofed structure in the upper-central part of the circle where the before photo showed vegetation; change is subtle and could be partly seasonal.,0.000183,1,2026-12-20T22:31:01
+S1730,claude-opus-5-5,p3,yes,high,"Several new or enlarged house roofs north and south of the road, plus new greenhouse-like structures in the northern gardens inside the circle.",0.009928,1,2026-12-20T22:31:04
+S1741,claude-sonnet-5-5,p1c,yes,,,0.002102,1,2026-12-20T22:31:01
+S1741,claude-sonnet-5-5,p3,yes,low,A new flat-roofed building with solar panels appears in the lower part of the circle where the before photo showed open or low-density ground; the match is uncertain because of tilt and different lighting.,0.00402,1,2026-12-20T22:31:03
+S1741,claude-haiku-5-5,p1c,yes,,,0.000123,1,2026-12-20T22:31:01
+S1741,claude-haiku-5-5,p3,yes,low,Possible new flat-roofed structure in the lower-center of the circle where the before image showed yard/vegetation; otherwise similar residential layout.,0.000181,1,2026-12-20T22:31:02
+S1741,claude-opus-5-5,p3,yes,low,A large flat-roofed building with solar panels appears in the lower-center of the circle where the 2013 photo shows trees and small structures.,0.009288,1,2026-12-20T22:31:05
+S1742,claude-sonnet-5-5,p1c,yes,,,0.003542,1,2026-12-20T22:31:04
+S1742,claude-sonnet-5-5,p3,no,low,"Dense residential block with the same roof layout in both photos; differences look like tree growth, colour and light, with no clear new building or paved area inside the circle.",0.00233,1,2026-12-20T22:31:04
+S1742,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:31:03
+S1742,claude-haiku-5-5,p3,no,low,"Inside the circle, the rooftops and street layout look essentially the same in both photos; differences appear to be lighting, vegetation and vehicles rather than new structures.",0.000119,1,2026-12-20T22:31:03
+S1742,claude-opus-5-5,p3,yes,low,"Dense residential blocks; some backyard plots appear to have new or extended roof outlines, but the change is subtle and hard to confirm.",0.009148,1,2026-12-20T22:31:07
+S1749,claude-sonnet-5-5,p1c,yes,,,0.003962,1,2026-12-20T22:31:06
+S1749,claude-sonnet-5-5,p3,no,high,"The buildings, roofs, roads and open areas inside the circle match between the two photos; differences are only in lighting, shadows, tree cover and a slight viewing-angle shift, with no new building or paved surface.",0.00252,1,2026-12-20T22:31:05
+S1749,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:31:04
+S1749,claude-haiku-5-5,p3,no,low,"Inside the circle the building outlines look largely the same in both photos; differences appear to be shadows, lighting and vegetation rather than new structures or paved surfaces.",0.000119,1,2026-12-20T22:31:04
+S1749,claude-opus-5-5,p3,no,low,"Central building roof looks different (white before, dark and brown after) but seems to keep the same outline; offset and viewing angle make it hard to tell.",0.011108,1,2026-12-20T22:31:08
+S1750,claude-sonnet-5-5,p1c,no,,,0.001952,1,2026-12-20T22:31:06
+S1750,claude-sonnet-5-5,p3,no,high,"Same dense urban block with matching roof outlines in both photos; differences are only viewing angle, shadows and tree cover, with no new buildings, paved areas or construction sites.",0.00241,1,2026-12-20T22:31:05
+S1750,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:31:05
+S1750,claude-haiku-5-5,p3,no,low,"Inside the circle the building outlines and street layout look the same in both photos; differences appear to be only lighting, shadows and vegetation.",0.000114,1,2026-12-20T22:31:05
+S1750,claude-opus-5-5,p3,no,low,"Same dense urban block with matching roof outlines (red roof, rows of buildings along street); differences appear due to season, shadows and slight view shift, no clear new structure.",0.004788,1,2026-12-20T22:31:06
+S1781,claude-sonnet-5-5,p1c,yes,,,0.003042,1,2026-12-20T22:31:07
+S1781,claude-sonnet-5-5,p3,no,high,"Same buildings and parking lots in both photos; only vegetation growth and lighting differ, with no new structures or paved surfaces inside the circle.",0.00338,1,2026-12-20T22:31:07
+S1781,claude-haiku-5-5,p1c,no,,,0.00011,1,2026-12-20T22:31:07
+S1781,claude-haiku-5-5,p3,no,low,"Inside the circle the building outlines look the same in both photos; differences are mainly car parking density and shadows, with no clearly new roof or paved surface.",0.000116,1,2026-12-20T22:31:07
+S1781,claude-opus-5-5,p3,no,high,"Same residential blocks and car park in both photos; differences are roof colour, vegetation, lighting and parked cars only.",0.006068,1,2026-12-20T22:31:08
+S1782,claude-sonnet-5-5,p1c,yes,,,0.003882,1,2026-12-20T22:31:09
+S1782,claude-sonnet-5-5,p3,no,low,"Buildings, roads and vegetation inside the circle look essentially the same in both photos; differences are due to color, lighting and viewing angle, with no clearly new roof outline, paved area or construction site.",0.00249,1,2026-12-20T22:31:09
+S1782,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:31:07
+S1782,claude-haiku-5-5,p3,no,low,"No clearly new roof outline, paved surface or construction site inside the circle; differences appear to be vegetation, lighting and vehicles.",0.000174,1,2026-12-20T22:31:08
+S1782,claude-opus-5-5,p3,no,low,"Roof colours differ in several spots, but the building outlines look largely the same; no clear new footprint, paving or construction site inside the circle.",0.010148,1,2026-12-20T22:31:11
+S1813,claude-sonnet-5-5,p1c,yes,,,0.002942,1,2026-12-20T22:31:10
+S1813,claude-sonnet-5-5,p3,no,low,"Street layout and building footprints look largely the same; only a small white structure near center-left is ambiguous, otherwise differences are roof tone/vegetation.",0.00545,1,2026-12-20T22:31:11
+S1813,claude-haiku-5-5,p1c,yes,,,5e-05,1,2026-12-20T22:31:09
+S1813,claude-haiku-5-5,p3,no,low,"Layout of houses, road and yards inside the circle looks the same; differences appear to be lighting and vegetation only.",0.000157,1,2026-12-20T22:31:10
+S1813,claude-opus-5-5,p3,yes,low,"Dense residential block; a few roof outlines inside the circle (e.g., right of the street near the top and among the backyard lots west of the street) appear new or extended, though these are subtle across the 9-year gap.",0.011508,1,2026-12-20T22:31:14
+S1814,claude-sonnet-5-5,p1c,yes,,,0.000992,1,2026-12-20T22:31:09
+S1814,claude-sonnet-5-5,p3,yes,high,"A large new white barrel-roofed hall (sports/air-supported structure) now stands in the area that was open ground in the 2014 photo, inside the circle.",0.00232,1,2026-12-20T22:31:11
+S1814,claude-haiku-5-5,p1c,yes,,,0.000102,1,2026-12-20T22:31:10
+S1814,claude-haiku-5-5,p3,yes,high,A large new curved-roof building and a new rectangular structure appear inside the circle where the court and grass were in the before photo.,0.000167,1,2026-12-20T22:31:11
+S1814,claude-opus-5-5,p3,yes,high,A large new white-roofed hall now covers the former open sports field and dirt area on the right side of the circle.,0.004308,1,2026-12-20T22:31:11
+S1833,claude-sonnet-5-5,p1c,no,,,0.002742,1,2026-12-20T22:31:12
+S1833,claude-sonnet-5-5,p3,no,high,"Buildings, road, and the blue-roofed pavilion area look the same in both photos; differences are only lighting, shadows, tree cover and parked cars.",0.00235,1,2026-12-20T22:31:11
+S1833,claude-haiku-5-5,p1c,no,,,0.000103,1,2026-12-20T22:31:12
+S1833,claude-haiku-5-5,p3,no,high,"Inside the circle the layout of buildings, the tennis courts and the paths looks the same in both photos; differences are only in lighting, shadows and vegetation.",0.000118,1,2026-12-20T22:31:11
+S1833,claude-opus-5-5,p3,no,high,"Same houses, road, plaza and blue court structures in both photos; differences are only season, lighting and tree growth.",0.006128,1,2026-12-20T22:31:13
+S1834,claude-sonnet-5-5,p1c,yes,,,0.003842,1,2026-12-20T22:31:14
+S1834,claude-sonnet-5-5,p3,no,high,"Same woodland and the same buildings along the road; no new roofs, paving or construction site inside the circle, only viewing-angle shift.",0.00381,1,2026-12-20T22:31:14
+S1834,claude-haiku-5-5,p1c,yes,,,0.000127,1,2026-12-20T22:31:13
+S1834,claude-haiku-5-5,p3,yes,low,The after photo shows a new paved/cleared area and possibly a new building structure at the lower-left edge of the circle where the before photo had vegetation and no structure.,0.000116,1,2026-12-20T22:31:12
+S1834,claude-opus-5-5,p3,yes,low,"Small new roofed structures seem to appear south of the road, around the lower-right part of the circle, where the before photo shows grass and trees; the houses at the top look unchanged.",0.012548,1,2026-12-20T22:31:18
+S1861,claude-sonnet-5-5,p1c,no,,,0.003572,1,2026-12-20T22:31:15
+S1861,claude-sonnet-5-5,p3,no,high,"Buildings, road and park greenery inside the circle look the same in both photos; differences are only shadows, season and viewing angle, with no new building, paved area or construction site.",0.00238,1,2026-12-20T22:31:13
+S1861,claude-haiku-5-5,p1c,no,,,0.000106,1,2026-12-20T22:31:14
+S1861,claude-haiku-5-5,p3,no,low,"Inside the circle the building outlines and street layout look the same in both photos; differences appear to be vegetation, shadows and parked vehicles rather than new structures or paved surfaces.",0.000121,1,2026-12-20T22:31:14
+S1861,claude-opus-5-5,p3,no,high,"Same buildings, park and road layout in both photos; differences come from season, lighting and viewing angle.",0.006148,1,2026-12-20T22:31:15
+S1862,claude-sonnet-5-5,p1c,yes,,,0.002662,1,2026-12-20T22:31:16
+S1862,claude-sonnet-5-5,p3,yes,low,"A green/dark rectangular patch on the right of the circle in 2013 appears as a gray paved area with markings (car park/road) in 2024; likely new paving, but shadows make it uncertain.",0.00483,1,2026-12-20T22:31:18
+S1862,claude-haiku-5-5,p1c,yes,,,0.000142,1,2026-12-20T22:31:15
+S1862,claude-haiku-5-5,p3,no,low,"Only seasonal tree/shadow differences are visible inside the circle; no new roof, paved surface, or construction site is evident.",0.000178,1,2026-12-20T22:31:15
+S1862,claude-opus-5-5,p3,yes,low,"A new paved court or paved area appears at the top centre of the circle where the before photo shows bare soil and grass; the green rectangle near the river now looks paved, though that may only be resurfacing.",0.009368,1,2026-12-20T22:31:18
+S1921,claude-sonnet-5-5,p1c,no,,,0.002072,1,2026-12-20T22:31:17
+S1921,claude-sonnet-5-5,p3,unusable,high,"Before photo is mostly open water while the after photo shows a grass field, so the two images do not show the same place.",0.00291,1,2026-12-20T22:31:17
+S1921,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:31:16
+S1921,claude-haiku-5-5,p3,no,low,"Before image is water with a shoreline at the edge; after image is green vegetation/field. No clear new building, road, or construction inside the circle; differences look like colour/texture or shoreline-vs-land change rather than new built structures.",0.000129,1,2026-12-20T22:31:17
+S1921,claude-opus-5-5,p3,unusable,high,"The before photo shows open water inside the circle, while the after photo shows a grass field, so the circle is mostly water in one image and the photos do not appear to show the same place.",0.005848,1,2026-12-20T22:31:17
+S1922,claude-sonnet-5-5,p1c,no,,,0.001742,1,2026-12-20T22:31:17
+S1922,claude-sonnet-5-5,p3,unusable,high,"Before photo shows open water while after photo shows vegetated land, so the circle is mostly water in one image and the photos do not match.",0.0034,1,2026-12-20T22:31:18
+S1922,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:31:17
+S1922,claude-haiku-5-5,p3,no,low,"Before image shows water-like texture; after shows green vegetation/ground with no clear new roof, road, or construction inside the circle.",0.000113,1,2026-12-20T22:31:18
+S1922,claude-opus-5-5,p3,unusable,low,"Before photo shows only water inside the circle while the after photo shows grass/vegetation, so the photos may not match; no buildings, roads or construction are visible in either.",0.010568,1,2026-12-20T22:31:22
+S1965,claude-sonnet-5-5,p1c,yes,,,0.003012,1,2026-12-20T22:31:20
+S1965,claude-sonnet-5-5,p3,no,low,"Dense residential block with the same street layout and building outlines in both photos; differences look like roof colour, shadows and view angle, with no clearly new building or paved area inside the circle.",0.00241,1,2026-12-20T22:31:19
+S1965,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:31:18
+S1965,claude-haiku-5-5,p3,no,low,"Both images show the same dense residential block with similar roof outlines; differences appear to be lighting, shadows and vegetation rather than new structures or paved surfaces.",0.000118,1,2026-12-20T22:31:22
+S1965,claude-opus-5-5,p3,no,low,"Dense residential block. Roof colours differ in places but no clearly new building outlines, paving or construction sites inside the circle.",0.006608,1,2026-12-20T22:31:20
+S1966,claude-sonnet-5-5,p1c,yes,,,0.003212,1,2026-12-20T22:31:21
+S1966,claude-sonnet-5-5,p3,no,high,"Same buildings and layout in both photos; differences are only viewing angle and shadows, with no new structures or paved areas inside the circle.",0.00351,1,2026-12-20T22:31:20
+S1966,claude-haiku-5-5,p1c,no,,,0.000105,1,2026-12-20T22:31:19
+S1966,claude-haiku-5-5,p3,no,low,Building footprints and roofs inside the circle look the same; only minor shading/colour differences near the upper-right wing.,0.000171,1,2026-12-20T22:31:20
+S1966,claude-opus-5-5,p3,no,low,"The building near the centre-right appears to have a remodelled flat or terraced roof, but on roughly the same footprint; the other differences look like winter shadows and lighting.",0.011188,1,2026-12-20T22:31:24
+S1985,claude-sonnet-5-5,p1c,yes,,,0.002452,1,2026-12-20T22:31:22
+S1985,claude-sonnet-5-5,p3,no,low,"Central warehouse exists in both photos; roof colors changed (red/gray patches) but the footprint looks the same, with no clear new building or paved area.",0.0036,1,2026-12-20T22:31:23
+S1985,claude-haiku-5-5,p1c,yes,,,0.000127,1,2026-12-20T22:31:21
+S1985,claude-haiku-5-5,p3,no,low,Building outlines inside the circle look the same; differences seem to be roof colour/lighting rather than new structures.,0.000177,1,2026-12-20T22:31:22
+S1985,claude-opus-5-5,p3,no,low,The central warehouse roof looks re-clad with red and grey panels on about the same outline; no clearly new building footprint or paving inside the circle.,0.010348,1,2026-12-20T22:31:25
+S1986,claude-sonnet-5-5,p1c,no,,,0.002292,1,2026-12-20T22:31:24
+S1986,claude-sonnet-5-5,p3,no,high,"Same buildings, streets and courtyards appear in both photos; only tree canopy, shadows and parked cars differ, with no new roof outlines or paved areas inside the circle.",0.00242,1,2026-12-20T22:31:23
+S1986,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:31:23
+S1986,claude-haiku-5-5,p3,no,low,"Inside the circle the building outlines and street layout look the same in both photos; differences appear to be lighting, shadows and vehicles rather than new structures.",0.000116,1,2026-12-20T22:31:23
+S1986,claude-opus-5-5,p3,no,low,"Building footprints inside the circle look the same in both photos; the differences appear to come from viewing angle, lighting and vegetation.",0.006768,1,2026-12-20T22:31:25
+S2133,claude-sonnet-5-5,p1c,no,,,0.002662,1,2026-12-20T22:31:24
+S2133,claude-sonnet-5-5,p3,no,high,"The central open/vacant lot and surrounding houses look the same in both photos; differences are only in light, shadows and season, with no new roofs, paved areas or construction sites inside the circle.",0.00244,1,2026-12-20T22:31:24
+S2133,claude-haiku-5-5,p1c,unclear,,,0.000136,1,2026-12-20T22:31:24
+S2133,claude-haiku-5-5,p3,no,low,No clearly new roof outline or paved surface inside the circle; differences in the open lot look like vegetation/lighting changes.,0.000189,1,2026-12-20T22:31:25
+S2133,claude-opus-5-5,p3,no,low,"The open lot and the buildings along the roads look the same; differences seem to come from season, sun angle and shadows, with no clear new roof outline inside the circle.",0.008748,1,2026-12-20T22:31:27
+S2134,claude-sonnet-5-5,p1c,no,,,0.002722,1,2026-12-20T22:31:27
+S2134,claude-sonnet-5-5,p3,no,high,"Park with pond/pitch and circular plaza looks the same in both photos; only color, light and tree/shadow differences, no new buildings or paved areas inside the circle.",0.00239,1,2026-12-20T22:31:26
+S2134,claude-haiku-5-5,p1c,no,,,9.6e-05,1,2026-12-20T22:31:25
+S2134,claude-haiku-5-5,p3,no,high,"Inside the circle the park layout, paths and lawn are the same in both photos; only seasonal/lighting differences and vegetation changes are visible, no new buildings or paved surfaces.",0.000122,1,2026-12-20T22:31:25
+S2134,claude-opus-5-5,p3,no,high,"Same park layout with the sports field, paths and circular plaza; differences are only colour, lighting and vegetation, with no new buildings or paving.",0.005988,1,2026-12-20T22:31:27
+S2221,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:31:26
+S2221,claude-sonnet-5-5,p3,unusable,high,"The circle is almost entirely open water in both photos (only a sliver of beach at the edge of the after image), so no built change can be judged.",0.00226,1,2026-12-20T22:31:26
+S2221,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:31:26
+S2221,claude-haiku-5-5,p3,unusable,high,"Before image is a uniform texture with no recognizable features, and the after image shows a coastline/water scene; the two photos do not match the same place.",0.000162,1,2026-12-20T22:31:27
+S2221,claude-opus-5-5,p3,unusable,high,"Circle is entirely water in both photos (open sea before, shallow coastal water after); nothing to judge.",0.004368,1,2026-12-20T22:31:27
+S2222,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:31:27
+S2222,claude-sonnet-5-5,p3,no,high,"Both photos show uniform textured vegetation (grass/forest canopy) inside the circle with no new buildings, paved surfaces, or construction; differences are only colour and texture.",0.00242,1,2026-12-20T22:31:27
+S2222,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:31:27
+S2222,claude-haiku-5-5,p3,no,high,"Both photos show uniform dark green/teal textured surface inside the circle with no new roof outline, paved area, or construction site; differences appear to be only colour/lighting.",0.00012,1,2026-12-20T22:31:27
+S2222,claude-opus-5-5,p3,no,low,"Both photos show a uniform, featureless surface (likely dense tree canopy, possibly water) with no new buildings, roads or construction inside the circle.",0.009288,1,2026-12-20T22:31:31
+S2237,claude-sonnet-5-5,p1c,yes,,,0.002902,1,2026-12-20T22:31:30
+S2237,claude-sonnet-5-5,p3,no,low,"Same buildings and paved areas in both photos; differences look like tilt, shadow and season rather than new construction.",0.00393,1,2026-12-20T22:31:29
+S2237,claude-haiku-5-5,p1c,unclear,,,0.000125,1,2026-12-20T22:31:29
+S2237,claude-haiku-5-5,p3,no,low,"Inside the circle the building outlines and roofs appear the same in both photos; differences seem to be lighting, shadows and vegetation rather than new structures.",0.000117,1,2026-12-20T22:31:28
+S2237,claude-opus-5-5,p3,no,low,"Same buildings and lots inside the circle; differences look like lighting, shadows, vegetation and roof surfaces, though the dark area at the top center is ambiguous.",0.013148,1,2026-12-20T22:31:33
+S2238,claude-sonnet-5-5,p1c,no,,,0.001672,1,2026-12-20T22:31:29
+S2238,claude-sonnet-5-5,p3,no,high,"Same dense urban block of tiled roofs and streets in both photos; differences are only lighting, shadows and viewing angle, with no new buildings or paved surfaces inside the circle.",0.00244,1,2026-12-20T22:31:28
+S2238,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:31:28
+S2238,claude-haiku-5-5,p3,no,low,"Inside the circle the building outlines and street layout look the same in both photos; differences appear limited to lighting, shadows and a few parked vehicles.",0.000116,1,2026-12-20T22:31:29
+S2238,claude-opus-5-5,p3,no,high,"Dense historic city blocks with the same roof outlines and streets in both photos; only lighting, shadows and parked cars differ.",0.004528,1,2026-12-20T22:31:30
+S2241,claude-sonnet-5-5,p1c,yes,,,0.003372,1,2026-12-20T22:31:32
+S2241,claude-sonnet-5-5,p3,yes,low,A new small round roofed structure appears on formerly bare ground near the bottom of the circle; the left building has only a new roof.,0.00496,1,2026-12-20T22:31:33
+S2241,claude-haiku-5-5,p1c,no,,,0.000114,1,2026-12-20T22:31:30
+S2241,claude-haiku-5-5,p3,no,high,"Inside the circle the road/rail corridor, embankment and surrounding structures look the same in both photos; differences are only lighting, vehicles and minor shading.",0.000118,1,2026-12-20T22:31:30
+S2241,claude-opus-5-5,p3,no,low,"Railway, embankments and buildings inside the circle look the same; a small round object near the lower centre may be new, but it is too unclear to count as a new building.",0.010168,1,2026-12-20T22:31:33
+S2242,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:31:31
+S2242,claude-sonnet-5-5,p3,unusable,high,"Both photos show open water (sea surface with ripples) filling the whole circle, so no built change can be judged.",0.00218,1,2026-12-20T22:31:31
+S2242,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:31:31
+S2242,claude-haiku-5-5,p3,no,high,"Both photos show only uniform water surface inside the circle with no new structures, roads or construction visible.",0.000108,1,2026-12-20T22:31:31
+S2242,claude-opus-5-5,p3,unusable,high,"The circle is entirely open water in both photos, so construction cannot be judged.",0.004168,1,2026-12-20T22:31:32
+S2269,claude-sonnet-5-5,p1c,no,,,0.001892,1,2026-12-20T22:31:33
+S2269,claude-sonnet-5-5,p3,no,low,"Buildings, parking lot and roads inside the circle appear the same in both photos; differences look like lighting, vegetation and cars only.",0.00388,1,2026-12-20T22:31:33
+S2269,claude-haiku-5-5,p1c,unclear,,,0.000127,1,2026-12-20T22:31:33
+S2269,claude-haiku-5-5,p3,no,low,Layout of buildings and parking inside the circle looks the same; only vehicles and lighting appear to differ.,0.000164,1,2026-12-20T22:31:33
+S2269,claude-opus-5-5,p3,yes,low,"A paved area near the top-centre beside the road and a dark-roofed structure at the centre-right appear new, but strong shadows and the offset make this uncertain.",0.015228,1,2026-12-20T22:31:40
+S2270,claude-sonnet-5-5,p1c,no,,,0.001872,1,2026-12-20T22:31:35
+S2270,claude-sonnet-5-5,p3,no,high,"Same high-rise complex, podium roofs and parking area in both photos; differences are only shadow, tilt and parked cars, with no new building or paved surface inside the circle.",0.0024,1,2026-12-20T22:31:34
+S2270,claude-haiku-5-5,p1c,unclear,,,0.000123,1,2026-12-20T22:31:34
+S2270,claude-haiku-5-5,p3,no,high,"Building footprints and roof outlines match; only lighting, shadows and parked vehicles differ inside the circle.",0.000154,1,2026-12-20T22:31:34
+S2270,claude-opus-5-5,p3,no,high,"Same high-rise complex, roof outlines and car parks in both photos; differences are only viewing angle, shadows and lighting.",0.004528,1,2026-12-20T22:31:35
+S2301,claude-sonnet-5-5,p1c,yes,,,0.003552,1,2026-12-20T22:31:36
+S2301,claude-sonnet-5-5,p3,yes,low,"A new elongated red-roofed building appears in the lower-left of the circle where there were trees/garden before; additional roofs appear in the center, though the view angle differs.",0.00499,1,2026-12-20T22:31:37
+S2301,claude-haiku-5-5,p1c,yes,,,0.000126,1,2026-12-20T22:31:35
+S2301,claude-haiku-5-5,p3,no,low,"Inside the circle the building footprints and roads look the same in both photos; differences appear limited to lighting, vegetation and parked vehicles.",0.000115,1,2026-12-20T22:31:36
+S2301,claude-opus-5-5,p3,yes,low,"The after photo seems to show extra roofs inside the circle, notably a long red roof on the left-centre where the before photo shows trees and greenhouse; image offset and tree cover make this uncertain.",0.010908,1,2026-12-20T22:31:39
+S2302,claude-sonnet-5-5,p1c,no,,,0.002042,1,2026-12-20T22:31:36
+S2302,claude-sonnet-5-5,p3,yes,low,New row of houses at the top edge of the circle (absent in 2013) partly overlaps the circle; the rest is unchanged grass.,0.00483,1,2026-12-20T22:31:38
+S2302,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:31:36
+S2302,claude-haiku-5-5,p3,no,low,"Inside the circle the before photo shows open grassland with faint tracks; the after photo shows similar grass with no clearly new roof, road, or construction, though the lighting and vegetation differ.",0.000123,1,2026-12-20T22:31:36
+S2302,claude-opus-5-5,p3,yes,high,"A new row of terraced houses with rear yards appears at the top edge, and its southern part extends into the circle where there was only grassland in 2013.",0.012468,1,2026-12-20T22:31:42
+S2325,claude-sonnet-5-5,p1c,yes,,,0.005182,1,2026-12-20T22:31:41
+S2325,claude-sonnet-5-5,p3,no,low,"Main buildings (red-roofed house, grey roofs, blue-roofed house) appear in both photos; differences look like vegetation/season and viewing angle, with no clear new roof outline or paved area inside the circle.",0.00255,1,2026-12-20T22:31:38
+S2325,claude-haiku-5-5,p1c,unclear,,,0.000121,1,2026-12-20T22:31:38
+S2325,claude-haiku-5-5,p3,no,low,"Layout of houses and road appears the same; only vegetation and lighting differ, with no clearly new structure or paved area in the circle.",0.000172,1,2026-12-20T22:31:39
+S2325,claude-opus-5-5,p3,yes,low,"A grey-roofed building appears to be new near the road on the right side of the circle, and the red roof at the lower right appears on a different footprint; the photos are slightly misaligned, so this is uncertain.",0.012888,1,2026-12-20T22:31:43
+S2326,claude-sonnet-5-5,p1c,no,,,0.001902,1,2026-12-20T22:31:40
+S2326,claude-sonnet-5-5,p3,no,low,Existing buildings in the circle look the same in both photos; the after photo is greener with more tree cover and no clearly new roof outline or paved surface.,0.00232,1,2026-12-20T22:31:39
+S2326,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:31:39
+S2326,claude-haiku-5-5,p3,no,low,"Structures at the right edge look the same; apparent differences in the open area are vegetation/seasonal, with no clear new building, pavement or construction site.",0.000179,1,2026-12-20T22:31:40
+S2326,claude-opus-5-5,p3,no,low,"The same houses appear in both photos; the main differences are vegetation growth and season, and no clear new roof or paved area is visible inside the circle.",0.007428,1,2026-12-20T22:31:43
+S2349,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:31:40
+S2349,claude-sonnet-5-5,p3,no,high,"Circle contains water and a wooded bank; no new buildings, pavement or construction appeared, only seasonal/light differences.",0.0036,1,2026-12-20T22:31:42
+S2349,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:31:41
+S2349,claude-haiku-5-5,p3,no,high,"Inside the circle the water, riverbank vegetation and shoreline look the same in both photos; differences are only seasonal foliage and lighting, with no new building or paved surface.",0.000121,1,2026-12-20T22:31:41
+S2349,claude-opus-5-5,p3,no,low,"About half the circle is river water; the wooded bank in the lower part shows only vegetation and lighting differences, with no new structures or paving.",0.008048,1,2026-12-20T22:31:43
+S2350,claude-sonnet-5-5,p1c,no,,,0.000982,1,2026-12-20T22:31:42
+S2350,claude-sonnet-5-5,p3,no,high,"Both photos show vegetated/bare ground with dirt tracks and a small erosion gully; the change is vegetation and season only, with no new building, pavement or construction site inside the circle.",0.00244,1,2026-12-20T22:31:42
+S2350,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:31:42
+S2350,claude-haiku-5-5,p3,no,low,"Inside the circle the before image shows bare soil with tracks, and the after image shows vegetation and a dark linear feature; no new building, paved surface, or construction shell is evident.",0.000121,1,2026-12-20T22:31:42
+S2350,claude-opus-5-5,p3,no,high,"Same scrubland with dirt tracks in both photos; only seasonal colour and vegetation differences, no new buildings, paving or construction inside the circle.",0.004708,1,2026-12-20T22:31:43
+S2377,claude-sonnet-5-5,p1c,no,,,0.002422,1,2026-12-20T22:31:44
+S2377,claude-sonnet-5-5,p3,no,low,"Buildings inside the circle (red roofs, grey roofs along the road) appear on the same outlines in both photos; the after photo differs mainly by tree foliage and colour, with no clearly new roof, paved area or construction site.",0.00258,1,2026-12-20T22:31:44
+S2377,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:31:43
+S2377,claude-haiku-5-5,p3,no,low,"Inside the circle the building layout and roof outlines look essentially the same in both photos; differences appear to be lighting, vegetation and vehicles rather than new structures.",0.000119,1,2026-12-20T22:31:43
+S2377,claude-opus-5-5,p3,yes,low,"A new dark-roofed building appears near the road at the centre-right, and possibly a new greenhouse on the left; leaf cover and the seasonal difference make this uncertain.",0.012008,1,2026-12-20T22:31:48
+S2378,claude-sonnet-5-5,p1c,yes,,,0.004112,1,2026-12-20T22:31:47
+S2378,claude-sonnet-5-5,p3,no,low,"Main buildings and roads are the same in both photos; differences are mostly vegetation/season, with only a small ambiguous white structure near the right edge.",0.00485,1,2026-12-20T22:31:46
+S2378,claude-haiku-5-5,p1c,unclear,,,0.000127,1,2026-12-20T22:31:45
+S2378,claude-haiku-5-5,p3,no,low,"Inside the circle, the before and after photos show the same residential plots and buildings; differences look like vegetation and lighting changes rather than new structures or paved surfaces.",0.000119,1,2026-12-20T22:31:44
+S2378,claude-opus-5-5,p3,yes,low,"A white-roofed structure appears inside the circle right of centre (around x≈237, y≈113 in the after photo) where the before photo shows only yard or vegetation; trees obscure much of the area, so this is uncertain.",0.010808,1,2026-12-20T22:31:48
+S2405,claude-sonnet-5-5,p1c,yes,,,0.002042,1,2026-12-20T22:31:47
+S2405,claude-sonnet-5-5,p3,yes,high,"New red-roofed building appears at left of circle (~85,130) where bare ground was before.",0.00414,1,2026-12-20T22:31:48
+S2405,claude-haiku-5-5,p1c,unclear,,,5e-05,1,2026-12-20T22:31:45
+S2405,claude-haiku-5-5,p3,no,low,"No clearly new roof outline, paved surface, or construction site inside the circle; differences look like vegetation and lighting.",0.000173,1,2026-12-20T22:31:46
+S2405,claude-opus-5-5,p3,yes,high,"A new red-roofed house appears inside the circle on its western side, on a spot that was vegetated or bare in the before photo.",0.006768,1,2026-12-20T22:31:48
+S2406,claude-sonnet-5-5,p1c,no,,,0.001932,1,2026-12-20T22:31:49
+S2406,claude-sonnet-5-5,p3,no,high,"The same buildings (large roofs at top-left, the central building, the red-roofed house) appear in both photos; the difference is seasonal vegetation, with no new structures or paved areas inside the circle.",0.00248,1,2026-12-20T22:31:47
+S2406,claude-haiku-5-5,p1c,no,,,4.9e-05,1,2026-12-20T22:31:47
+S2406,claude-haiku-5-5,p3,no,low,"Same building outlines in both photos; differences appear to be vegetation/season, no new structure or paved area inside the circle.",0.000172,1,2026-12-20T22:31:49
+S2406,claude-opus-5-5,p3,no,high,Same central building and surrounding structures; differences are seasonal vegetation (leafless winter vs summer foliage) only.,0.004488,1,2026-12-20T22:31:48
+S2445,claude-sonnet-5-5,p1c,no,,,0.002492,1,2026-12-20T22:31:51
+S2445,claude-sonnet-5-5,p3,no,high,"The church, the large grey building and the red-roofed building are in both photos on the same outlines. The only differences are leaf cover, shadows and tilt; no new building, paving or construction site appeared inside the circle.",0.00251,1,2026-12-20T22:31:49
+S2445,claude-haiku-5-5,p1c,no,,,0.000138,1,2026-12-20T22:31:50
+S2445,claude-haiku-5-5,p3,no,low,Building outlines inside the circle look the same; differences appear to be vegetation and lighting rather than new construction.,0.000185,1,2026-12-20T22:31:50
+S2445,claude-opus-5-5,p3,no,low,"The church, the central square building and the red-roofed building are on the same footprints; differences are seasonal vegetation and lighting, though a small extension on the central building cannot be fully ruled out.",0.007248,1,2026-12-20T22:31:51
+S2446,claude-sonnet-5-5,p1c,yes,,,0.002802,1,2026-12-20T22:31:51
+S2446,claude-sonnet-5-5,p3,no,low,Same buildings and layout in both photos; differences are mainly vegetation/season; a small blue pool-like feature near the lower right is possibly new but minor and uncertain.,0.00461,1,2026-12-20T22:31:52
+S2446,claude-haiku-5-5,p1c,unclear,,,0.000116,1,2026-12-20T22:31:50
+S2446,claude-haiku-5-5,p3,no,low,"Inside the circle the building outlines and roofs appear largely the same in both photos; differences seem to be vegetation, lighting and vehicles rather than new structures or paved surfaces.",0.000122,1,2026-12-20T22:31:50
+S2446,claude-opus-5-5,p3,yes,low,"A swimming pool with surrounding paving appears on the right side of the circle where the before photo seems to show yard; other buildings look the same, mostly with roof changes on the same outlines.",0.011848,1,2026-12-20T22:31:55
+S2449,claude-sonnet-5-5,p1c,yes,,,0.002772,1,2026-12-20T22:31:53
+S2449,claude-sonnet-5-5,p3,no,low,"Layout, buildings and red plaza/roofs look the same in both photos; differences appear to be tilt, color and cars only.",0.00464,1,2026-12-20T22:31:54
+S2449,claude-haiku-5-5,p1c,no,,,0.000112,1,2026-12-20T22:31:51
+S2449,claude-haiku-5-5,p3,no,low,"Building outlines inside the circle match; apparent differences are mainly vehicles, shadows and colour.",0.000157,1,2026-12-20T22:31:52
+S2449,claude-opus-5-5,p3,no,low,"Dense built-up blocks look the same; the red and brown roofs appear to sit on the same footprints, with differences explained by viewing angle and repainting, though some roof outlines are ambiguous.",0.009248,1,2026-12-20T22:31:54
+S2450,claude-sonnet-5-5,p1c,no,,,0.002662,1,2026-12-20T22:31:53
+S2450,claude-sonnet-5-5,p3,no,high,"The bridge, small building, rail tracks and the red-roofed building all appear in both photos; only color, vegetation and viewing angle differ, with no new buildings or paved areas inside the circle.",0.00247,1,2026-12-20T22:31:53
+S2450,claude-haiku-5-5,p1c,no,,,0.000107,1,2026-12-20T22:31:53
+S2450,claude-haiku-5-5,p3,no,low,"Road, overpass and building outlines match; only lighting, shadows and minor ground/vegetation differences are visible inside the circle.",0.000171,1,2026-12-20T22:31:53
+S2450,claude-opus-5-5,p3,no,high,"The bridge, the small building beside it, the railway tracks and the red-roofed building are the same in both photos; only the parked trains and the vegetation differ.",0.008168,1,2026-12-20T22:31:55
+S2453,claude-sonnet-5-5,p1c,yes,,,0.004012,1,2026-12-20T22:31:57
+S2453,claude-sonnet-5-5,p3,no,low,"Central buildings, tank and road loop are the same; the only differences are vehicles/containers and a possibly paved edge area on the right, which is not clearly new construction.",0.0052,1,2026-12-20T22:31:59
+S2453,claude-haiku-5-5,p1c,unclear,,,0.000142,1,2026-12-20T22:31:55
+S2453,claude-haiku-5-5,p3,no,low,"Inside the circle the layout of the building, road and parking areas looks the same; differences appear to be vehicle positions and lighting rather than new structures or paved surfaces.",0.00012,1,2026-12-20T22:31:54
+S2453,claude-opus-5-5,p3,yes,high,"The upper-right and right parts of the circle, which were trees and bare ground in 2013, are now paved yard with a new blue-roofed structure, trucks and containers.",0.009288,1,2026-12-20T22:31:58
+S2454,claude-sonnet-5-5,p1c,no,,,0.002052,1,2026-12-20T22:31:55
+S2454,claude-sonnet-5-5,p3,no,high,"The highway overpass, the dirt road and the surrounding vegetation look the same in both photos; the differences are only in vegetation, light and a few vehicles, with no new buildings, paved areas or construction sites inside the circle.",0.00257,1,2026-12-20T22:31:56
+S2454,claude-haiku-5-5,p1c,no,,,0.000116,1,2026-12-20T22:31:56
+S2454,claude-haiku-5-5,p3,no,high,"Inside the circle, the road/highway, embankment and vegetation look the same in both photos; no new building, paved surface or construction site is visible.",0.000115,1,2026-12-20T22:31:56
+S2454,claude-opus-5-5,p3,no,high,"The overpass, dirt road and railway inside the circle are unchanged; the only differences are vegetation growth and lighting.",0.006528,1,2026-12-20T22:31:57

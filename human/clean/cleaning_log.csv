@@ -1,0 +1,42 @@
+sheet,item,column,raw,clean,rule
+coder_A,12,lat,'46124095',46.124095,R6
+coder_A,12,lon,'21342182',21.342182,R6
+coder_A,15,lat,'45633559',45.633559,R6
+coder_A,15,lon,'25564651',25.564651,R6
+coder_A,20,lat,'44982413',44.982413,R6
+coder_A,20,lon,'23829181',23.829181,R6
+coder_A,21,lat,'44156003',44.156003,R6
+coder_A,21,lon,'28628997',28.628997,R6
+coder_A,22,lat,'47347150',47.347150,R6
+coder_A,22,lon,'26941927',26.941927,R6
+coder_B,6,lat,'47.5180766120424\n47.518688945604225',,R7 two coordinates in one cell
+coder_B,6,lon,'22.1356699444662\n22.134881039261554',,R7 two coordinates in one cell
+coder_B,7,intervention_type,'thermal\nrehabilitation',energy_renovation,R2
+coder_B,8,intervention_type,'thermal insulation',energy_renovation,R2
+coder_B,12,intervention_type,'bypass or motorway on a new alignment',road_new,R2
+coder_B,13,site_specificity,'road_segmen',road_segment,R3
+coder_B,16,intervention_type,'unclear',,R5 outside codebook -> missing
+coder_B,16,multi_site,'unclear',,R5 outside codebook -> missing
+coder_B,39,site_specificity,None,,R5 empty -> missing
+coder_B,44,new_footprint,'yes ',yes,R1
+coder_B,50,site_specificity,'lanca',,R5 outside codebook -> missing
+packet_M,M12,label,'changed',built,R4
+packet_M,M13,label,'changed',built,R4
+packet_M,M14,label,'changed',built,R4
+packet_M,M16,label,'changed',built,R4
+packet_M,M18,label,'changed',built,R4
+packet_M,M21,label,'changed',built,R4
+packet_M,M22,label,'changed',built,R4
+packet_M,M23,label,'changed',built,R4
+packet_M,M24,label,'changed',built,R4
+packet_M,M25,label,'changed',built,R4
+packet_M,M26,label,'changed',built,R4
+packet_M,M27,label,'changed',built,R4
+packet_M,M28,label,'changed',built,R4
+packet_M,M29,label,'changed',built,R4
+packet_M,M31,label,'changed',built,R4
+packet_M,M32,label,'changed',built,R4
+packet_M,M34,label,'changed',built,R4
+packet_M,M35,label,'changed',built,R4
+packet_M,M36,label,'changed',built,R4
+packet_M,M37,label,'changed',built,R4

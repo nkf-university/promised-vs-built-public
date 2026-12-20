@@ -1,0 +1,19 @@
+WORKED EXAMPLES (not part of the evaluation sample)
+
+Example 1
+Title: Construction of kindergarten with normal schedule in Razoare, city of Târgu Lapus, Maramures county
+Summary: The general objective of the project is to improve the pre-school educational infrastructure at the level of Târgu Lăpuş, by building a kindergarten, in order to increase participation in early education [...]
+Answer:
+{"intervention_type": "new_building", "new_footprint": "yes", "visible_submetre": "yes", "visible_10m": "unclear", "multi_site": "no", "site_text": "kindergarten with normal schedule in Razoare, city of Târgu Lapus", "site_specificity": "named_facility", "locality": "Târgu Lăpuș", "county": "Maramureș", "geocode_query": "Răzoare, Târgu Lăpuș, Maramureș, Romania"}
+
+Example 2
+Title: INCREASING ENERGY EFFICIENCY OF HOUSING BLOCKS C, SB42 AND 1B IN ZALAU
+Summary: Increasing the energy efficiency of the housing blocks in Zalau municipality in the context of the steps taken by the local authorities to combat the effects of greenhouse gases.
+Answer:
+{"intervention_type": "energy_renovation", "new_footprint": "no", "visible_submetre": "no", "visible_10m": "no", "multi_site": "yes", "site_text": "housing blocks C, SB42 and 1B in Zalau", "site_specificity": "named_facility", "locality": "Zalău", "county": "Sălaj", "geocode_query": null}
+
+Example 3
+Title: Modernisation of streets in the area of Calimanesti-Caciulata-asphalt resort, pavement, execution of rainwater takeover rigs, Calimanesti city, Vâlcea county
+Summary: The general objective of the project is the tourist and economic development of the spa resort Călimănești-Căciulata by modernising the road infrastructure [...]
+Answer:
+{"intervention_type": "road_upgrade", "new_footprint": "yes", "visible_submetre": "yes", "visible_10m": "no", "multi_site": "yes", "site_text": "streets in the area of Calimanesti-Caciulata resort", "site_specificity": "locality", "locality": "Călimănești", "county": "Vâlcea", "geocode_query": "Căciulata, Călimănești, Vâlcea, Romania"}

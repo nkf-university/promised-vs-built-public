@@ -20,3 +20,10 @@ Spend cap: $40 (Anthropic key, Claude models only). Ledger: logs/cost_ledger.csv
 ## Done overnight (19 Dec, ~02:00)
 - Compiled draft: paper/main.pdf (8 pages incl. appendix). Human-dependent numbers marked in red.
 - Open: human coding (60), audit of 30 control labels, address check, review of 11 flags; then src/05 + scoring script, prompt freeze, single test run.
+
+## Final evaluation (20 December 2026)
+- [x] Human sheets returned and cleaned (text coding A and B, control pairs M and N, project reviews R1 and R2)
+- [x] Development grid scored against the human coder; error categories; iteration plan committed before the runs
+- [x] v5, v6, settings S, R, V on the development split; freeze (Sonnet 5.5, v3, reasoning on); test split run once
+- [x] Detectors re-evaluated against human labels; vision prompts p1c and p3; project reviews; location check
+- [x] paper/numbers_final.tex, generated tables, paper and appendix rebuilt

@@ -1,0 +1,38 @@
+item,site_id,label,confidence,note
+M01,S0426,unchanged,high,
+M02,S1833,built,high,
+M03,S1102,built,high,
+M04,S2222,unusable,low,water
+M05,S1409,built,high,road
+M06,S0009,unchanged,high,
+M07,S2242,unusable,high,water
+M08,S1101,built,high,pool
+M09,S1410,built,low,very difficullt to see some garage on middle bottom
+M10,S2377,unchanged,low,
+M11,S0786,unchanged,low,
+M12,S0694,built,high,
+M13,S1386,built,high,
+M14,S1366,built,low,very difficullt to see some garage bottom left
+M15,S0893,unchanged,low,
+M16,S1834,built,low,
+M17,S1922,unusable,high,water
+M18,S2450,built,low,mini building bottom left (borderline case)
+M19,S0922,unchanged,high,
+M20,S0710,unchanged,low,
+M21,S2378,built,high,
+M22,S1213,built,high,
+M23,S1254,built,low,left garage or sth
+M24,S1813,built,high,
+M25,S0178,built,low,
+M26,S1542,built,high,
+M27,S0910,built,high,construction site
+M28,S2453,built,high,parking lot
+M29,S1181,built,low,
+M30,S1194,unchanged,high,
+M31,S1573,built,high,parking lot
+M32,S1282,built,low,borderline case (solar panles)
+M33,S1370,unchanged,low,
+M34,S2325,built,high,
+M35,S0921,built,high,
+M36,S0465,built,high,
+M37,S0617,built,high,

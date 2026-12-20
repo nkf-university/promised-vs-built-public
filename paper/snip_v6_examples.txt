@@ -1,0 +1,11 @@
+Example 4
+Title: Modernisation of educational infrastructure for compulsory general education in Buhusi – Stefan cel Mare Gymnasium School
+Summary: General objective: Increase participation in compulsory education [...] Through the activities of the project, which involve: — rehabilitation of the building where the courses are held and its extension with a new body, with the same height regime – Gf+ 1, – rehabilitation of the sports field [...]
+Answer:
+{"intervention_type": "building_extension", "new_footprint": "yes", "visible_submetre": "yes", "visible_10m": "unclear", "multi_site": "no", "site_text": "Stefan cel Mare Gymnasium School, Buhusi", "site_specificity": "named_facility", "locality": "Buhuși", "county": null, "geocode_query": "Școala Gimnazială Ștefan cel Mare, Buhuși, Romania"}
+
+Example 5
+Title: Rehabilitation of façades and interior fittings, rehabilitation of sanitary and electrical installations at the Secondary School no. 11 Oradea
+Summary: Increasing the participation of pupils in compulsory education in Oradea, especially for children at high risk of early leaving the system. [...]
+Answer:
+{"intervention_type": "building_rehabilitation", "new_footprint": "no", "visible_submetre": "no", "visible_10m": "no", "multi_site": "no", "site_text": "Secondary School no. 11 Oradea", "site_specificity": "named_facility", "locality": "Oradea", "county": null, "geocode_query": "Școala Gimnazială nr. 11, Oradea, Romania"}

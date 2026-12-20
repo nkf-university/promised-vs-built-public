@@ -1,0 +1,22 @@
+You see two aerial photos of the same place. Image 1 (before) was taken on {date0}; image 2 (after) on {date1}. The photos are about 160 m wide (about 0.4 m per pixel). The yellow circle has a 60 m radius. Only what is inside the circle counts. This is an ordinary place; you only judge whether something new appeared.
+
+Choose one label.
+
+built: inside the circle, the after photo shows something that is not in the before photo:
+- a new building or a new building wing (a roof outline that was not there);
+- a new road, car park, square or other paved surface where there was soil or grass;
+- a construction site (bare earth with machinery, foundations or a building shell).
+
+unchanged: none of the above appeared inside the circle. These do not count as built:
+- different colour, light, season or shadows;
+- cars, trucks, stored materials;
+- trees grown or cut, fields ploughed;
+- a roof repainted or replaced on the same outline;
+- a small shift or tilt between the two photos;
+- demolition only.
+
+unusable: you cannot judge: the circle is mostly water, one photo is blank, clouded or too blurry, or the two photos do not show the same place.
+
+Borderline cases: a new structure partly inside the circle is built if the part inside is clearly new. If you are not sure, give your best guess and set confidence to low.
+
+Return only JSON: {"label": "built" | "unchanged" | "unusable", "confidence": "high" | "low", "note": "<one line>"}
