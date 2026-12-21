@@ -1,9 +1,9 @@
 """Figure: two main-sample projects, before and after (Esri World Imagery Wayback), with the 60 m circle.
-(a) both reviewers: on site, promised structure visible. (b) both reviewers: circle off site."""
+(a) both people: on site, promised structure visible. (b) both people: circle off site."""
 import json
 from PIL import Image, ImageDraw, ImageFont
 R = {r["id"]: r for r in json.load(open("data/derived/project_images.json"))}
-rows = [("Q2747525", "(a) New nursery and kindergarten, Buftea: both reviewers see the promised building"),
+rows = [("Q2747525", "(a) New nursery and kindergarten, Buftea: both people see the promised building"),
         ("Q4611322", "(b) Airport terminal extension, Ia\u0219i: the geocoded point lies on the runway, not at the terminal")]
 try: font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 13); small = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 12)
 except Exception: font = small = ImageFont.load_default()

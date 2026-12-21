@@ -13,7 +13,7 @@ xs = [("v1", "P", "v1"), ("v2", "P", "v2"), ("v3", "P", "v3"), ("v4", "P", "v4")
 fig, ax = plt.subplots(figsize=(3.45, 2.35))
 hh = T["A_vs_B"]["dev"]["checkable"]["kappa"]
 ax.axhline(hh, color=MUTED, lw=0.9, ls=(0, (4, 3)), zorder=1)
-ax.text(8.45, hh - 0.035, f"two coders: {hh:.2f}", ha="right", va="top", fontsize=6.5, color=MUTED)
+ax.text(8.45, hh - 0.035, f"two people: {hh:.2f}", ha="right", va="top", fontsize=6.5, color=MUTED)
 ax.axvline(5.5, color=GRID, lw=0.8, zorder=0)
 off = {"claude-haiku-5-5": -0.2, "claude-haiku-4-5-20251001": 0.0, "claude-sonnet-5-5": 0.2}
 for m in COL:

@@ -1,5 +1,5 @@
 """Figure: agreement with people, by step (Cohen's kappa with 95% bootstrap intervals).
-Orange diamond = a second annotator or reviewer; blue dot = a model. Static figure for print."""
+Orange diamond = a second person; blue dot = a model. Static figure for print."""
 import json
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -9,14 +9,14 @@ def t(d): return (d["kappa"], d["lo"], d["hi"])
 def c(k): a = C["methods"][k]["all"]; return (a["kappa"], a["kappa_ci"][0], a["kappa_ci"][1])
 panels = [
  ("(a) Text step: checkable from above?",
-  [("Coder 1 vs. coder 2", t(T["A_vs_B"]["all"]["checkable"]), "h"), ("Selected model vs. coder 1", t(T["frozen_vs_B_all"]["checkable"]), "m"), ("Low-cost model vs. coder 1", t(T["production_vs_B_all"]["checkable"]), "m")]),
+  [("Person A vs. Person B", t(T["A_vs_B"]["all"]["checkable"]), "h"), ("Selected model vs. Person A", t(T["frozen_vs_B_all"]["checkable"]), "m"), ("Low-cost model vs. Person A", t(T["production_vs_B_all"]["checkable"]), "m")]),
  ("(b) Image step, ordinary sites: built?",
-  [("Labeller 1 vs. labeller 2", (C["human_human_usable"]["kappa"], *C["human_human_usable"]["ci"]), "h"), ("Sonnet 5.5, circle drawn", c("claude-sonnet-5-5|p1c")), ("Sonnet 5.5, short question", c("claude-sonnet-5-5|p1")),
-   ("Opus 5.5, labellers' instr.", c("claude-opus-5-5|p3")), ("Haiku 5.5, labellers' instr.", c("claude-haiku-5-5|p3")), ("Sentinel-2 index", c("sentinel2|delta"))]),
+  [("Person A vs. Person B", (C["human_human_usable"]["kappa"], *C["human_human_usable"]["ci"]), "h"), ("Sonnet 5.5, circle drawn", c("claude-sonnet-5-5|p1c")), ("Sonnet 5.5, short question", c("claude-sonnet-5-5|p1")),
+   ("Opus 5.5, labelling instr.", c("claude-opus-5-5|p3")), ("Haiku 5.5, labelling instr.", c("claude-haiku-5-5|p3")), ("Sentinel-2 index", c("sentinel2|delta"))]),
  ("(c) Image step, funded sites: new construction?",
-  [("Reviewer 1 vs. reviewer 2", (R["reviewers_change_agreement"]["kappa"], *R["reviewers_change_agreement"]["ci"]), "h"),
-   ("Sonnet 5.5 vs. reviewer 1", (R["detectors"]["claude-sonnet-5-5|p1"]["R1"]["kappa"], *R["detectors"]["claude-sonnet-5-5|p1"]["R1"]["kappa_ci"]), "m"),
-   ("Sonnet 5.5 vs. reviewer 2", (R["detectors"]["claude-sonnet-5-5|p1"]["R2"]["kappa"], *R["detectors"]["claude-sonnet-5-5|p1"]["R2"]["kappa_ci"]), "m")])]
+  [("Person A vs. Person B", (R["reviewers_change_agreement"]["kappa"], *R["reviewers_change_agreement"]["ci"]), "h"),
+   ("Sonnet 5.5 vs. Person A", (R["detectors"]["claude-sonnet-5-5|p1"]["R1"]["kappa"], *R["detectors"]["claude-sonnet-5-5|p1"]["R1"]["kappa_ci"]), "m"),
+   ("Sonnet 5.5 vs. Person B", (R["detectors"]["claude-sonnet-5-5|p1"]["R2"]["kappa"], *R["detectors"]["claude-sonnet-5-5|p1"]["R2"]["kappa_ci"]), "m")])]
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 7.5})
 hs = [len(p[1]) for p in panels]
 fig, axes = plt.subplots(3, 1, figsize=(3.45, 4.4), gridspec_kw={"height_ratios": [h + 1.4 for h in hs]}, sharex=True)

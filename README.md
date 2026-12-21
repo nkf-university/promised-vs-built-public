@@ -45,20 +45,20 @@ All LLM calls are logged in `logs/llm_log.jsonl` (model returned by the API, dat
 
 ## Human labels
 
-`human/raw/` holds the cell values of the returned sheets, `human/clean/` the cleaned versions and the cleaning log, `human/INSTRUCTIONS_*.md` and `coding/CODING_MANUAL.md` the written instructions, `human/packet_key.csv` the link between packet items and control sites. Two team members coded the 60 sample projects by hand. Coder 1 (`coder_B`) is the reference for prompt selection; coder 2 (`coder_A`) gives the human-human agreement (paper, Appendix C).
+`human/raw/` holds the cell values of the returned sheets, `human/clean/` the cleaned versions and the cleaning log, `human/INSTRUCTIONS_*.md` and `coding/CODING_MANUAL.md` the written instructions, `human/packet_key.csv` the link between packet items and control sites. Two team members coded the 60 sample projects by hand. Person A (`coder_B`) is the reference for prompt selection; Person B (`coder_A`) gives the human-human agreement (paper, Appendix C).
 
 File names and the names used in the paper:
 
 | In the files | In the paper |
 |---|---|
-| `coder_B`, sheet B | coder 1 |
-| `coder_A`, sheet A | coder 2 |
-| `packet_M`, `packet_N` (control pairs) | labeller 1, labeller pair 2 |
-| `R1`, `R2` (project review) | reviewer 1, reviewer 2 |
+| `coder_B`, sheet B | Person A (text coding) |
+| `coder_A`, sheet A | Person B (text coding) |
+| `packet_M`, `packet_N` (control pairs) | Person A, Person B |
+| `R1`, `R2` (project review) | Person A, Person B |
 | `production` (Haiku 5.5, v3) | low-cost configuration, full run |
 | `frozen` (Sonnet 5.5, v3, reasoning on) | selected configuration |
 | variants `S`, `R`, `V` | v3 + schema, v3 + reasoning, v3 + vote |
-| `prompts/vision/p1`, `p1c`, `p2`, `p3` | short question, short question with circle drawn, describe then decide, labellers' instructions |
+| `prompts/vision/p1`, `p1c`, `p2`, `p3` | short question, short question with circle drawn, describe then decide, labelling instructions |
 
 ## Prompts
 

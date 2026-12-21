@@ -31,7 +31,7 @@ Spend cap: $40 (Anthropic key, Claude models only). Ledger: logs/cost_ledger.csv
 ## Rework (21 December 2026)
 - [x] One research question with three sub-questions (reliable, scalable, cost-effective); introduction rewritten around monitoring under moral hazard
 - [x] Second text coder scored as a human coder: human-human agreement for the text step, model against both coders and against the labels both agree on
-- [x] Plain names in the paper for coders, labellers, reviewers, configurations and image prompts (map in README)
+- [x] Plain names in the paper for the two people (Person A, Person B), configurations and image prompts (map in README)
 - [x] Audit-chain figure, title block with student IDs, page numbers
 - [x] Location section: share of official points more than 1 km from the site reported for both coders; median explained
 

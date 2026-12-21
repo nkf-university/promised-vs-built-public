@@ -84,7 +84,7 @@ open("paper/tabf_hyp_rows.tex", "w").write("\n".join(rows) + "\n")
 # main results table (test and all 60)
 rows = []
 cp = float(open("paper/numbers.tex").read().split("\\CostPerProjectCents}{")[1].split("}")[0])
-for lab, vs, filt, cents in (("Coder 2 (second person)", "A_vs_B", "filter_A_all", "--"), ("Low-cost: Haiku 5.5, v3", "production_vs_B", "filter_production_all", f"{cp:.2f}"),
+for lab, vs, filt, cents in (("Person B", "A_vs_B", "filter_A_all", "--"), ("Low-cost: Haiku 5.5, v3", "production_vs_B", "filter_production_all", f"{cp:.2f}"),
                              ("Selected: Sonnet 5.5, v3, reasoning on", "frozen_vs_B", "filter_frozen_all", f"{FS['frozen_cents_per_project']:.2f}")):
     t = T["A_vs_B"]["test"] if vs == "A_vs_B" else T[vs + "_test"]; a = T["A_vs_B"]["all"] if vs == "A_vs_B" else T[vs + "_all"]; f = T[filt]
     rows.append(f"{lab} & {t['intervention_type']['kappa']:.2f} & {ci(t['checkable'])} & {a['intervention_type']['kappa']:.2f} & {ci(a['checkable'])} & {f['tp']}/{f['tp']+f['fn']} & {f['tp']}/{f['tp']+f['fp']} & {cents} \\\\")
@@ -95,7 +95,7 @@ names = {"intervention_type": "Intervention type (10 classes)", "new_footprint":
          "site_specificity": "Site specificity (6 classes)", "checkable": "Checkable (footprint and sub-metre both yes)", "site_named": "Site named (address, facility or road)"}
 for f, nm in names.items():
     a = T["A_vs_B"]["all"][f]; p = T["production_vs_B_all"][f]; z = T["frozen_vs_B_all"][f]; c = T["A_vs_B"]["not_exposed"][f]
-    rows.append(f"{nm} & {a['n']} & {100*a['acc']:.0f} & {ci(a)} & {c['kappa']:.2f} & {100*p['acc']:.0f} & {ci(p)} & {100*z['acc']:.0f} & {ci(z)} \\\\")
+    rows.append(f"{nm} & {a['n']} & {100*a['acc']:.0f} & {ci(a)} & {100*p['acc']:.0f} & {ci(p)} & {100*z['acc']:.0f} & {ci(z)} \\\\")
 open("paper/tabf_fields_rows.tex", "w").write("\n".join(rows) + "\n")
 # disagreements on the checkable label, all 60, by reading
 gold = {g["id"]: g for g in csv.DictReader(open("data/derived/gold_sample.csv"))}
@@ -149,11 +149,11 @@ ka = L["kohesio_vs_A"]; M["MedKohAkm"] = f"{ka['median_m']/1000:.1f}"; M["NKohA"
 M["NGoldQuery"] = str(L["n_with_query"]); M["NGoldSiteHit"] = str(L["hit_levels"]["site"]); M["NGoldLocHit"] = str(L["hit_levels"]["locality"]); M["NGoldNoHit"] = str(L["hit_levels"]["none"])
 gb = L["geo_site_vs_B"]; M["NGeoB"] = str(gb["n"]); M["MedGeoBm"] = f"{gb['median_m']:.0f}"; M["NGeoBSixty"] = str(gb["within_60m"]); M["NGeoBTwoFifty"] = str(gb["within_250m"]); M["NGeoBOverOne"] = str(gb["over_1km"])
 M["NBPointsNoHit"] = str(L["B_points_by_hit"]["none"] + L["B_points_by_hit"]["locality"])
-rows = [f"Coder 1 point vs.\\ coder 2 point & {L['A_vs_B']['n']} & {L['A_vs_B']['median_m']:.0f} m & {L['A_vs_B']['within_60m']} & {L['A_vs_B']['within_250m']} & {L['A_vs_B']['over_1km']} & {L['A_vs_B']['over_20km']} \\\\",
-        f"Official point vs.\\ coder 1 point & {kb['n']} & {kb['median_m']/1000:.1f} km & {kb['within_60m']} & {kb['within_250m']} & {kb['over_1km']} & {kb['over_20km']} \\\\",
-        f"Official point vs.\\ coder 2 point & {ka['n']} & {ka['median_m']/1000:.1f} km & {ka['within_60m']} & {ka['within_250m']} & {ka['over_1km']} & {ka['over_20km']} \\\\",
-        f"Geocoder hit vs.\\ coder 1 point & {gb['n']} & {gb['median_m']:.0f} m & {gb['within_60m']} & {gb['within_250m']} & {gb['over_1km']} & {gb['over_20km']} \\\\",
-        f"Geocoder hit vs.\\ coder 2 point & {L['geo_site_vs_A']['n']} & {L['geo_site_vs_A']['median_m']:.0f} m & {L['geo_site_vs_A']['within_60m']} & {L['geo_site_vs_A']['within_250m']} & {L['geo_site_vs_A']['over_1km']} & {L['geo_site_vs_A']['over_20km']} \\\\"]
+rows = [f"Person A point vs.\\ Person B point & {L['A_vs_B']['n']} & {L['A_vs_B']['median_m']:.0f} m & {L['A_vs_B']['within_60m']} & {L['A_vs_B']['within_250m']} & {L['A_vs_B']['over_1km']} & {L['A_vs_B']['over_20km']} \\\\",
+        f"Official point vs.\\ Person A point & {kb['n']} & {kb['median_m']/1000:.1f} km & {kb['within_60m']} & {kb['within_250m']} & {kb['over_1km']} & {kb['over_20km']} \\\\",
+        f"Official point vs.\\ Person B point & {ka['n']} & {ka['median_m']/1000:.1f} km & {ka['within_60m']} & {ka['within_250m']} & {ka['over_1km']} & {ka['over_20km']} \\\\",
+        f"Geocoder hit vs.\\ Person A point & {gb['n']} & {gb['median_m']:.0f} m & {gb['within_60m']} & {gb['within_250m']} & {gb['over_1km']} & {gb['over_20km']} \\\\",
+        f"Geocoder hit vs.\\ Person B point & {L['geo_site_vs_A']['n']} & {L['geo_site_vs_A']['median_m']:.0f} m & {L['geo_site_vs_A']['within_60m']} & {L['geo_site_vs_A']['within_250m']} & {L['geo_site_vs_A']['over_1km']} & {L['geo_site_vs_A']['over_20km']} \\\\"]
 open("paper/tabf_location_rows.tex", "w").write("\n".join(rows) + "\n")
 # ---------------- control set
 M["NCtrlHuman"] = str(C["n_sites"]); M["NCtrlM"] = str(C["n_M"]); M["NCtrlN"] = str(C["n_N"]); M["NCtrlOverlap"] = str(C["n_overlap"])
@@ -170,7 +170,7 @@ M["NCtrlCal"] = str(C["n_cal"]); M["NCtrlHold"] = str(C["n_hold"]); M["PctCtrlBu
 fl = C["first_labels_vs_ref"]; M["KFirst"] = k2(fl["kappa"]); M["KFirstLo"] = k2(fl["ci"][0]); M["KFirstHi"] = k2(fl["ci"][1]); M["NFirst"] = str(fl["n"]); M["AgreeFirst"] = pct(fl["agree"])
 ft = C["first_vs_ref_table"]; M["NFirstMissed"] = str(ft.get("built|unchanged", 0)); M["NFirstOver"] = str(ft.get("unchanged|built", 0)); M["NFirstBothBuilt"] = str(ft.get("built|built", 0)); M["NFirstBothUnch"] = str(ft.get("unchanged|unchanged", 0))
 order = ["claude-sonnet-5-5|p1", "claude-sonnet-5-5|p1c", "claude-sonnet-5-5|p2", "claude-sonnet-5-5|p3", "claude-opus-5-5|p3", "claude-haiku-5-5|p1", "claude-haiku-5-5|p1c", "claude-haiku-5-5|p2", "claude-haiku-5-5|p3", "sentinel2|delta"]
-vname = {"p1": "short question", "p1c": "short question, circle drawn", "p2": "describe, then decide", "p3": "labellers' instructions", "delta": "index, 10 m"}
+vname = {"p1": "short question", "p1c": "short question, circle drawn", "p2": "describe, then decide", "p3": "labelling instructions", "delta": "index, 10 m"}
 rows, rows_full = [], []
 for k in order:
     d = C["methods"][k]; m, v = k.split("|"); a, c, h = d["all"], d["calibration"], d["holdout"]
