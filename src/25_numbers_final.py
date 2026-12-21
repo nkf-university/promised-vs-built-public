@@ -19,6 +19,8 @@ for f, n in FN.items():
     put("KAB" + n, T["A_vs_B"]["all"][f]); put("KProd" + n, T["production_vs_B_all"][f]); put("KFroAll" + n, T["frozen_vs_B_all"][f])
     put("KFroTest" + n, T["frozen_vs_B_test"][f]); put("KProdTest" + n, T["production_vs_B_test"][f]); put("KABTest" + n, T["A_vs_B"]["test"][f]); put("KABClean" + n, T["A_vs_B"]["not_exposed"][f])
 M["NNotExposed"] = str(T["n_not_exposed"])
+M["KABDevChk"] = k2(T["A_vs_B"]["dev"]["checkable"]["kappa"]); M["KABTestChk"] = k2(T["A_vs_B"]["test"]["checkable"]["kappa"])
+M["UsdFrozenPerThousand"] = f"{10 * FS['frozen_cents_per_project']:.2f}"; M["UsdProdPerThousand"] = f"{1000 * sum(float(r['cost_usd']) for r in __import__('csv').DictReader(open('data/derived/llm_production.csv'))) / sum(1 for _ in open('data/derived/llm_production.csv')) :.2f}"
 def sgn(x): return "0.00" if abs(x) < 0.005 else f"{x:+.2f}".replace("+", "$+$").replace("-", "$-$")
 def putd(prefix, d): M[prefix] = sgn(d["diff"]); M[prefix + "Lo"] = f"{d['lo']:.2f}".replace("-", "$-$"); M[prefix + "Hi"] = f"{d['hi']:.2f}".replace("-", "$-$")
 putd("DFroProdTestChk", T["diff_frozen_minus_production_test"]["checkable"]); putd("DFroProdAllChk", T["diff_frozen_minus_production_all"]["checkable"])
@@ -36,20 +38,20 @@ MODELS = ["claude-haiku-5-5", "claude-haiku-4-5-20251001", "claude-sonnet-5-5"]
 rows = []
 desc = [("v1", "P", "Keys and allowed values only"), ("v2", "P", "v1 + role, purpose, definitions and cue words"), ("v3", "P", "v2 + three worked examples"),
         ("v4", "P", "v2 + an evidence key written first"), ("v5", "P", "v3 + instruction: an added extension decides the class"), ("v6", "P", "v3 + two contrasting examples for the same error"),
-        ("v3", "S", "v3, schema-enforced output"), ("v3", "R", "v3, built-in reasoning on"), ("v3", "V", "v3, majority vote of three runs")]
+        ("v3", "S", "Output forced into a fixed schema"), ("v3", "R", "Model's built-in reasoning switched on"), ("v3", "V", "Majority vote of three runs")]
 for p, v, text in desc:
     cells = []
     for m in MODELS:
         c = cfgs.get((m, p, "TS", v)); cells.append(k2(c["checkable"]["kappa"]) if c else "--")
-    lab = p if v == "P" else {"S": "S", "R": "R", "V": "V"}[v]
+    lab = p if v == "P" else {"S": "v3\\,+\\,schema", "R": "v3\\,+\\,reasoning", "V": "v3\\,+\\,vote"}[v]
     rows.append(f"{lab} & {text} & {cells[0]} & {cells[1]} & {cells[2]} \\\\")
     if p == "v6": rows.append("\\midrule")
 open("paper/tabf_prompt_dev_rows.tex", "w").write("\n".join(rows) + "\n")
 # full dev table for the appendix
 rows = []
 for c in sorted(T["dev_configs"], key=lambda c: (MODELS.index(c["model"]), c["input"] != "TS", c["prompt"], c["variant"])):
-    setting = {"P": "", "S": " S", "R": " R", "V": " V"}[c["variant"]]
-    rows.append(f"{SHORT[c['model']]} & {c['prompt']}{setting} & {c['input']} & {c['intervention_type']['kappa']:.2f} & {c['new_footprint']['kappa']:.2f} & {c['visible_submetre']['kappa']:.2f} & "
+    setting = {"P": "", "S": " + schema", "R": " + reasoning", "V": " + vote"}[c["variant"]]
+    rows.append(f"{SHORT[c['model']]} & {c['prompt']}{setting} & {'with summary' if c['input'] == 'TS' else 'title only'} & {c['intervention_type']['kappa']:.2f} & {c['new_footprint']['kappa']:.2f} & {c['visible_submetre']['kappa']:.2f} & "
                 f"{c['checkable']['kappa']:.2f} [{c['checkable']['lo']:.2f}, {c['checkable']['hi']:.2f}] & {c['chk_fn']}/{c['chk_fp']} & {c['site_named']['kappa']:.2f} & {c['multi_site']['kappa']:.2f} & {c['out_of_schema_multi_site']} & {c['ext_as_rehab']} & {c['parse_rate']:.2f} & {c['cents_per_project']:.3f} \\\\")
 open("paper/tabf_dev_full_rows.tex", "w").write("\n".join(rows) + "\n")
 def kd(m, p, i="TS", v="P", f="checkable"): return k2(dv(m, p, i, v)[f]["kappa"])
@@ -75,15 +77,15 @@ rows = []
 def dfmt(d): return sgn(d["diff"]) + f" [{d['lo']:.2f}, {d['hi']:.2f}]".replace("-", "$-$")
 for lab, key, sub in (("H1: v3 $-$ v1, intervention type", "H1", None), ("H1 on the checkable label: v3 $-$ v1", "H1_checkable", None), ("H2: title+summary $-$ title, site specificity (v3)", "H2", "site_specificity"),
                       ("H2 on the checkable label (v3)", "H2", "checkable"), ("v5 $-$ v3, checkable", "iter_vs_v3", "v5"), ("v6 $-$ v3, checkable", "iter_vs_v3", "v6"),
-                      ("S $-$ v3, checkable", "settings_vs_v3", "S"), ("R $-$ v3, checkable", "settings_vs_v3", "R"), ("V $-$ v3, checkable", "settings_vs_v3", "V")):
+                      ("v3 + schema $-$ v3, checkable", "settings_vs_v3", "S"), ("v3 + reasoning $-$ v3, checkable", "settings_vs_v3", "R"), ("v3 + vote $-$ v3, checkable", "settings_vs_v3", "V")):
     d = T[key] if sub is None else T[key][sub]
     rows.append(f"{lab} & " + " & ".join(dfmt(d[m]) if m in d else "--" for m in ("Haiku 5.5", "Haiku 4.5", "Sonnet 5.5")) + " \\\\")
 open("paper/tabf_hyp_rows.tex", "w").write("\n".join(rows) + "\n")
 # main results table (test and all 60)
 rows = []
 cp = float(open("paper/numbers.tex").read().split("\\CostPerProjectCents}{")[1].split("}")[0])
-for lab, vs, filt, cents in (("Second sheet (model-assisted)", "A_vs_B", "filter_A_all", "--"), ("Production: Haiku 5.5, v3", "production_vs_B", "filter_production_all", f"{cp:.2f}"),
-                             ("Frozen: Sonnet 5.5, v3, reasoning", "frozen_vs_B", "filter_frozen_all", f"{FS['frozen_cents_per_project']:.2f}")):
+for lab, vs, filt, cents in (("Coder 2 (second person)", "A_vs_B", "filter_A_all", "--"), ("Low-cost: Haiku 5.5, v3", "production_vs_B", "filter_production_all", f"{cp:.2f}"),
+                             ("Selected: Sonnet 5.5, v3, reasoning on", "frozen_vs_B", "filter_frozen_all", f"{FS['frozen_cents_per_project']:.2f}")):
     t = T["A_vs_B"]["test"] if vs == "A_vs_B" else T[vs + "_test"]; a = T["A_vs_B"]["all"] if vs == "A_vs_B" else T[vs + "_all"]; f = T[filt]
     rows.append(f"{lab} & {t['intervention_type']['kappa']:.2f} & {ci(t['checkable'])} & {a['intervention_type']['kappa']:.2f} & {ci(a['checkable'])} & {f['tp']}/{f['tp']+f['fn']} & {f['tp']}/{f['tp']+f['fp']} & {cents} \\\\")
 open("paper/tabf_text_main_rows.tex", "w").write("\n".join(rows) + "\n")
@@ -137,15 +139,21 @@ M["MainEUMn"] = f"{sum(float(Fd[i]['eu_budget']) for i in ids31)/1e6:.0f}"; M["M
 M["NBPoints"] = str(L["n_B_points"]); M["NAPoints"] = str(L["n_A_points"]); M["NABPoints"] = str(L["A_vs_B"]["n"]); M["MedABm"] = f"{L['A_vs_B']['median_m']:.0f}"
 M["NABSixty"] = str(L["A_vs_B"]["within_60m"]); M["NABTwoFifty"] = str(L["A_vs_B"]["within_250m"]); M["NABOverOne"] = str(L["A_vs_B"]["over_1km"])
 kb = L["kohesio_vs_B"]; M["MedKohBkm"] = f"{kb['median_m']/1000:.1f}"; M["NKohB"] = str(kb["n"]); M["NKohBOverOne"] = str(kb["over_1km"]); M["PctKohBOverOne"] = pct(kb["over_1km"] / kb["n"]); M["NKohBOverTwenty"] = str(kb["over_20km"]); M["PctKohBOverTwenty"] = pct(kb["over_20km"] / kb["n"]); M["NKohBWithinOne"] = str(kb["within_1km"])
+M["NKohBBucharest"] = str(L["kohesio_in_bucharest_site_elsewhere_B"]); M["NKohABucharest"] = str(L["kohesio_in_bucharest_site_elsewhere_A"]); M["NKohBWithinFive"] = str(L["kohesio_vs_B_within_5km"])
+M["PctKohAOverOne"] = pct(L["kohesio_vs_A"]["over_1km"] / L["kohesio_vs_A"]["n"])
+M["KFroAAllChkTwo"] = k2(T["frozen_vs_A_all"]["checkable"]["kappa"]); M["KFroAAllTypeTwo"] = k2(T["frozen_vs_A_all"]["intervention_type"]["kappa"]); M["KProdAAllChkTwo"] = k2(T["production_vs_A_all"]["checkable"]["kappa"])
+_ag = T["vs_agreed"]; M["NAgreedChk"] = str(_ag["frozen"]["checkable"]["n"]); M["NAgreedType"] = str(_ag["frozen"]["intervention_type"]["n"])
+M["KFroAgreedChk"] = k2(_ag["frozen"]["checkable"]["kappa"]); M["AccFroAgreedChk"] = pct(_ag["frozen"]["checkable"]["acc"]); M["AccFroAgreedType"] = pct(_ag["frozen"]["intervention_type"]["acc"])
+M["KProdAgreedChk"] = k2(_ag["production"]["checkable"]["kappa"]); M["AccProdAgreedChk"] = pct(_ag["production"]["checkable"]["acc"]); M["AccProdAgreedType"] = pct(_ag["production"]["intervention_type"]["acc"])
 ka = L["kohesio_vs_A"]; M["MedKohAkm"] = f"{ka['median_m']/1000:.1f}"; M["NKohA"] = str(ka["n"]); M["NKohAOverOne"] = str(ka["over_1km"])
 M["NGoldQuery"] = str(L["n_with_query"]); M["NGoldSiteHit"] = str(L["hit_levels"]["site"]); M["NGoldLocHit"] = str(L["hit_levels"]["locality"]); M["NGoldNoHit"] = str(L["hit_levels"]["none"])
 gb = L["geo_site_vs_B"]; M["NGeoB"] = str(gb["n"]); M["MedGeoBm"] = f"{gb['median_m']:.0f}"; M["NGeoBSixty"] = str(gb["within_60m"]); M["NGeoBTwoFifty"] = str(gb["within_250m"]); M["NGeoBOverOne"] = str(gb["over_1km"])
 M["NBPointsNoHit"] = str(L["B_points_by_hit"]["none"] + L["B_points_by_hit"]["locality"])
-rows = [f"Sheet B point vs.\\ sheet A point & {L['A_vs_B']['n']} & {L['A_vs_B']['median_m']:.0f} m & {L['A_vs_B']['within_60m']} & {L['A_vs_B']['within_250m']} & {L['A_vs_B']['over_1km']} & {L['A_vs_B']['over_20km']} \\\\",
-        f"Kohesio point vs.\\ sheet B point & {kb['n']} & {kb['median_m']/1000:.1f} km & {kb['within_60m']} & {kb['within_250m']} & {kb['over_1km']} & {kb['over_20km']} \\\\",
-        f"Kohesio point vs.\\ sheet A point & {ka['n']} & {ka['median_m']/1000:.1f} km & {ka['within_60m']} & {ka['within_250m']} & {ka['over_1km']} & {ka['over_20km']} \\\\",
-        f"Geocoder object hit vs.\\ sheet B point & {gb['n']} & {gb['median_m']:.0f} m & {gb['within_60m']} & {gb['within_250m']} & {gb['over_1km']} & {gb['over_20km']} \\\\",
-        f"Geocoder object hit vs.\\ sheet A point & {L['geo_site_vs_A']['n']} & {L['geo_site_vs_A']['median_m']:.0f} m & {L['geo_site_vs_A']['within_60m']} & {L['geo_site_vs_A']['within_250m']} & {L['geo_site_vs_A']['over_1km']} & {L['geo_site_vs_A']['over_20km']} \\\\"]
+rows = [f"Coder 1 point vs.\\ coder 2 point & {L['A_vs_B']['n']} & {L['A_vs_B']['median_m']:.0f} m & {L['A_vs_B']['within_60m']} & {L['A_vs_B']['within_250m']} & {L['A_vs_B']['over_1km']} & {L['A_vs_B']['over_20km']} \\\\",
+        f"Official point vs.\\ coder 1 point & {kb['n']} & {kb['median_m']/1000:.1f} km & {kb['within_60m']} & {kb['within_250m']} & {kb['over_1km']} & {kb['over_20km']} \\\\",
+        f"Official point vs.\\ coder 2 point & {ka['n']} & {ka['median_m']/1000:.1f} km & {ka['within_60m']} & {ka['within_250m']} & {ka['over_1km']} & {ka['over_20km']} \\\\",
+        f"Geocoder hit vs.\\ coder 1 point & {gb['n']} & {gb['median_m']:.0f} m & {gb['within_60m']} & {gb['within_250m']} & {gb['over_1km']} & {gb['over_20km']} \\\\",
+        f"Geocoder hit vs.\\ coder 2 point & {L['geo_site_vs_A']['n']} & {L['geo_site_vs_A']['median_m']:.0f} m & {L['geo_site_vs_A']['within_60m']} & {L['geo_site_vs_A']['within_250m']} & {L['geo_site_vs_A']['over_1km']} & {L['geo_site_vs_A']['over_20km']} \\\\"]
 open("paper/tabf_location_rows.tex", "w").write("\n".join(rows) + "\n")
 # ---------------- control set
 M["NCtrlHuman"] = str(C["n_sites"]); M["NCtrlM"] = str(C["n_M"]); M["NCtrlN"] = str(C["n_N"]); M["NCtrlOverlap"] = str(C["n_overlap"])
@@ -162,7 +170,7 @@ M["NCtrlCal"] = str(C["n_cal"]); M["NCtrlHold"] = str(C["n_hold"]); M["PctCtrlBu
 fl = C["first_labels_vs_ref"]; M["KFirst"] = k2(fl["kappa"]); M["KFirstLo"] = k2(fl["ci"][0]); M["KFirstHi"] = k2(fl["ci"][1]); M["NFirst"] = str(fl["n"]); M["AgreeFirst"] = pct(fl["agree"])
 ft = C["first_vs_ref_table"]; M["NFirstMissed"] = str(ft.get("built|unchanged", 0)); M["NFirstOver"] = str(ft.get("unchanged|built", 0)); M["NFirstBothBuilt"] = str(ft.get("built|built", 0)); M["NFirstBothUnch"] = str(ft.get("unchanged|unchanged", 0))
 order = ["claude-sonnet-5-5|p1", "claude-sonnet-5-5|p1c", "claude-sonnet-5-5|p2", "claude-sonnet-5-5|p3", "claude-opus-5-5|p3", "claude-haiku-5-5|p1", "claude-haiku-5-5|p1c", "claude-haiku-5-5|p2", "claude-haiku-5-5|p3", "sentinel2|delta"]
-vname = {"p1": "p1 (no circle drawn)", "p1c": "p1c (p1, circle drawn)", "p2": "p2 (no circle drawn)", "p3": "p3 (human instructions)", "delta": "index, 10 m"}
+vname = {"p1": "short question", "p1c": "short question, circle drawn", "p2": "describe, then decide", "p3": "labellers' instructions", "delta": "index, 10 m"}
 rows, rows_full = [], []
 for k in order:
     d = C["methods"][k]; m, v = k.split("|"); a, c, h = d["all"], d["calibration"], d["holdout"]
@@ -209,7 +217,7 @@ open("paper/tabf_review_rows.tex", "w").write("\n".join(rows) + "\n")
 rows = []
 for k in ("claude-sonnet-5-5|p1", "claude-sonnet-5-5|p1c", "claude-sonnet-5-5|p2", "claude-sonnet-5-5|p3", "claude-opus-5-5|p3", "claude-haiku-5-5|p3"):
     d = R["detectors"][k]; m, v = k.split("|")
-    rows.append(f"{SHORT[m]}, {v} & {d['n_flag_no_change']} & {d['R1']['tp']}/{d['R1']['tp']+d['R1']['fn']} & {d['R1']['tn']}/{d['R1']['tn']+d['R1']['fp']} & {d['R1']['kappa']:.2f} & {d['R2']['tp']}/{d['R2']['tp']+d['R2']['fn']} & {d['R2']['tn']}/{d['R2']['tn']+d['R2']['fp']} & {d['R2']['kappa']:.2f} & {d['yes_on_both_promised'][0]}/{d['yes_on_both_promised'][1]} & {d['yes_on_both_no_change'][0]}/{d['yes_on_both_no_change'][1]} \\\\")
+    rows.append(f"{SHORT[m]}, {vname[v]} & {d['n_flag_no_change']} & {d['R1']['tp']}/{d['R1']['tp']+d['R1']['fn']} & {d['R1']['tn']}/{d['R1']['tn']+d['R1']['fp']} & {d['R1']['kappa']:.2f} & {d['R2']['tp']}/{d['R2']['tp']+d['R2']['fn']} & {d['R2']['tn']}/{d['R2']['tn']+d['R2']['fp']} & {d['R2']['kappa']:.2f} & {d['yes_on_both_promised'][0]}/{d['yes_on_both_promised'][1]} & {d['yes_on_both_no_change'][0]}/{d['yes_on_both_no_change'][1]} \\\\")
 open("paper/tabf_review_det_rows.tex", "w").write("\n".join(rows) + "\n")
 # ---------------- cleaning log and sheets
 CL = list(csv.DictReader(open("human/clean/cleaning_log.csv")))
@@ -220,9 +228,9 @@ M["NCleanADecimals"] = str(cc[("coder_A", "R6")] // 2); M["NCleanChanged"] = str
 LOG = [json.loads(l) for l in open("logs/llm_log.jsonl")]
 M["TotalSpendFinal"] = f"{sum(r.get('cost_usd', 0) for r in LOG):.2f}"; M["NCallsFinal"] = f"{len(LOG):,}".replace(",", "{,}")
 first = [r for r in LOG if r["date_utc"] < "2026-12-20"]; M["SpendFirst"] = f"{sum(r.get('cost_usd', 0) for r in first):.2f}"; M["SpendSecond"] = f"{sum(r.get('cost_usd', 0) for r in LOG if r['date_utc'] >= '2026-12-20'):.2f}"; M["NCallsSecond"] = f"{len(LOG) - len(first):,}".replace(",", "{,}")
-runname = {"production": "Production run on the frame", "dev_grid": "Development grid (v1 to v4, two inputs)", "stability": "Stability reruns (v3)", "iter_dev": "Iterations and settings on dev (v5, v6, S, R)",
-           "test_frozen_r0": "Frozen configuration, test split", "frame_sample_frozen": "Frozen configuration, frame sample", "control_vision": "Control sites, vision p1 and p2", "control_vision_v2": "Control sites, vision p1c and p3",
-           "project_vision": "Project pairs, vision p1 and p2", "project_vision_v2": "Project pairs, vision p1c and p3", "pilot_smoke": "Pilot", "pilot_smoke_nothink": "Pilot"}
+runname = {"production": "Full run, low-cost configuration", "dev_grid": "Development grid (v1 to v4, two inputs)", "stability": "Stability reruns (v3)", "iter_dev": "Iterations on development data",
+           "test_frozen_r0": "Selected configuration, test split", "frame_sample_frozen": "Selected configuration, frame sample", "control_vision": "Control sites, first two image prompts", "control_vision_v2": "Control sites, two further image prompts",
+           "project_vision": "Funded sites, first two image prompts", "project_vision_v2": "Funded sites, two further image prompts", "pilot_smoke": "Pilot", "pilot_smoke_nothink": "Pilot"}
 by = collections.defaultdict(lambda: {"n": 0, "cost": 0.0, "in": 0, "out": 0, "t0": None, "t1": None, "temp": set(), "think": set()})
 for r in LOG:
     k = (runname.get(r["run_tag"].split("|")[0], r["run_tag"].split("|")[0]), r["model_returned"] or r["model_requested"]); b = by[k]

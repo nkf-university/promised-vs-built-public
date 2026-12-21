@@ -1,0 +1,28 @@
+% Chain of controls for a cohesion project, 2014-2020 rules. Own drawing.
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[
+  font=\footnotesize,
+  box/.style={draw, text width=4.8cm, minimum height=0.86cm, align=center, inner sep=2pt},
+  doc/.style={box, dashed},
+  site/.style={box, fill=black!12, line width=0.7pt},
+  note/.style={align=left, text width=3.6cm, font=\scriptsize, anchor=west},
+  chk/.style={-{Stealth[length=4pt]}, line width=0.5pt},
+  eca/.style={-{Stealth[length=4pt]}, dash dot, line width=0.5pt}]
+\node[doc]  (eca) at (0,0)      {European Court of Auditors\\[-1pt]{\scriptsize\itshape own sample of programme payments}};
+\node[doc]  (com) at (0,-1.18)  {European Commission (DG REGIO)\\[-1pt]{\scriptsize\itshape reviews audit work; financial corrections}};
+\node[site] (aa)  at (0,-2.36)  {Audit authority\\[-1pt]{\scriptsize\itshape yearly statistical sample of operations}};
+\node[doc]  (ca)  at (0,-3.54)  {Certifying authority\\[-1pt]{\scriptsize\itshape certifies expenditure claimed from the EU}};
+\node[site] (ma)  at (0,-4.72)  {Managing authority\\[-1pt]{\scriptsize\itshape checks every claim; visits a sample of sites}};
+\node[box]  (pr)  at (0,-5.90)  {Project (beneficiary)\\[-1pt]{\scriptsize\itshape invoices, output indicators, physical works}};
+\foreach \a/\b in {eca/com, com/aa, aa/ca, ca/ma, ma/pr} \draw[chk] (\a) -- (\b);
+\draw[eca] (eca.west) -- ++(-0.45,0) |- (aa.west);
+\draw[eca] (eca.west) -- ++(-0.45,0) |- (pr.west);
+\node[note] at (2.72,0)     {EU external auditor; re-performs part of the national audits};
+\node[note] at (2.72,-1.18) {Accepts yearly accounts; corrects if the remaining error is above 2\%};
+\node[note] at (2.72,-2.36) {Member state; independent of the programme};
+\node[note] at (2.72,-3.54) {Member state; checks that claims were verified};
+\node[note] at (2.72,-4.72) {Member state; runs the programme};
+\node[note] at (2.72,-5.90) {Reports what was promised and spent};
+\node[box, dotted, text=black!70] (olaf) at (0,-7.15) {OLAF / EPPO\\[-1pt]{\scriptsize\itshape investigate suspected fraud on referral}};
+\node[note, text=black!70] at (2.72,-7.15) {Outside the routine chain; any layer can refer a case};
+\end{tikzpicture}}

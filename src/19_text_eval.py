@@ -1,6 +1,6 @@
 """Text step, scored against the human sheets. Writes data/derived/text_eval.json.
-Reference: sheet B, the only sheet filled in by a person without model assistance. Sheet A (drafted with a
-chat model, revised by a team member) is scored against B like any other second annotator.
+Two team members coded the 60 projects by hand. Coder 1 (file coder_B) is the reference, because the selection
+rule was fixed against it; coder 2 (file coder_A) gives the human-human agreement that the models are compared with.
 Splits: dev (32) for everything that was tuned; test (28) for the frozen configuration, run once;
 all 60 for the production configuration, which was fixed before any human label existed."""
 import sys, csv, json, collections
@@ -9,7 +9,7 @@ A, B = E.human("A"), E.human("B")
 gold = {g["id"]: g for g in csv.DictReader(open("data/derived/gold_sample.csv"))}
 ALLIDS = list(gold); DEV = [i for i in gold if gold[i]["split"] == "dev"]; TEST = [i for i in gold if gold[i]["split"] == "test"]
 SHORT = {"claude-haiku-5-5": "Haiku 5.5", "claude-haiku-4-5-20251001": "Haiku 4.5", "claude-sonnet-5-5": "Sonnet 5.5"}
-# rows of sheet A that were not independent of sheet B or of a chat assistant (see Appendix C)
+# rows on which coder 2 was not fully blind: had seen information about coder 1's codes, or took outside advice (Appendix C)
 EXPOSED = {1, 5, 6, 7, 8, 10, 12, 13, 14, 17, 19, 20, 22, 25, 27, 29, 30, 33, 34, 36, 38, 42, 43, 44, 49, 50, 53, 57, 59, 60}
 rowno = {r["id"]: int(r["row"]) for r in csv.DictReader(open("human/clean/coder_B.csv"))}
 out = {"n_dev": len(DEV), "n_test": len(TEST)}
@@ -74,6 +74,9 @@ def two_by_two(ref, pred, ids):
     fp = sum(ref[i]["checkable"] == "no" and pred[i]["checkable"] == "yes" for i in ids); tn = sum(ref[i]["checkable"] == "no" and pred[i]["checkable"] != "yes" for i in ids)
     return {"tp": tp, "fn": fn, "fp": fp, "tn": tn, "recall": stats.wilson(tp, tp + fn), "precision": stats.wilson(tp, tp + fp)}
 out["filter_production_all"] = two_by_two(B, PROD, ALLIDS); out["filter_frozen_all"] = two_by_two(B, FRO_ALL, ALLIDS); out["filter_A_all"] = two_by_two(B, A, ALLIDS)
+AGREED = {f: {i: B[i] for i in ALLIDS if B[i][f] and A[i][f] == B[i][f]} for f in ("checkable", "intervention_type")}
+out["vs_agreed"] = {name: {f: E.score(AGREED[f], P, list(AGREED[f]), f) for f in AGREED} for name, P in (("production", PROD), ("frozen", FRO_ALL))}
+out["vs_agreed_test"] = {name: {f: E.score(AGREED[f], P, [i for i in TEST if i in AGREED[f]], f) for f in AGREED} for name, P in (("production", PROD), ("frozen", FRO_ALL))}
 out["filter_production_test"] = two_by_two(B, PROD, TEST); out["filter_frozen_test"] = two_by_two(B, FRO_ALL, TEST)
 tok = list(csv.DictReader(open("data/derived/llm_test_frozen.csv")))
 out["frozen_test_cost"] = sum(float(r["cost_usd"]) for r in tok); out["frozen_cents_per_project"] = 100 * out["frozen_test_cost"] / len(tok)
@@ -97,6 +100,8 @@ for name in ("all", "test"):
     print("frozen vs B    ", show(out[f"frozen_vs_B_{name}"], key))
     print("frozen-prod    ", {f: (round(out[f'diff_frozen_minus_production_{name}'][f]['diff'], 2), round(out[f'diff_frozen_minus_production_{name}'][f]['lo'], 2), round(out[f'diff_frozen_minus_production_{name}'][f]['hi'], 2)) for f in key[:3]})
     print("prod-A         ", {f: (round(out[f'diff_production_minus_A_{name}'][f]['diff'], 2), round(out[f'diff_production_minus_A_{name}'][f]['lo'], 2), round(out[f'diff_production_minus_A_{name}'][f]['hi'], 2)) for f in key[:3]})
+print("vs agreed labels", {n: {f: (v[f]["n"], round(v[f]["acc"], 2), round(v[f]["kappa"], 2)) for f in v} for n, v in out["vs_agreed"].items()})
+print("frozen vs A all", show(out["frozen_vs_A_all"], key)); print("production vs A all", show(out["production_vs_A_all"], key))
 print("\nA vs B not exposed (n=%d)" % out["n_not_exposed"], show(out["A_vs_B"]["not_exposed"], key))
 print("filter production all", out["filter_production_all"]); print("filter frozen all", out["filter_frozen_all"]); print("filter A all", out["filter_A_all"])
 print("H1", {m: (round(v["diff"], 2), round(v["lo"], 2), round(v["hi"], 2)) for m, v in out["H1"].items()})

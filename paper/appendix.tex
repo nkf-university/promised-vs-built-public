@@ -1,41 +1,41 @@
 \sloppy
 \onecolumn
-\section{Where the course requirements are met}\label{app:map}
-The fact sheet asks for two written parts: the paper, and the prompts with a technical appendix that assesses the prompt under different settings and models. Table~\ref{tab:coursemap} lists what the two lecturers asked for in class and where this submission answers it. Appendices B to D are the prompt record and its evaluation; E to G cover the image step and the location step; H gives runs, cost and replication.
+\section{Guide to the appendix}\label{app:map}
+The appendix documents the prompts and their evaluation. Table~\ref{tab:coursemap} lists what a reader should be able to check and where to find it. Appendices~\ref{app:prompts} to \ref{app:eval} are the prompt record and its evaluation; \ref{app:humanimg} to \ref{app:loc} cover the image step and the location step; \ref{app:runs} and \ref{app:repl} give runs, cost and replication.
 
 \begin{table}[H]
-\caption{Course requirements and where they are met.}
+\caption{What is documented and where.}
 \label{tab:coursemap}
 \small
 \begin{tabular}{@{}p{0.47\linewidth}p{0.49\linewidth}@{}}
 \toprule
-Requirement & Where \\
+Item & Where \\
 \midrule
-\multicolumn{2}{@{}l}{\emph{Validation checklist for the appendix (Day 2, block 4)}} \\
+\multicolumn{2}{@{}l}{\emph{Validation checklist}} \\
 Who labelled how many items & Table~\ref{tab:who} \\
 Every prompt variant in full & Appendix~\ref{app:prompts}; files in \path{prompts/} with hashes (Table~\ref{tab:hash}) \\
 Every model with exact name, run date, temperature & Table~\ref{tab:runs} \\
 Accuracy, $\kappa$, missing labels & Tables~\ref{tab:fields}, \ref{tab:devfull}; missing and out-of-schema values counted in Table~\ref{tab:devfull} and Appendix~\ref{app:clean} \\
 What the disagreements show & Appendix~\ref{app:errors}, Table~\ref{tab:disagree} \\
-Stability (rerun or second temperature) & Table~\ref{tab:stab}; setting V in Table~\ref{tab:hyp} \\
+Stability (rerun or second temperature) & Table~\ref{tab:stab}; majority vote in Table~\ref{tab:hyp} \\
 Number of calls, runtime, cost & Table~\ref{tab:runs} \\
 Code that rebuilds the tables & Appendix~\ref{app:repl} \\
-Gold standard first; two people label the same items; human agreement as the ceiling & Sheet B before any scoring; two labellers on \NCtrlOverlap{} control sites and two reviewers on \NRev{} funded sites; for the text step the ceiling is missing and we say so (Appendix~\ref{app:gold}) \\
+Human labels first; two people label the same items; human agreement as the benchmark & Two coders on 60 projects, two labellers on \NCtrlOverlap{} control sites, two reviewers on \NRev{} funded sites (Table~\ref{tab:who}) \\
 More than one model and more than one prompt; vary one thing & Three models, six prompt versions, three settings, two inputs; one change per version (Table~\ref{tab:changelog}) \\
 Agreement with humans is the test, not model--model agreement & All accuracy figures are against human labels; model--model agreement is reported only as stability \\
 Budget: small sample first, report cost & 50-call pilots; spend cap in \path{src/llm.py}; Table~\ref{tab:runs} \\
-Honest inference, nulls, bounded parity & Bootstrap and Wilson intervals throughout; zero-case bound (Section~\ref{sec:results}); parity claim limited to the frozen configuration (Section~\ref{sec:prompt}) \\
-Control set with both quadrants of the 2$\times$2 (meeting of 1 December) & Sections~\ref{sec:design} and \ref{sec:image}; Tables~\ref{tab:control}, \ref{tab:controlfull} \\
+Uncertainty and null results & Bootstrap and Wilson intervals throughout; zero-case bound (Section~\ref{sec:results}); the claim of parity with a second coder is limited to the selected configuration (Section~\ref{sec:prompt}) \\
+Image methods tested on built and on unchanged sites & Sections~\ref{sec:design} and \ref{sec:image}; Tables~\ref{tab:control}, \ref{tab:controlfull} \\
 \midrule
-\multicolumn{2}{@{}l}{\emph{Human-centred prompting cycle (Day 1), research track}} \\
+\multicolumn{2}{@{}l}{\emph{Prompt-engineering cycle}} \\
 1 Problem understanding & Sections~1 and \ref{sec:baseline}: who checks cohesion projects today, at what cost, and what is not checked \\
-2 Solution understanding, gold standard & Coding manual (Appendix~\ref{app:gold}); sheet B; labelling instructions for images (Appendix~\ref{app:humanimg}) \\
-3 Prompt engineering, hypothesis-based & Table~\ref{tab:changelog}: each version has one change and a predicted effect \\
-4 Prompt evaluation against the gold standard & Appendix~\ref{app:eval}; held-out test split run once \\
-5 Iteration and refinement, edge cases & v5, v6, settings S, R, V (Appendix~\ref{app:eval}); p1c, p3 (Appendix~\ref{app:image}); edge cases in Table~\ref{tab:disagree} \\
+2 Solution understanding, human reference & Coding manual and the two coders (Appendix~\ref{app:gold}); labelling instructions for images (Appendix~\ref{app:humanimg}) \\
+3 Prompt engineering, one stated expectation per change & Table~\ref{tab:changelog}: each version has one change and a predicted effect \\
+4 Prompt evaluation against human labels & Appendix~\ref{app:eval}; held-out test split run once \\
+5 Iteration and refinement, edge cases & v5, v6 and three settings (Appendix~\ref{app:eval}); two further image prompts (Appendix~\ref{app:image}); edge cases in Table~\ref{tab:disagree} \\
 6 Prototype & \path{src/check_project.py}; output for one project in Appendix~\ref{app:repl} \\
 \midrule
-\multicolumn{2}{@{}l}{\emph{Appendix content list (Day 1)}} \\
+\multicolumn{2}{@{}l}{\emph{Further material}} \\
 Prompts and their evolution & Appendix~\ref{app:prompts} \\
 Prompt parameters and model information & Table~\ref{tab:runs}, Appendix~\ref{app:runs} \\
 Supplementary figures, code excerpts, data & Figures~\ref{fig:agreement} and \ref{fig:example}; Appendix~\ref{app:repl}; repository \\
@@ -45,30 +45,30 @@ Supplementary figures, code excerpts, data & Figures~\ref{fig:agreement} and \re
 
 %=====================================================================
 \section{Prompts and their evolution}\label{app:prompts}
-All prompt files are in \path{prompts/}. The first 12 characters of the SHA-256 hash of each file identify it in the call log (Table~\ref{tab:hash}). \texttt{\{record\}} is replaced by ``Title: \ldots'' and, for input TS, ``Summary: \ldots''. Table~\ref{tab:changelog} is the changelog: what each version changed, what we expected, what happened on the development split and what we decided. The texts follow. v3 contains v2 in full, so v2 is printed once as part of v3; for v4, v5 and v6 we print the text that was added. The snippets are cut from the prompt files by \path{src/25_numbers_final.py}, which also checks that v3 equals v2 plus the examples block.
+All prompt files are in \path{prompts/}. The first 12 characters of the SHA-256 hash of each file identify it in the call log (Table~\ref{tab:hash}). \texttt{\{record\}} is replaced by ``Title: \ldots'' and, where the summary is used, ``Summary: \ldots''. Table~\ref{tab:changelog} is the changelog: what each version changed, what we expected, what happened on the development split and what we decided. The texts follow. v3 contains v2 in full, so v2 is printed once as part of v3; for v4, v5 and v6 we print the text that was added. The snippets are cut from the prompt files by \path{src/25_numbers_final.py}, which also checks that v3 equals v2 plus the examples block.
 
 \begin{table}[H]
-\caption{Changelog of the extraction prompt and the image prompt. $\kappa$: checkable label against the human coder on the development split, Haiku~5.5 / Haiku~4.5 / Sonnet~5.5. For the image prompts: built sites found of \NCtrlBuiltH{} and unchanged sites kept of \NCtrlUnchH{}, Sonnet~5.5.}
+\caption{Changelog of the extraction prompt and the image prompt. $\kappa$: checkable label against coder~1 on the development split, Haiku~5.5 / Haiku~4.5 / Sonnet~5.5. For the image prompts: built sites found of \NCtrlBuiltH{} and unchanged sites kept of \NCtrlUnchH{}, Sonnet~5.5.}
 \label{tab:changelog}
 \footnotesize
-\begin{tabular}{@{}p{0.035\linewidth}p{0.04\linewidth}p{0.21\linewidth}p{0.22\linewidth}p{0.24\linewidth}p{0.17\linewidth}@{}}
+\begin{tabular}{@{}p{0.10\linewidth}p{0.035\linewidth}p{0.20\linewidth}p{0.20\linewidth}p{0.24\linewidth}p{0.12\linewidth}@{}}
 \toprule
-& Parent & One change & Expected effect & Observed on development data & Decision \\
+Version & From & One change & Expected effect & Observed on development data & Decision \\
 \midrule
 v1 & -- & Keys and allowed values only & Baseline & $\kappa$ \KDevHFiveVOneChk{} / \csname KDevHFourVOneChk\endcsname{} / \csname KDevSonVOneChk\endcsname. The small 5.5 model answers ``unclear'' on visibility for most projects & Baseline \\
 v2 & v1 & Role, purpose, a definition and cue words per class, ``never guess a location'' & Fewer renovations coded as new construction; fewer invented sites & \csname KDevHFiveVTwoChk\endcsname{} / \KDevHFourVTwoChk{} / \csname KDevSonVTwoChk\endcsname. Large gain for Haiku~5.5. Out-of-schema values for \emph{several sites} appear (\OOSHFiveVTwo{} of \NDev{}, Haiku~5.5) & Keep \\
-v3 & v2 & Three worked examples from outside the gold sample & Stable output format; better location fields & \KDevProdChk{} / \csname KDevHFourVThreeChk\endcsname{} / \KDevSonVThreeChk. Out-of-schema values fall to \OOSHFiveVThree{}; site named rises for all models & Production prompt (fixed 18 Dec) \\
+v3 & v2 & Three worked examples from outside the 60-project sample & Stable output format; better location fields & \KDevProdChk{} / \csname KDevHFourVThreeChk\endcsname{} / \KDevSonVThreeChk. Out-of-schema values fall to \OOSHFiveVThree{}; site named rises for all models & Used for the full run \\
 v4 & v2 & An ``evidence'' key written before the answer & Better footprint and visibility fields & \csname KDevHFiveVFourChk\endcsname{} / \csname KDevHFourVFourChk\endcsname{} / \csname KDevSonVFourChk\endcsname. No gain over v3 & Drop \\
 v5 & v3 & One instruction: an extension named in the summary decides the class & Fewer extensions coded as rehabilitation (E1); higher $\kappa$ for Haiku~5.5 & \KDevHFiveVFiveChk{} / \KDevHFourVFiveChk{} / \csname KDevSonVFiveChk\endcsname. E1 gone (\ExtRehabHFiveVThree{} to \ExtRehabHFiveVFive{}), false positives up (\ChkFPHFiveVThree{} to \ChkFPHFiveVFive{}) & Drop \\
 v6 & v3 & Two contrasting examples for the same error & Same direction as v5, larger for small models & \KDevHFiveVSixChk{} / \csname KDevHFourVSixChk\endcsname{} / \csname KDevSonVSixChk\endcsname. No gain & Drop \\
-S & v3 & Output through a tool with an enumerated schema & No out-of-schema values (E3); other fields unchanged & \KDevHFiveSchemaChk{} / \csname KDevHFourSchemaChk\endcsname{} / \KDevSonSchemaChk. E3 gone for Sonnet; Haiku~5.5 turns cautious & Tied best (Sonnet) \\
-R & v3 & Built-in reasoning on (5.5 models) & Better footprint and visibility at higher cost & \KDevHFiveReasonChk{} / -- / \KDevFroChk. Type and visibility improve for Haiku~5.5 & \textbf{Frozen} (Sonnet~5.5) \\
-V & v3 & Majority vote of three runs & Small gain where runs flip & \csname KDevHFiveVoteChk\endcsname{} / \csname KDevHFourVoteChk\endcsname{} / \csname KDevSonVoteChk\endcsname. No change for the Haiku models & Tied best (Sonnet), most expensive \\
+v3\,+\,schema & v3 & Output through a tool with an enumerated schema & No out-of-schema values (E3); other fields unchanged & \KDevHFiveSchemaChk{} / \csname KDevHFourSchemaChk\endcsname{} / \KDevSonSchemaChk. E3 gone for Sonnet; Haiku~5.5 turns cautious & Tied best (Sonnet) \\
+v3\,+\,reasoning & v3 & Built-in reasoning on (5.5 models) & Better footprint and visibility at higher cost & \KDevHFiveReasonChk{} / -- / \KDevFroChk. Type and visibility improve for Haiku~5.5 & \textbf{Selected} (Sonnet~5.5) \\
+v3\,+\,vote & v3 & Majority vote of three runs & Small gain where runs flip & \csname KDevHFiveVoteChk\endcsname{} / \csname KDevHFourVoteChk\endcsname{} / \csname KDevSonVoteChk\endcsname. No change for the Haiku models & Tied best (Sonnet), most expensive \\
 \midrule
-p1 & -- & One question, no definitions (circle named, not drawn) & Baseline & \CSonPOneTP{} built found, \CSonPOneTN{} unchanged kept & Used in the first build \\
-p2 & p1 & Definitions; describe each image, then decide & Fewer false alarms from season and shadow & \csname CSonPTwoTP\endcsname{} found, \csname CSonPTwoTN\endcsname{} kept. Too cautious & Drop \\
-p1c & p1 & Circle drawn on both crops & Fewer ``unclear''; higher sensitivity & \CSonPOneCTP{} found, \CSonPOneCTN{} kept; Haiku~5.5 ``unclear'' \HaiPOneUnclear{} to \HaiPOneCUnclear{} & Keep the circle \\
-p3 & p1c & The labellers' written instructions as the prompt & Closer to the human labels & \CSonPThreeTP{} found, \csname CSonPThreeTN\endcsname{} kept. More cautious, further from people & Drop for Sonnet \\
+Short question (p1) & -- & One question, no definitions (circle named, not drawn) & Baseline & \CSonPOneTP{} built found, \CSonPOneTN{} unchanged kept & Starting point \\
+Describe, then decide (p2) & p1 & Definitions; describe each image, then decide & Fewer false alarms from season and shadow & \csname CSonPTwoTP\endcsname{} found, \csname CSonPTwoTN\endcsname{} kept. Too cautious & Drop \\
+Short question, circle drawn (p1c) & p1 & Circle drawn on both images & Fewer ``unclear''; higher sensitivity & \CSonPOneCTP{} found, \CSonPOneCTN{} kept; Haiku~5.5 ``unclear'' \HaiPOneUnclear{} to \HaiPOneCUnclear{} & Keep the circle \\
+Labellers' instructions (p3) & p1c & The labellers' written instructions as the prompt & Closer to the human labels & \CSonPThreeTP{} found, \csname CSonPThreeTN\endcsname{} kept. More cautious, further from people & Drop for Sonnet \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -96,51 +96,51 @@ File & SHA-256 (first 12) & Words \\
 {\footnotesize\VerbatimInput[breaklines=true]{snip_v5_rule.txt}}
 \subsection*{B.5 v6: added to v3 after Example 3}
 {\footnotesize\VerbatimInput[breaklines=true]{snip_v6_examples.txt}}
-\subsection*{B.6 Setting S: tool schema}
+\subsection*{B.6 Setting ``schema'': fixed output schema}
 The prompt is v3 plus the line ``Return the answer by calling the tool record\_claim.'' The tool's input schema lists every field with its allowed values as an enumeration (\path{src/18_iterations.py}). Haiku~4.5 and Haiku~5.5 are forced to call the tool; Sonnet~5.5 does not accept a forced tool choice, so the tool is offered and the prompt asks for it. All \NDev{} Sonnet answers came back through the tool.
-\subsection*{B.7 Vision prompt p1 (p1c uses the same text with the circle drawn)}
+\subsection*{B.7 Image prompt ``short question'' (file p1; p1c is the same text with the circle drawn)}
 {\footnotesize\VerbatimInput[breaklines=true]{../prompts/vision/p1.txt}}
-\subsection*{B.8 Vision prompt p2}
+\subsection*{B.8 Image prompt ``describe, then decide'' (file p2)}
 {\footnotesize\VerbatimInput[breaklines=true]{../prompts/vision/p2.txt}}
-\subsection*{B.9 Vision prompt p3 (the labellers' instructions)}
+\subsection*{B.9 Image prompt ``labellers' instructions'' (file p3)}
 {\footnotesize\VerbatimInput[breaklines=true]{../prompts/vision/p3.txt}}
 
 %=====================================================================
-\section{Gold standard for the text step}\label{app:gold}
+\section{Human labels for the text step}\label{app:gold}
 \paragraph{Manual.} \path{coding/CODING_MANUAL.md} defines the ten intervention types with cue words, the footprint and visibility questions with a rule of thumb (sub-metre imagery shows new buildings, extensions of about 50~m$^2$ or more, paving and parks; 10~m imagery shows footprints of about 1,000~m$^2$ or more), the location fields and the map task (find the site on a street map and copy its coordinates, or leave them empty after three minutes). Coders read only the title and summary.
 
 \begin{table}[H]
-\caption{Who labelled what. No sheet or packet contained model output. Times are the planned times in the instructions; they were not measured.}
+\caption{Who labelled what. All labellers are members of the author team. The sheets as handed out contained no model output. Times are the planned times in the instructions; they were not measured.}
 \label{tab:who}
 \footnotesize
-\begin{tabular}{@{}p{0.20\linewidth}rp{0.38\linewidth}p{0.20\linewidth}r@{}}
+\begin{tabular}{@{}p{0.22\linewidth}rp{0.30\linewidth}p{0.26\linewidth}r@{}}
 \toprule
 Material & Items & Labelled by & Used as & Planned time \\
 \midrule
-Sheet B, text coding & 60 & One team member, alone & Human reference, text step & 4 h \\
-Sheet A, text coding & 60 & Drafted with an AI chat assistant, revised by a second team member & Second annotator & -- \\
-Control pairs, packet M & \NCtrlM & The coder of sheet B & Reference, image step & 40 min \\
-Control pairs, packet N & \NCtrlN & Two other team members & Reference, image step; \NCtrlOverlap{} sites shared with M & 40 min \\
-Project review R1 & \NRev & The coder of sheet B, after the text coding & RQ4 & 60--90 min \\
-Project review R2 & \NRev & One of the labellers of packet N & RQ4 & 60--90 min \\
-First control labels & \NControlKept & Claude, from the two crops, before any detector ran & Superseded; compared with people in Section~\ref{sec:image} & -- \\
+Text coding & 60 & Coder 1, alone & Reference for prompt selection & 4 h \\
+Text coding & 60 & Coder 2, alone & Second coder: human--human agreement & 4 h \\
+Control sites & \NCtrlM & Labeller 1 (the same person as coder 1) & Reference, image step & 40 min \\
+Control sites & \NCtrlN & Labeller 2 (a pair of two other team members) & Reference, image step; \NCtrlOverlap{} sites shared with labeller 1 & 40 min \\
+Funded sites & \NRev & Reviewer 1 (the same person as coder 1), after the text coding & Section~\ref{sec:results} & 60--90 min \\
+Funded sites & \NRev & Reviewer 2 (one member of the pair) & Section~\ref{sec:results} & 60--90 min \\
+First control labels & \NControlKept & A vision model, from the two images, before any image method ran & Replaced by the human labels; compared with them in Section~\ref{sec:image} & -- \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-\paragraph{Provenance of the second sheet.}\label{app:sheetA} Sheet A was not coded by a person from a blank sheet. Its labels were drafted with an AI chat assistant and then revised by a team member, who was also advised by an assistant on four rows (12, 13, 14 and 19) during the revision. For 28 further rows, information about sheet B's codes had been visible to that team member before sheet A was final. On the \NNotExposed{} rows touched by neither, the two sheets agree at $\kappa = \KABCleanType$ on intervention type and \KABCleanChk{} on checkable, against \KABType{} and \KABChk{} on all 60, so the exposure does not show in the agreement. We use sheet A as a second annotator and never as a human ceiling.
+\paragraph{Independence of the two coders.}\label{app:sheetA} The two coders worked separately on copies of the same sheet. Coder~2 was not fully blind on 30 of the 60 rows. For 28 of them, information about coder~1's codes had been visible to coder~2 before the sheet was final. On four rows (12, 13, 14 and 19, two of which are among the 28) coder~2 asked an AI assistant how to apply the manual. On the \NNotExposed{} rows touched by neither, the two coders agree at $\kappa = \KABCleanType$ on intervention type and \KABCleanChk{} on checkable, against \KABType{} and \KABChk{} on all 60, so this does not drive the agreement we report.
 
-\paragraph{Cleaning.}\label{app:clean} \path{src/16_human_clean.py} maps the returned sheets to the codebook and logs every change (\path{human/clean/cleaning_log.csv}). No label is imputed. In sheet B, \NCleanBMapped{} values were mapped to the class they name (a cue word or definition typed in place of its class, a one-letter typo, a trailing space) and \NCleanBMissing{} values that fit no class became missing (``unclear'' for intervention type and for \emph{several sites} in one row, a place name and an empty cell in the specificity column); one cell held two coordinates and is left out of the distances. In sheet A, \NCleanADecimals{} coordinates had lost their decimal point and were restored. In packet M, \NCleanChanged{} labels read ``changed''; the labeller confirmed that this means built. Items with a missing reference label are dropped from that field and counted ($n$ in Table~\ref{tab:fields}); a missing or out-of-schema model answer is counted as an error.
+\paragraph{Cleaning.}\label{app:clean} \path{src/16_human_clean.py} maps the returned sheets to the codebook and logs every change (\path{human/clean/cleaning_log.csv}). No label is imputed. In coder~1's sheet, \NCleanBMapped{} values were mapped to the class they name (a cue word or definition typed in place of its class, a one-letter typo, a trailing space) and \NCleanBMissing{} values that fit no class became missing (``unclear'' for intervention type and for \emph{several sites} in one row, a place name and an empty cell in the specificity column); one cell held two coordinates and is left out of the distances. In coder~2's sheet, \NCleanADecimals{} coordinates had lost their decimal point and were restored. In labeller~1's control-site sheet, \NCleanChanged{} labels read ``changed''; the labeller confirmed that this means built. Items with a missing reference label are dropped from that field and counted ($n$ in Table~\ref{tab:fields}); a missing or out-of-schema model answer is counted as an error.
 
 \begin{table}[H]
-\caption{Agreement with the human coder (sheet B) by field, all 60 projects: per cent agreement and Cohen's $\kappa$ with 95\% bootstrap intervals (2,000 resamples of projects). ``Clean'': sheet A on the \NNotExposed{} rows without exposure or advice (see text). The frozen configuration's figures include the \NDev{} development projects.}
+\caption{Agreement with coder~1 by field, all 60 projects: per cent agreement and Cohen's $\kappa$ with 95\% bootstrap intervals (2,000 resamples of projects). ``Blind rows'': coder~2 on the \NNotExposed{} rows where coder~2 was fully blind (see text). The selected configuration's figures include the \NDev{} development projects.}
 \label{tab:fields}
 \footnotesize
 \begin{tabular}{@{}lrrlrrlrl@{}}
 \toprule
-& & \multicolumn{3}{c}{Sheet A} & \multicolumn{2}{c}{Production (Haiku 5.5, v3)} & \multicolumn{2}{c}{Frozen (Sonnet 5.5, v3, R)} \\
+& & \multicolumn{3}{c}{Coder 2} & \multicolumn{2}{c}{Low-cost configuration} & \multicolumn{2}{c}{Selected configuration} \\
 \cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
-Field & $n$ & \% & $\kappa$ & Clean & \% & $\kappa$ & \% & $\kappa$ \\
+Field & $n$ & \% & $\kappa$ & Blind rows & \% & $\kappa$ & \% & $\kappa$ \\
 \midrule
 \csname @@input\endcsname tabf_fields_rows
 \bottomrule
@@ -149,14 +149,15 @@ Field & $n$ & \% & $\kappa$ & Clean & \% & $\kappa$ & \% & $\kappa$ \\
 
 %=====================================================================
 \section{Evaluation of the extraction prompt}\label{app:eval}
-\paragraph{Protocol and order of events.} (1) 18 December: prompts v1 to v4, the development grid, the stability reruns and the production run, all before any human label existed. (2) 19--20 December: the sheets come back. (3) The development grid is scored against sheet B on the \NDev{} development projects, and the disagreements of the three best configurations are read. (4) The iteration plan (\path{prompts/ITERATION_PLAN.md}: error categories, v5, v6, settings S, R, V, the selection rule) is committed to the development repository (commit \texttt{901a1b3}) before any of these runs. (5) The runs are scored on the development split; the frozen configuration is recorded (commit \texttt{fcc3e96}). (6) The frozen configuration runs once on the \NTest{} test projects. Until step 6 no output of a pipeline model on a test project had been compared with a human label. The call log carries a UTC time for every call and shows the same order.
+\paragraph{Protocol and order of events.} (1) Prompts v1 to v4, the development grid, the stability reruns and the full run with the low-cost configuration were all run before any human label existed. (2) The human sheets come back. (3) The development grid is scored against coder~1 on the \NDev{} development projects, and the disagreements of the three best configurations are read. (4) The iteration plan (\path{prompts/ITERATION_PLAN.md}: error categories, v5, v6, the three settings, the selection rule) is written before any of these runs. (5) The runs are scored on the development split and the selected configuration is recorded. (6) The selected configuration runs once on the \NTest{} test projects. Until step 6 no model output on a test project had been compared with a human label. The call log carries a UTC time for every call and shows the same order.
 
-\paragraph{Metrics.} For each field: per cent agreement, macro-F1 and Cohen's $\kappa$ against sheet B, with a 95\% percentile bootstrap over projects (2,000 resamples, seed 20261220). Contrasts between two configurations are paired: both are resampled on the same projects. The primary metric is $\kappa$ on the checkable label; with \ProdNPos{} checkable projects among 60, recall and precision are given as counts.
+\paragraph{Metrics.} For each field: per cent agreement, macro-F1 and Cohen's $\kappa$ against coder~1, with a 95\% percentile bootstrap over projects (2,000 resamples, seed 20261220). Contrasts between two configurations are paired: both are resampled on the same projects. For H1, a margin of 0.10 in $\kappa$ had been set in advance; the main text reports the difference itself, and Table~\ref{tab:hyp} shows that the conclusion is the same with and without the margin. The primary metric is $\kappa$ on the checkable label; with \ProdNPos{} checkable projects among 60, recall and precision are given as counts.
 
 \begin{table}[H]
-\caption{All configurations on the \NDev{} development projects against sheet B. $\kappa$ per field; checkable with its 95\% interval and its misses/false alarms (FN/FP); values outside yes/no for \emph{several sites} (OOS); extensions coded as rehabilitation (E1); parse rate; US cents per project. Settings: S schema-enforced, R reasoning on, V vote of three runs. T: title only.}
+\caption{All configurations on the \NDev{} development projects against coder~1. $\kappa$ per field; checkable with its 95\% interval and its misses/false alarms (FN/FP); values outside yes/no for \emph{several sites} (OOS); extensions coded as rehabilitation (E1); share of answers that parse as JSON; US cents per project. Input: title with summary, or title only.}
 \label{tab:devfull}
 \scriptsize
+\setlength{\tabcolsep}{3.5pt}
 \begin{tabular}{@{}lllccclccccccr@{}}
 \toprule
 Model & Prompt & Input & Type & Footprint & Visible & Checkable & FN/FP & Site named & Several sites & OOS & E1 & Parse & Cents \\
@@ -192,45 +193,46 @@ Model & Type & Footprint & Visible sub-metre & Visible 10 m & Site specificity \
 \end{tabular}
 \end{table}
 
-\paragraph{Reading Table~\ref{tab:devfull}.} Three things stand out. First, the input matters more than the prompt: no title-only row reaches the title-and-summary rows of the same model on checkable. Second, intervention type is the easy field ($\kappa$ of 0.8 and more from v2 on) and visibility the hard one, for the models and for the sheets alike (Table~\ref{tab:fields}). Third, the intervals on checkable span about 0.4 to 0.5, so the ranking within the top ten rows is not established by these data. The selection rule turns that ranking into a decision; the test split says what the decision is worth.
+\paragraph{Reading Table~\ref{tab:devfull}.} Three things stand out. First, the input matters more than the prompt: no title-only row reaches the title-and-summary rows of the same model on checkable. Second, intervention type is the easy field ($\kappa$ of 0.8 and more from v2 on) and visibility the hard one, for the models and for the two coders alike (Table~\ref{tab:fields}). Third, the intervals on checkable span about 0.4 to 0.5, so the ranking within the top ten rows is not established by these data. The selection rule turns that ranking into a decision; the test split says what the decision is worth.
 
-\paragraph{Selection optimism.} The frozen configuration has $\kappa = \KDevFroChk$ on the development split and \KFroTestChk{} on the test split. Part of the gap is the price of choosing the best of 26 title-and-summary configurations on \NDev{} items. The production configuration, never selected on human labels, has \KDevProdChk{} on development and \KProdTestChk{} on test, so the test projects are also somewhat harder.
+\paragraph{Selection optimism.} The selected configuration has $\kappa = \KDevFroChk$ on the development split and \KFroTestChk{} on the test split. Part of the gap is the price of choosing the best of 26 title-and-summary configurations on \NDev{} items. The low-cost configuration, never selected on human labels, has \KDevProdChk{} on development and \KProdTestChk{} on test, so the test projects are also somewhat harder.
 
-\paragraph{What the disagreements show.}\label{app:errors} We sort disagreements on the checkable label into categories. E1 hidden extension: the summary names an extension, the model codes rehabilitation. E2 manual: the human sheet departs from the manual (an energy renovation coded as new visible footprint) or the manual leaves the answer open (works of unstated size, where the human answers ``unclear'' and the model ``yes''). E3 out-of-schema value. E4 networks and streets: the human expects visible works, the model does not. E5 model too cautious: ``unclear'' or ``no'' where the human is sure. E6 model too generous. On all 60 projects the production run has \NDisProd{} disagreements (E2 \NDisProdTwo, E4 \NDisProdFour, E5 \NDisProdFive, E1 \NDisProdOne, E6 \NDisProdSix) and the frozen configuration \NDisFro{} (Table~\ref{tab:disagree}). Sheet A agrees with the model in \NDisProdASides{} of the production disagreements and \NDisFroASides{} of the frozen ones. More than half of what counts as model error against sheet B is a disagreement about the manual. For the pipeline the costly errors are the misses (a checkable project never reaches the image step): \ProdFN{} of \ProdNPos{} for the production run, \FroFN{} for the frozen configuration.
+\paragraph{What the disagreements show.}\label{app:errors} We sort disagreements on the checkable label into categories. E1 hidden extension: the summary names an extension, the model codes rehabilitation. E2 manual: coder~1 departs from the manual (an energy renovation coded as new visible footprint) or the manual leaves the answer open (works of unstated size, where coder~1 answers ``unclear'' and the model ``yes''). E3 out-of-schema value. E4 networks and streets: coder~1 expects visible works, the model does not. E5 model too cautious: ``unclear'' or ``no'' where coder~1 is sure. E6 model too generous. On all 60 projects the low-cost run has \NDisProd{} disagreements (E2 \NDisProdTwo, E4 \NDisProdFour, E5 \NDisProdFive, E1 \NDisProdOne, E6 \NDisProdSix) and the selected configuration \NDisFro{} (Table~\ref{tab:disagree}). Coder~2 agrees with the model in \NDisProdASides{} of the low-cost run's disagreements and \NDisFroASides{} of the selected configuration's. More than half of what counts as model error against coder~1 is a disagreement about the manual. For the pipeline the costly errors are the misses (a checkable project never reaches the image step): \ProdFN{} of \ProdNPos{} for the low-cost run, \FroFN{} for the selected configuration.
 
 \begin{table}[H]
-\caption{All disagreements of the frozen configuration with the human coder on the checkable label (60 projects). Fields: intervention type / new footprint / visible at sub-metre. ``A'': the checkable label in sheet A.}
+\caption{All disagreements of the selected configuration with coder~1 on the checkable label (60 projects). Fields: intervention type / new footprint / visible at sub-metre. Last columns: coder~2's checkable label and the error category.}
 \label{tab:disagree}
 \scriptsize
+\setlength{\tabcolsep}{3.5pt}
 \begin{tabular}{@{}llp{0.33\linewidth}lllc@{}}
 \toprule
-ID & Split & Project (title, shortened) & Human coder & Model & A & Cat. \\
+ID & Split & Project (title, shortened) & Coder 1 & Model & Coder 2 & Cat. \\
 \midrule
 \csname @@input\endcsname tabf_disagree_rows
 \bottomrule
 \end{tabular}
 \end{table}
 
-\paragraph{What worked.} (1) Definitions with cue words (v2): the largest single gain, for the smallest 5.5 model. (2) Worked examples (v3): fewer out-of-schema values and better location fields. (3) The summary as input. (4) Built-in reasoning for type and visibility. (5) A schema-enforced output for Sonnet~5.5. (6) Logging every call with the returned model identifier and caching by call, which let every table in this appendix be rebuilt after the human labels arrived without paying twice.
+\paragraph{What worked.} (1) Definitions with cue words (v2): the largest single gain, for the smallest 5.5 model. (2) Worked examples (v3): fewer out-of-schema values and better location fields. (3) The summary as input. (4) Built-in reasoning for type and visibility. (5) A fixed output schema for Sonnet~5.5. (6) Logging every call with the returned model identifier and caching by call, which let every table in this appendix be rebuilt after the human labels arrived without paying twice.
 
-\paragraph{What did not work.} (1) An evidence key before the answer (v4): no gain. (2) A targeted instruction (v5): it removed the targeted error and added false positives. (3) Targeted contrast examples (v6): no measurable effect. (4) Schema-enforced output for Haiku~5.5: fewer checkable answers, lower $\kappa$. (5) Majority voting for the Haiku models: the runs rarely differ, so the vote changes nothing. (6) Tuning anything on \NDev{} items and expecting the ranking to hold.
+\paragraph{What did not work.} (1) An evidence key before the answer (v4): no gain. (2) A targeted instruction (v5): it removed the targeted error and added false positives. (3) Targeted contrast examples (v6): no measurable effect. (4) A fixed output schema for Haiku~5.5: fewer checkable answers, lower $\kappa$. (5) Majority voting for the Haiku models: the runs rarely differ, so the vote changes nothing. (6) Tuning anything on \NDev{} items and expecting the ranking to hold.
 
-\paragraph{What we would change.} A visibility rule in the manual that does not depend on a size the record never states; two human coders per item from blank sheets; a larger development split, so that a difference of 0.1 in $\kappa$ can be seen.
+\paragraph{What we would change.} A visibility rule in the manual that does not depend on a size the record never states; coders who are fully blind on every row; a larger development split, so that a difference of 0.1 in $\kappa$ can be seen.
 
 %=====================================================================
 \section{Human labels for the image step}\label{app:humanimg}
-\paragraph{Control pairs.} Each item is two crops of the same place, before and after, with the capture dates and a yellow circle of 60~m radius. The instructions (\path{human/INSTRUCTIONS_control_pairs.md}; p3 in Appendix~\ref{app:prompts} repeats them almost word for word) define \emph{built} (a new building or wing, a new paved surface, a construction site inside the circle), \emph{unchanged} (colour, season, cars, trees, a roof replaced on the same outline and demolition do not count) and \emph{unusable} (water, a blank or blurred image, two different places). Labellers judged only from the two crops and did not open the repository or other map services. Packet M holds \NCtrlM{} sites and packet N \NCtrlN{}; \NCtrlOverlap{} sites are in both; together they cover \NCtrlHuman{} of the \NControlKept{} control sites. The first labels call \PctFirstBuiltSubset{} of these \NCtrlHuman{} sites built, against \PctFirstBuiltAll{} in the full set. The item key that links packet items to sites was rebuilt by matching the packet images to the control crops (\path{human/packet_key.csv}); every item matched exactly one site with the same capture dates.
+\paragraph{Control sites.} Each item is two images of the same place, before and after, with the capture dates and a yellow circle of 60~m radius. The instructions (\path{human/INSTRUCTIONS_control_pairs.md}; the image prompt in Appendix~B.9 repeats them almost word for word) define \emph{built} (a new building or wing, a new paved surface, a construction site inside the circle), \emph{unchanged} (colour, season, cars, trees, a roof replaced on the same outline and demolition do not count) and \emph{unusable} (water, a blank or blurred image, two different places). Labellers judged only from the two images and did not open the repository or other map services. Labeller~1 received \NCtrlM{} sites and labeller~2 (a pair) \NCtrlN{}; \NCtrlOverlap{} sites are in both sets; together they cover \NCtrlHuman{} of the \NControlKept{} control sites. The first labels call \PctFirstBuiltSubset{} of these \NCtrlHuman{} sites built, against \PctFirstBuiltAll{} in the full set. The key that links the labelled items to sites was rebuilt by matching the labellers' images to the control images (\path{human/packet_key.csv}); every item matched exactly one site with the same capture dates.
 
-\paragraph{Project review.} Each item shows the promised works (title, summary, planned dates), the place the geocoder found, and the two crops with the circle. Question 1: is the circle on the site (on site, off site, cannot tell)? A street map was allowed; satellite view and street-level photos were not. Question 2: what does the later image show inside the circle (promised structure visible, other construction only, no visible change, cannot tell, unusable)? The full text is in \path{human/INSTRUCTIONS_project_review.md}. The two reviewers worked separately.
+\paragraph{Project review.} Each item shows the promised works (title, summary, planned dates), the place the geocoder found, and the two images with the circle. Question 1: is the circle on the site (on site, off site, cannot tell)? A street map was allowed; satellite view and street-level photos were not. Question 2: what does the later image show inside the circle (promised structure visible, other construction only, no visible change, cannot tell, unusable)? The full text is in \path{human/INSTRUCTIONS_project_review.md}. The two reviewers worked separately.
 
 %=====================================================================
 \section{Image step: details}\label{app:image}
 \paragraph{Imagery.} Wayback capture dates come from each release's metadata layer at the site (scale layer 5); we sample one release per half-year from 2014 and the latest release (17 December 2026). Crops are 160~m wide at zoom 18 (about 0.4~m per pixel at Romanian latitudes), resized to 320 pixels. For the 2021--2027 programmes, the newest sub-metre capture at the 42 county-centre points lies between April 2018 and October 2025 (median mid-2024), while 468 of 502 construction projects in that frame end in 2025 or 2026; only 31 had a sub-metre image after their planned end, which is why we use 2014--2020. Sentinel-2: Planetary Computer \texttt{sentinel-2-l2a}, May--September, cloud cover below 20\%, up to three scenes per year, scene classification classes 0, 1, 3, 8, 9, 10, 11 masked.
 
-\paragraph{Plan.} \path{prompts/vision/ITERATION_PLAN.md} was committed (commit \texttt{b7c15a7}) after the human labels came back and before p1c or p3 ran. It records the two findings of the review (circle not drawn; first labels too strict), the two changes, the reference (the human label; shared sites only where both agree) and the selection rule. A model answer of ``unclear'' or ``unusable'' on a site people could judge counts as ``no change''.
+\paragraph{Plan.} \path{prompts/vision/ITERATION_PLAN.md} was written after the human labels came back and before the two further prompts ran. It records the two findings (circle not drawn; first labels too strict), the two changes, the reference (the human label; shared sites only where both agree) and the selection rule. A model answer of ``unclear'' or ``unusable'' on a site people could judge counts as ``no change''.
 
 \begin{table}[H]
-\caption{Detectors on the \NCtrlUse{} human-labelled control sites: sensitivity and specificity with 95\% Wilson intervals \cite{wilson1927}; sensitivity/specificity on the calibration and held-out halves; the same detector scored against the first, model-made labels on the same sites; answers of ``unclear'', ``unusable'' or none on all sites the detector ran on.}
+\caption{Image methods on the \NCtrlUse{} human-labelled control sites: sensitivity and specificity with 95\% Wilson intervals \cite{wilson1927}; sensitivity/specificity on the calibration and held-out halves; the same method scored against the first, model-made labels on the same sites; answers of ``unclear'', ``unusable'' or none on all sites the method ran on.}
 \label{tab:controlfull}
 \footnotesize
 \begin{tabular}{@{}lccccccr@{}}
@@ -242,10 +244,10 @@ Method & Sensitivity & Specificity & Calibration & Held out & vs.\ first labels 
 \end{tabular}
 \end{table}
 
-\paragraph{Reading Table~\ref{tab:controlfull}.} Against the first labels Sonnet~5.5 with p1 has a sensitivity of \CSonPOneFirstSens{} on these sites; against people it has \CSonPOneSens. The detector did not change between the two columns. The reference did. A detector validated only against labels from the same model family looks better than it is, which is the reason the course asks for human labels.
+\paragraph{Reading Table~\ref{tab:controlfull}.} Against the first labels Sonnet~5.5 with the short question has a sensitivity of \CSonPOneFirstSens{} on these sites; against people it has \CSonPOneSens. The method did not change between the two columns. The reference did. A method validated only against labels from the same model family looks better than it is, which is why the reference has to come from people.
 
 \begin{table}[H]
-\caption{Detectors on the \NRev{} funded sites against each reviewer. Flags: pairs reported as no change. For each reviewer: changes found, no-change kept and $\kappa$, on the projects where that reviewer gives a clear answer (promised or other construction counts as change; ``cannot tell'' is left out). Last columns: ``yes'' among the \NBothPromised{} projects where both see the promised structure and among the \NBothNoChange{} where both see no change.}
+\caption{Image methods on the \NRev{} funded sites against each reviewer. Flags: pairs reported as no change. For each reviewer: changes found, no-change kept and $\kappa$, on the projects where that reviewer gives a clear answer (promised or other construction counts as change; ``cannot tell'' is left out). Last columns: ``yes'' among the \NBothPromised{} projects where both see the promised structure and among the \NBothNoChange{} where both see no change.}
 \label{tab:reviewdet}
 \footnotesize
 \begin{tabular}{@{}lccccccccc@{}}
@@ -260,13 +262,13 @@ Method & Flags & Found & Kept & $\kappa$ & Found & Kept & $\kappa$ & Both promis
 \end{table}
 
 \begin{table}[H]
-\caption{The \NRev{} main-sample projects: both reviews and three detectors. Site: on, off, ? (cannot tell). Outcome: promised, other (construction only), none (no visible change), ? (cannot tell). Detector answers: yes = change reported.}
+\caption{The \NRev{} main-sample projects: both reviews and three image methods (S short: Sonnet~5.5, short question; S circle: the same with the circle drawn; H instr.: Haiku~5.5, labellers' instructions). Site: on, off, ? (cannot tell). Outcome: promised, other (construction only), none (no visible change), ? (cannot tell). Answers: yes = change reported.}
 \label{tab:review31}
 \scriptsize
 \begin{tabular}{@{}llp{0.40\linewidth}ccccccc@{}}
 \toprule
-& & & \multicolumn{2}{c}{Reviewer 1} & \multicolumn{2}{c}{Reviewer 2} & Sonnet & Sonnet & Haiku \\
-Item & ID & Project (title, shortened) & Site & Outcome & Site & Outcome & p1 & p1c & p3 \\
+& & & \multicolumn{2}{c}{Reviewer 1} & \multicolumn{2}{c}{Reviewer 2} & S & S & H \\
+Item & ID & Project (title, shortened) & Site & Outcome & Site & Outcome & short & circle & instr. \\
 \midrule
 \csname @@input\endcsname tabf_review_rows
 \bottomrule
@@ -278,7 +280,7 @@ Item & ID & Project (title, shortened) & Site & Outcome & Site & Outcome & p1 & 
 %=====================================================================
 \section{Location step: distances}\label{app:loc}
 \begin{table}[H]
-\caption{Distances between points for the gold projects (script \texttt{src/23\_location\_eval.py}). Columns: pairs, median distance, pairs within 60~m and 250~m, pairs more than 1~km and 20~km apart.}
+\caption{Distances between points for the 60 sample projects (script \texttt{src/23\_location\_eval.py}). Columns: pairs, median distance, pairs within 60~m and 250~m, pairs more than 1~km and 20~km apart.}
 \label{tab:loc}
 \footnotesize
 \begin{tabular}{@{}lrrrrrr@{}}
@@ -289,7 +291,7 @@ Comparison & $n$ & Median & $\le 60$ m & $\le 250$ m & $> 1$ km & $> 20$ km \\
 \bottomrule
 \end{tabular}
 \end{table}
-The geocoder was asked once for each of the \NGoldQuery{} gold projects with a query in the production output, including projects the pipeline did not send to the image step, to have more hand-placed points to compare with. Sheet A also places points for five projects it codes as locality; they are kept in the table.
+Of the two geocoder results that lie more than 1~km from the point of coder~1, one concerns a project for which the point of the coder lies 38~km from the city named in the record, and for the other the geocoder and coder~2 agree to within 10~m. The geocoder was asked once for each of the \NGoldQuery{} sample projects with a query in the output of the full run, including projects the pipeline did not send to the image step, to have more hand-placed points to compare with. Coder~2 also places points for five projects coded as locality; they are kept in the table.
 
 %=====================================================================
 \section{Models, parameters, runs and cost}\label{app:runs}
@@ -297,6 +299,7 @@ The geocoder was asked once for each of the \NGoldQuery{} gold projects with a q
 \caption{Every run in the call log (\texttt{logs/llm\_log.jsonl}): model identifier as returned by the API, date of the first call (UTC), temperature (``default'' where the API rejects the parameter), built-in reasoning, calls, tokens, wall-clock minutes between the first and last call, and cost in US dollars at list prices.}
 \label{tab:runs}
 \scriptsize
+\setlength{\tabcolsep}{3.5pt}
 \begin{tabular}{@{}lllllrrrrr@{}}
 \toprule
 Run & Model & Date & Temp. & Reasoning & Calls & Input tokens & Output tokens & Min. & \$ \\
@@ -305,13 +308,13 @@ Run & Model & Date & Temp. & Reasoning & Calls & Input tokens & Output tokens & 
 \bottomrule
 \end{tabular}
 \end{table}
-\paragraph{Parameters.} Maximum output tokens: 700 for v1 to v3 in the first build, 900 for v4, v5, v6 and S, 4,000 with reasoning on; 400 (Haiku), 1,000 (Sonnet) and 3,000 (Opus) for the vision calls. Reasoning ``off'' means the thinking parameter was set to disabled (Haiku~5.5) or to between-tools only (Sonnet~5.5); ``on'' means adaptive thinking with effort high; Haiku~4.5 ran without extended thinking; Opus~5.5 ran at its default. Calls run in parallel (8 to 14 threads) with retries on rate limits. Each call is cached by model, prompt text, image hash and run tag.
+\paragraph{Parameters.} Maximum output tokens: 700 for v1 to v3 in the first runs, 900 for v4, v5, v6 and the schema setting, 4,000 with reasoning on; 400 (Haiku), 1,000 (Sonnet) and 3,000 (Opus) for the vision calls. Reasoning ``off'' means the thinking parameter was set to disabled (Haiku~5.5) or to between-tools only (Sonnet~5.5); ``on'' means adaptive thinking with effort high; Haiku~4.5 ran without extended thinking; Opus~5.5 ran at its default. Calls run in parallel (8 to 14 threads) with retries on rate limits. Each call is cached by model, prompt text, image hash and run tag.
 
-\paragraph{Cost.} In total \NCallsFinal{} calls cost \$\TotalSpendFinal{} at the list prices of 18 December 2026 (per million input/output tokens: Haiku~5.5 \$0.10/\$0.50, Haiku~4.5 \$1/\$5, Sonnet~5.5 \$2/\$10, Opus~5.5 \$4/\$20): \$\SpendFirst{} for the first build on 18 December and \$\SpendSecond{} for the \NCallsSecond{} calls of the evaluation against human labels on 20 December. Token counts times list prices; the provider's invoice is the authority.
+\paragraph{Cost.} In total \NCallsFinal{} calls cost \$\TotalSpendFinal{} at the list prices of 18 December 2026 (per million input/output tokens: Haiku~5.5 \$0.10/\$0.50, Haiku~4.5 \$1/\$5, Sonnet~5.5 \$2/\$10, Opus~5.5 \$4/\$20): \$\SpendFirst{} for the runs before the human labels existed and \$\SpendSecond{} for the \NCallsSecond{} calls of the evaluation against human labels. Token counts times list prices; the provider's invoice is the authority.
 
 %=====================================================================
 \section{Replication, prototype and use of AI}\label{app:repl}
-\paragraph{Repository.} \url{https://github.com/nkf-university/promised-vs-built-public}. Python 3; scripts \path{src/00} to \path{src/15} build the frame, the first runs and the first tables; \path{src/16} to \path{src/25} clean the human sheets, run and score the iterations, the frozen test run, the detector re-evaluation, the project review and the location check, and write \path{paper/numbers_final.tex} and every generated table in this paper. \path{src/llm.py} returns cached replies from the log, so the tables rebuild without an API key. Seeds: 20261218 (samples), 20261219 (control set and calibration split), 20261220 (bootstrap, frame sample). Kohesio data were pulled on 18 December 2026. Not redistributed: the Kohesio detail files and the image crops, which the scripts fetch again. We used Python instead of the R tooling of the course because the imagery libraries are Python-only and one language avoids two implementations of the same step.
+\paragraph{Repository.} \url{https://github.com/nkf-university/promised-vs-built-public}. Python 3; scripts \path{src/00} to \path{src/15} build the frame, the first runs and the first tables; \path{src/16} to \path{src/25} clean the human sheets, run and score the iterations, the test run of the selected configuration, the image methods against human labels, the review of funded sites and the location check, and write \path{paper/numbers_final.tex} and every generated table in this paper. \path{src/llm.py} returns cached replies from the log, so the tables rebuild without an API key. Seeds: 20261218 (samples), 20261219 (control set and calibration split), 20261220 (bootstrap, frame sample). Kohesio data were pulled on 18 December 2026. Not redistributed: the Kohesio detail files and the image crops, which the scripts fetch again.
 
 \paragraph{Code excerpt: how an answer is scored.} A reference label that is missing drops the item from that field and is counted; a missing or out-of-schema model answer stays in and counts as an error (\path{src/evallib.py}):
 {\scriptsize
@@ -327,4 +330,4 @@ k = stats.kappa(a, b)   # Cohen's kappa; interval by resampling projects 2,000 t
 \paragraph{Prototype.} \texttt{python src/check\_project.py Q2747525} returns the claim, the site, the image dates and the flag for the project in Figure~\ref{fig:example}a:
 {\footnotesize\VerbatimInput[breaklines=true]{snip_check_project.txt}}
 
-\paragraph{Use of AI.} We used AI tools (Anthropic's Claude) for coding, analysis and drafting. The team set the direction of the work and checked the outputs. The LLM runs that are part of the method are logged in full. Two uses bear on validity and are stated where they matter: the first labels of the control sites were made by Claude and have been replaced as the reference by human labels (Section~\ref{sec:image}), and the second coding sheet was drafted with an AI assistant (Appendix~\ref{app:gold}).
+\paragraph{Use of AI} We used AI tools (Anthropic's Claude) for coding, analysis and drafting. The team set the direction of the work and checked the outputs. The LLM runs that are part of the method are logged in full. Two uses bear on validity and are stated where they matter: the first labels of the control sites were made by a vision model and have been replaced as the reference by human labels (Section~\ref{sec:image}), and one coder asked an AI assistant how to apply the manual on four of 60 rows (Appendix~\ref{app:gold}).

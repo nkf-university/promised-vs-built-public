@@ -1,13 +1,15 @@
 # Promised vs. Built
 
 Turning EU cohesion project records into claims that aerial imagery can check.
+
+Research question: to what extent can large language models combined with aerial and satellite imagery provide a scalable, reliable and cost-effective approach to monitoring the physical implementation of infrastructure projects funded under EU cohesion policy?
 Group project for *Prompt Engineering for Economists* (University of St. Gallen, course 5,241, autumn 2026).
 
-Paper: `paper/main.pdf` (ACM format). Every number in it is produced by the scripts in `src/` and written to `paper/numbers.tex` and `paper/numbers_final.tex`.
+Paper: `paper/main.pdf` (ACM format). Student IDs for the title page are set in `paper/student_ids.tex`. The numbers in its tables, figure captions and appendix are produced by the scripts in `src/` and written to `paper/numbers.tex` and `paper/numbers_final.tex`. The running text of Sections 1 to 10 follows the team's rewritten draft of 21 December, in which the figures are typed in.
 
 ## Authors
 
-Seraphin Barth, Niklas Klement Fellner, Mario Frei, Leo Marti, Antoine Reill (University of St. Gallen).
+Seraphin Barth, Niklas Klement Fellner, Mario Frei, Leo Marti, Antoine Reil (University of St. Gallen).
 
 ## Use of AI
 
@@ -35,7 +37,7 @@ python src/19_text_eval.py          # text step vs. the human coder
 python src/21_control_human.py run  # vision p1c, p3 on the control sites, then the evaluation
 python src/22_project_review.py run # vision on project pairs, then the two human reviews
 python src/23_location_eval.py      # hand-placed points vs. Kohesio point and geocoder
-python src/25_numbers_final.py && python src/fig_agreement.py && python src/fig_examples.py
+python src/25_numbers_final.py && python src/fig_agreement.py && python src/fig_examples.py && python src/fig_prompts.py && python src/fig_distance.py
 cd paper && pdflatex main && bibtex main && pdflatex main && pdflatex main
 ```
 
@@ -43,7 +45,20 @@ All LLM calls are logged in `logs/llm_log.jsonl` (model returned by the API, dat
 
 ## Human labels
 
-`human/raw/` holds the cell values of the returned sheets, `human/clean/` the cleaned versions and the cleaning log, `human/INSTRUCTIONS_*.md` and `coding/CODING_MANUAL.md` the written instructions, `human/packet_key.csv` the link between packet items and control sites. Sheet B is the human reference for the text step. Sheet A was drafted with an AI chat assistant and revised by a team member; it is used as a second annotator, not as a human ceiling (paper, Appendix C).
+`human/raw/` holds the cell values of the returned sheets, `human/clean/` the cleaned versions and the cleaning log, `human/INSTRUCTIONS_*.md` and `coding/CODING_MANUAL.md` the written instructions, `human/packet_key.csv` the link between packet items and control sites. Two team members coded the 60 sample projects by hand. Coder 1 (`coder_B`) is the reference for prompt selection; coder 2 (`coder_A`) gives the human-human agreement (paper, Appendix C).
+
+File names and the names used in the paper:
+
+| In the files | In the paper |
+|---|---|
+| `coder_B`, sheet B | coder 1 |
+| `coder_A`, sheet A | coder 2 |
+| `packet_M`, `packet_N` (control pairs) | labeller 1, labeller pair 2 |
+| `R1`, `R2` (project review) | reviewer 1, reviewer 2 |
+| `production` (Haiku 5.5, v3) | low-cost configuration, full run |
+| `frozen` (Sonnet 5.5, v3, reasoning on) | selected configuration |
+| variants `S`, `R`, `V` | v3 + schema, v3 + reasoning, v3 + vote |
+| `prompts/vision/p1`, `p1c`, `p2`, `p3` | short question, short question with circle drawn, describe then decide, labellers' instructions |
 
 ## Prompts
 

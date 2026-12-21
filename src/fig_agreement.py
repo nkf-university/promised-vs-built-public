@@ -9,14 +9,14 @@ def t(d): return (d["kappa"], d["lo"], d["hi"])
 def c(k): a = C["methods"][k]["all"]; return (a["kappa"], a["kappa_ci"][0], a["kappa_ci"][1])
 panels = [
  ("(a) Text step: checkable from above?",
-  [("Second sheet", t(T["A_vs_B"]["all"]["checkable"]), "h"), ("Frozen (Sonnet 5.5)", t(T["frozen_vs_B_all"]["checkable"]), "m"), ("Production (Haiku 5.5)", t(T["production_vs_B_all"]["checkable"]), "m")]),
+  [("Coder 1 vs. coder 2", t(T["A_vs_B"]["all"]["checkable"]), "h"), ("Selected model vs. coder 1", t(T["frozen_vs_B_all"]["checkable"]), "m"), ("Low-cost model vs. coder 1", t(T["production_vs_B_all"]["checkable"]), "m")]),
  ("(b) Image step, ordinary sites: built?",
-  [(f"Second labeller (n={C['human_human_usable']['n']})", (C["human_human_usable"]["kappa"], *C["human_human_usable"]["ci"]), "h"), ("Sonnet 5.5, p1c", c("claude-sonnet-5-5|p1c")), ("Sonnet 5.5, p1", c("claude-sonnet-5-5|p1")),
-   ("Opus 5.5, p3", c("claude-opus-5-5|p3")), ("Haiku 5.5, p3", c("claude-haiku-5-5|p3")), ("Sentinel-2 index", c("sentinel2|delta"))]),
+  [("Labeller 1 vs. labeller 2", (C["human_human_usable"]["kappa"], *C["human_human_usable"]["ci"]), "h"), ("Sonnet 5.5, circle drawn", c("claude-sonnet-5-5|p1c")), ("Sonnet 5.5, short question", c("claude-sonnet-5-5|p1")),
+   ("Opus 5.5, labellers' instr.", c("claude-opus-5-5|p3")), ("Haiku 5.5, labellers' instr.", c("claude-haiku-5-5|p3")), ("Sentinel-2 index", c("sentinel2|delta"))]),
  ("(c) Image step, funded sites: new construction?",
-  [(f"R1 vs. R2 (n={R['reviewers_change_agreement']['n']})", (R["reviewers_change_agreement"]["kappa"], *R["reviewers_change_agreement"]["ci"]), "h"),
-   (f"Sonnet p1 vs. R1 (n={R['detectors']['claude-sonnet-5-5|p1']['R1']['n']})", (R["detectors"]["claude-sonnet-5-5|p1"]["R1"]["kappa"], *R["detectors"]["claude-sonnet-5-5|p1"]["R1"]["kappa_ci"]), "m"),
-   (f"Sonnet p1 vs. R2 (n={R['detectors']['claude-sonnet-5-5|p1']['R2']['n']})", (R["detectors"]["claude-sonnet-5-5|p1"]["R2"]["kappa"], *R["detectors"]["claude-sonnet-5-5|p1"]["R2"]["kappa_ci"]), "m")])]
+  [("Reviewer 1 vs. reviewer 2", (R["reviewers_change_agreement"]["kappa"], *R["reviewers_change_agreement"]["ci"]), "h"),
+   ("Sonnet 5.5 vs. reviewer 1", (R["detectors"]["claude-sonnet-5-5|p1"]["R1"]["kappa"], *R["detectors"]["claude-sonnet-5-5|p1"]["R1"]["kappa_ci"]), "m"),
+   ("Sonnet 5.5 vs. reviewer 2", (R["detectors"]["claude-sonnet-5-5|p1"]["R2"]["kappa"], *R["detectors"]["claude-sonnet-5-5|p1"]["R2"]["kappa_ci"]), "m")])]
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 7.5})
 hs = [len(p[1]) for p in panels]
 fig, axes = plt.subplots(3, 1, figsize=(3.45, 4.4), gridspec_kw={"height_ratios": [h + 1.4 for h in hs]}, sharex=True)
@@ -38,8 +38,8 @@ for ax, (title, rows) in zip(axes, panels):
 axes[-1].set_xlabel("Cohen's κ with 95% bootstrap interval", color=MUTED)
 axes[0].text(0.81, 2.42, "0.80", ha="left", va="center", fontsize=6, color=MUTED); axes[0].text(0.657, 2.42, "0.67", ha="right", va="center", fontsize=6, color=MUTED)
 from matplotlib.lines import Line2D
-fig.legend(handles=[Line2D([0], [0], marker="D", color=ORANGE, lw=2, ms=5, mec="white", label="another person or sheet"), Line2D([0], [0], marker="o", color=BLUE, lw=2, ms=5, mec="white", label="a model")],
+fig.legend(handles=[Line2D([0], [0], marker="D", color=ORANGE, lw=2, ms=5, mec="white", label="two people"), Line2D([0], [0], marker="o", color=BLUE, lw=2, ms=5, mec="white", label="model vs. person")],
            loc="lower center", ncol=2, frameon=False, fontsize=7, bbox_to_anchor=(0.5, -0.005), handlelength=1.6)
-fig.subplots_adjust(left=0.46, right=0.89, top=0.955, bottom=0.14, hspace=0.50)
+fig.subplots_adjust(left=0.50, right=0.89, top=0.955, bottom=0.14, hspace=0.50)
 fig.savefig("figures/agreement.pdf"); fig.savefig("figures/agreement.png", dpi=220)
 print("ok")
