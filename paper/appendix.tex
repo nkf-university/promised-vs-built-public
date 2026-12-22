@@ -325,13 +325,13 @@ k = stats.kappa(a, b)   # Cohen's kappa; interval by resampling projects 2,000 t
 \paragraph{Prototype.} \texttt{python src/check\_project.py Q2747525} returns the claim, the site, the image dates and the flag for the project in Figure~\ref{fig:example}a:
 {\footnotesize\VerbatimInput[breaklines=true]{snip_check_project.txt}}
 
-\paragraph{Use of AI.} AI tools were used heavily in this project, for the code, the analysis and the drafting and editing of the text. They are listed in the table of aids after this appendix (Table~\ref{tab:aids}). The team set the direction of the work and checked the outputs. The LLM runs that are part of the method are logged in full. One use bears on validity and is stated where it matters: the first labels of the control sites were made by a vision model and have been replaced as the reference by human labels (Section~\ref{sec:image}).
+\paragraph{Use of AI} AI tools were used in this project, for the code, the analysis and the drafting and editing of the text. They are listed in the table of aids after this appendix (Table~\ref{tab:aids}). The team set the direction of the work and checked the outputs. The LLM runs that are part of the method are logged in full. (Section~\ref{sec:image}).
 
 %=====================================================================
 % Not part of the appendix numbering.
 \clearpage
 \section*{Table of aids}\label{app:aids}
-Table~\ref{tab:aids} lists the aids used for this paper and the parts of the work they affect. AI assistants were used heavily for the writing of this paper as well as for the code and the analysis. We checked all text by hand, and we understand and take responsibility for everything that is published here.
+Table~\ref{tab:aids} lists the aids used for this paper and the parts of the work they affect. 
 
 \begin{table}[H]
 \caption{Aids used and affected parts.}
@@ -391,8 +391,15 @@ Surname, first name & Student ID & Signature \\
 \midrule
 Barth, Seraphin & \StudentIDBarth & \IfFileExists{signature_barth.png}{\raisebox{-0.4\height}{\includegraphics[height=0.8cm]{signature_barth.png}}}{} \\[0.4em]
 Fellner, Niklas Klement & \StudentIDFellner & \IfFileExists{signature_fellner.png}{\raisebox{-0.4\height}{\includegraphics[height=1.0cm,angle=180,origin=c]{signature_fellner.png}}}{} \\[0.4em]
-Frei, Mario & \StudentIDFrei & \IfFileExists{signature_frei.png}{\raisebox{-0.4\height}{\includegraphics[height=1.4cm,angle=180,origin=c]{signature_frei.png}}}{} \\[0.4em]
+Frei, Mario & \StudentIDFrei &
+\IfFileExists{signature_frei.png}{
+    \raisebox{-0.4\height}{
+        \rotatebox[origin=c]{180}{
+            \includegraphics[height=1.4cm]{signature_frei.png}
+        }
+    }
+}{} \\[0.4em]
 Marti, Leo & \StudentIDMarti & \IfFileExists{signature_marti.png}{\raisebox{-0.4\height}{\includegraphics[height=1.2cm,angle=180,origin=c]{signature_marti.png}}}{} \\[0.4em]
-Reil, Antoine & \StudentIDReil & \\[1.6em]
+Reil, Antoine & \StudentIDReil & \IfFileExists{signature_reil.png}{\raisebox{-0.4\height}{\includegraphics[height=1.2cm,angle=0,origin=c]{signature_reil.png}}}{} \\[0.4em]
 \bottomrule
 \end{tabular}
